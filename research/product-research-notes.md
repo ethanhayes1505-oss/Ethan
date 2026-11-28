@@ -48,3 +48,16 @@ Raw findings behind `product-sheet.html`. Published sheet: https://claude.ai/art
 - Real shipping costs; supplier quality; Alibaba bulk prices.
 - US prices for TruLink and Chewie (UK prices were shown).
 - Buyer age and sex split (APPA full report is paywalled).
+
+## Herding ball sellers on Facebook (checked 28 Nov 2026, US, active)
+All amounts in the project are quoted in dollars first, pounds second ($1 = £0.76; the £40 bar is about $53).
+
+| Page | Meta page ID | Live US ads | Headline seen |
+|---|---|---|---|
+| Chewie | 116568741529537 | 644 | 45% Off + Free Gift Today Only! |
+| Valkyrie Pets, Sophielovesdogs, Pelican Dog Rescue (same headline, GBP accounts) | 1338753592655489, 1453700937818108, 1375896712281277 | 181 combined | Instantly tires dogs out |
+| Floofy Pups (AUD account, "Chase Buddy") | 796499140202409 | 41 | Our Aussie's bed is still a bed. That's a first |
+| Kinetic K9 Gear | 297172110153224 | 18 | The last dog toy you'll ever buy |
+| Vibeourplus.shop (general store) | 1115766378283378 | 448 across all products | Interactive Dog Herding Ball |
+| Vellmoi (general store) | 1367975629730387 | 43 across all products | SAVE 50% – Big Ball Fun |
+| Everkingifts.com | 1485514917970479 | not counted | Give That Herding Instinct a Job to Do |
