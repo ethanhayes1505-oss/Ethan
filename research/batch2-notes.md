@@ -58,3 +58,26 @@ Target market US, traffic Meta ads. Labels: V = verified from a page or tool, E 
 - Brand (V): 2016 Kickstarter; Ruggie 2.0 Kickstarter Sept-Oct 2024, about 333-347 backers.
 - Risks: "Ruggie" trademark status NF; sell only as a generic rug alarm clock (E).
 - Demand: search volume NF; alarm clocks peak in December, January is the low month (V).
+
+## Group B: three dog products
+### PuppyPad reusable pee pad with attractant
+- Ads (V): PuppyPad page 100838045077755, 1,178 live US ads. The Gentle Paw Rescue 232 (E: PuppyPad persona page), Cheryl Teagues 343, Potty Buddy 204 (AUD), Diego's Paws 2.
+- Supplier (V): plain washable pads $6.33 (2-pack, 4,000 sold) to $7.33; no listing with an attractant found.
+- US shops (V): Walmart 2-packs $5.99-$24.99; Chewy $8.44; Amazon deal $4.95 (Aug 2025).
+- Reviews (V): Trustpilot about 1,716 reviews, 4.5. The "150,893 five star reviews" claim was not found anywhere independent.
+- Complaints (V, product type): "Can't get the urine smell out!", backing peeled after two washes, shrinkage.
+- Risks: no PuppyPad patent found; two PUPPYPAD trademark applications pending; "Instantly" claims fall under Meta's unrealistic outcomes policy.
+- Demand (V): 17,413 Amazon searches a week for "washable pee pads for dogs" (Feb 2026).
+### The Doodle Brush kit
+- Ads (V): The Doodle Brush page 149376525700430, 48 live US ads, billed in GBP. Possible others: Luna's Health Essentials 294 (multi-product), Lettuce Pets 84 (multi-product), Doodle Mom Living 62, Barkin & Meowson 29. "doodle brush" search: 126 est., 3 of 25 clearly relevant.
+- Supplier (V): "Extra Long Pin Dog Slicker Brush For Grooming Doodle Hair" $6.82 (1,000 sold) to $8.45. The flexible double-head design and a 4-piece kit were not found.
+- US shops (V): Chris Christensen Big G $53-$55; Chewy Chris Christensen $45; Walmart We Love Doodles $27.99; PetEdge flexible double slicker $25.04-$28.87; Target long-pin slicker $15.
+- Reviews (V): Trustpilot 130-135 reviews, 4.5. Love: "tolerated better than any other brush". Complaints: non-delivery, "coming apart", "bristles are so sharp it hurts", "not that effective in dealing with mats".
+- Risks: no patent, registered design or trademark found for The Doodle Brush; another brand (Pet Life) advertises a "patented Flexible Hinge" slicker.
+- Demand (V): Rover says doodle ownership doubled since 2016; Nationwide saw goldendoodle claims rise 347%. No US doodle count and no search volume found.
+### ZoRixey dog dual-leg knee brace
+- Ads (V): ZoRixey page 990710270799360, 73 live US ads. Wag Wize 301, Tailwindpets 72, Laura Bennett 61, BoundBack 7.
+- Supplier (V): $13.85-$32.39; double-leg listing $32.39, 18 sold.
+- US shops (V): Amazon dual-leg brace $12.99 (deal); Walmart from $29.99; Chewy Supet $79.99.
+- Risks (V): Meta bans claims that a product can treat, cure, prevent or mitigate a condition in humans or animals. JAVMA owner survey: 46% of brace owners reported skin lesions, 11% went on to surgery. Scam Detector scores zorixey.com 26.2/100. Sizes XS-XXL mean returns.
+- Demand (V): 1,434 Amazon searches a week for "dog knee braces for back leg".
