@@ -35,3 +35,26 @@ Target market US, traffic Meta ads. Labels: V = verified from a page or tool, E 
 - Supplier (V): litter odour purifiers $6.59-$29.05; DownyPaws $18.02, 1,000 sold.
 - US shops (V): Chewy $32.99-$49.90; no big-retailer undercut found.
 - Risks (V): EPA says ion generators do not remove gases or odours; California requires CARB certification for air cleaners; ozone is a respiratory irritant.
+
+## Group A: truck device, wrench, alarm clock
+### AurenceX AFM/DFM disabler
+- Ads (V): AurenceX page 117856111399146, 261 live US ads; brand search total 333 with sister pages. Andrew Morton 76, Home Safety Guide 29, High-Mileage GM Owners 13, all reusing AurenceX headlines (E: their story pages or copycats). "AFM disabler" search: 1,485 est., 25 of 25 relevant.
+- Supplier (V): $14.64-$31.49, median $23.39; top listing 687 sold at $18.79.
+- US shops (V): Walmart generic best seller $45.99; Amazon generic $57; Woot $24.99; original Range Technology $236.95-$265.95.
+- Buyers (V): love staying in V8; complain of battery drain, check-engine light staying on, occasional stalling; sceptics say a plug-in does not fix weak lifters.
+- Risks (V): Clean Air Act bans selling defeat devices, penalty up to $4,819 per device. Range's own page says "NOT LEGAL FOR SALE OR USE IN THE STATE OF CALIFORNIA". "Prevents lifter failure" is unsubstantiated (E).
+- Demand (V): top Amazon listing about 7,000 sales a month, down 25% month on month.
+### WildBear offset extension wrench
+- Ads (V): no "WildBear" page found; persona pages Miles Turner 986, Under the Hood 801, Bob the Plumber 211 (E: WildBear's, billed in EUR, may promote other products too). Competitors: Built Different 158 ("Vortexx Pro Is $59. Then $79."), Felmix 45, Homiux 4, Bolthero, Adesignty and others. "offset extension wrench" search: 2,244 est.
+- Supplier (V): compact chain-drive type $9.33-$18.59, top listing 4,000 sold at $11.25; heavier impact-rated type $26.19-$37.32.
+- US shops (V): Walmart $16.10-$22.98; Amazon $22; TikTok Shop $12.98; MichaelPro $58.99; Snap-on $249.95.
+- Buyers (V): love reaching hidden bolts; complain "broke when tightening a bolt", "broke after first use", chain "has a lot of slop".
+- Risks: patents exist in this field (US9440338 may still be in force, status NF).
+- Demand (V): top Amazon listing about 3,000 sales a month.
+### Ruggie 2.0 rug alarm clock
+- Ads (V): Ruggie Clock page 1427989174181221, 40 live US ads, billed in HKD; current angle is parents and kids. No other advertiser of this product found in three searches.
+- Supplier (V): one real match at $28.55, 26 sold, 3.0 stars. Supply is thin.
+- US shops (V): original about $99; "$75 at Amazon" (undated); no big-retailer undercut found.
+- Brand (V): 2016 Kickstarter; Ruggie 2.0 Kickstarter Sept-Oct 2024, about 333-347 backers.
+- Risks: "Ruggie" trademark status NF; sell only as a generic rug alarm clock (E).
+- Demand: search volume NF; alarm clocks peak in December, January is the low month (V).
