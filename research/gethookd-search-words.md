@@ -31,3 +31,23 @@ dog owners, cat owners, golfers, campers, gardeners, truck owners, anglers, home
 ## Not available
 - Google Trends raw data: the data endpoint was refused from this session.
 - Reddit: blocked for automated access. Needs threads pasted by the user.
+
+## GetHookd filter research (4 Dec 2026)
+
+Sources read: GetHookd help centre articles "Mastering Filters", "Explore Page", "Understand the Ad Performance Score", "Shops: discover and research Shopify stores", "How to Find a Winning Product in 5 Minutes", "Quick Start"; one creator recipe on X (Anthony Camacho, about Sept 2025). Reddit: blocked (login wall), nothing found through search either. No source tests which filter set is "best".
+
+### What the official guides say
+- Performance Score is relative to the brand: "Winning" = top 10% of that brand's own active ads by impressions, live 7+ days, brand has 10+ active ads. It does not mean the product is a winner.
+- Official "proven winners" tip: Run Time + Winning.
+- Official "hidden gems" tip: Run time maximum 14 days and Brand active ads less than 20, "to catch small brands launching something new, before everyone else copies it".
+- Start broad (Niche + Performance Score), then add filters. Keep Limit ads per brand at 4 or lower.
+- Creative usage: a high count "often means the creative is performing well enough to keep reusing".
+- Shops (all paid plans, free, no credits): preset tabs Traffic growth leaders, 50K+ monthly traffic, New shops. Filters: niche, shop created date, Shopify plan, monthly traffic, traffic growth, active-ads growth, active Meta ads, Trustpilot. Sorts: Fastest traffic growth, Fastest active ads growth, Newest shops. Shop profile shows best-seller products, Ad survival (share of ads from the last 90 days that ran 3+ days, and how many ran 30+ days) and Similar shops.
+
+### The creator recipe (unverified claims)
+3+ stars, minimum 7 days run time, English, Facebook and Instagram only, Brand active ads minimum 50; search by pain points, not product names. This matches the setup that filled the feed with supplements: 50+ active ads selects the biggest advertisers.
+
+### Suggested setups (thresholds are my own suggestion, not from a source)
+- Shops route: Discover -> Shops; Shopify Plan = All Plans; Niche; shop created in the last 12 months; sort Fastest traffic growth; open a shop -> Products -> Best Seller; check Ad survival; then Similar shops.
+- Explore, new products: Page Type Product Page; Technology Shopify; Niche; Run time max 14; Brand active ads less than 20; Limit ads per brand 1; sort Newest.
+- Explore, proven products: same, but Run time min 30, Performance Score Winning, Brand active ads 5 to 50; sort Longest running.
