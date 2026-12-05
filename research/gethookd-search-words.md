@@ -51,3 +51,28 @@ Sources read: GetHookd help centre articles "Mastering Filters", "Explore Page",
 - Shops route: Discover -> Shops; Shopify Plan = All Plans; Niche; shop created in the last 12 months; sort Fastest traffic growth; open a shop -> Products -> Best Seller; check Ad survival; then Similar shops.
 - Explore, new products: Page Type Product Page; Technology Shopify; Niche; Run time max 14; Brand active ads less than 20; Limit ads per brand 1; sort Newest.
 - Explore, proven products: same, but Run time min 30, Performance Score Winning, Brand active ads 5 to 50; sort Longest running.
+
+## Pain-point phrases tested against live US ads (5 Dec 2026)
+
+Method: each phrase searched in Meta's Ad Library (US, active), first 20 ads sorted by headline and page name into physical product, health, unrelated or unclear. Meta's search is fuzzy; GetHookd matches exact words, so results there may differ.
+
+### Phrases that brought up physical products
+| Phrase | Product ads of 20 | Products seen |
+|---|---|---|
+| stripped screws | 12 | screw remover, damaged fastener tool, screw hole repair kit |
+| hates nail trims | 8 | cat nail-trim stand, nail-trim tools |
+| tight spaces | 6 | work light, inspection camera, drill bit |
+| destroys every toy | 4 | herding ball, tough chew toys |
+| muddy paws | 4 | pet sofa protector, mud mat |
+| pet hair everywhere | 3 | self-cleaning slicker brush, grooming tool |
+| keeps slipping | 3 | cable ties |
+| without bending | 2 | stand-up tub cleaner |
+
+### Phrases that brought up nothing useful
+can't reach, stop struggling, with one hand, without a ladder, no more guessing, in half the time, pulling weeds, squirrels, frozen windshield, cold hands, wish I found this sooner, busted knuckles, hard to reach, pulls on the leash, always losing, tangled, no more mess (all novels, apps or jewellery); takes seconds (all beauty); chews everything (15 of 20 health).
+
+### Pattern
+Phrases that name the exact thing going wrong worked. Vague feelings matched millions of unrelated ads.
+
+### Untested phrases built on the same pattern
+Tools: stripped bolt, rounded nut, rusted bolt, dull chain, dropped screw. Car: door dings, sun glare, frozen lock, spilled drink. Dogs: hates baths, wet dog smell, slips on the floor, digs under the fence, bolts out the door. Cats: litter everywhere, tracks litter, scratches the door. Home: clogged gutter, stuck jar lid, hard water stains, sliding rug, dusty blinds. Garden: kinked hose, weeds in cracks. Hobbies: tangled yarn, tangled line, lost golf balls.
