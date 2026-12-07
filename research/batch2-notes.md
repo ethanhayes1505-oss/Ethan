@@ -81,3 +81,13 @@ Target market US, traffic Meta ads. Labels: V = verified from a page or tool, E 
 - US shops (V): Amazon dual-leg brace $12.99 (deal); Walmart from $29.99; Chewy Supet $79.99.
 - Risks (V): Meta bans claims that a product can treat, cure, prevent or mitigate a condition in humans or animals. JAVMA owner survey: 46% of brace owners reported skin lesions, 11% went on to surgery. Scam Detector scores zorixey.com 26.2/100. Sizes XS-XXL mean returns.
 - Demand (V): 1,434 Amazon searches a week for "dog knee braces for back leg".
+
+### Rug alarm clock: cheaper supplier (checked 7 Dec 2026)
+- Alibaba, Dongguan Weway Electronic Technology (8 yrs, store 4.7/5, 58 sold): $14 for 5-9 units, $13.50 for 10-199, $13.20 for 200+ (V, page read). 0.7 kg, 40x35 cm, 3 AAA batteries not included. US shipping cost not shown (NF).
+  https://www.alibaba.com/product-detail/LED-Smart-Digital-Alarm-Clock-Pressure_1600073653655.html
+- Two more Alibaba listings at about $13-$14.50 (from search results only, pages would not load):
+  https://www.alibaba.com/product-detail/Carpet-Alarm-Clock-Digital-Alarm-Clock_1600124015679.html
+  https://www.alibaba.com/product-detail/Carpet-alarm-clock-Digital-Alarm-Clock_1600124221106.html
+- Sunsky single-unit listing at $15.71 (from search results only, site not reachable from here):
+  https://www.sunsky-online.com/p/TBD01673844/Pressure-Sensitive-Alarm-Clock-Carpet-Electronic-Digital-Clock-Bedroom-Anti-Slip-Wear-Resisting-Soft-Mat-Smart-Wake-Up.htm
+- AliExpress listing ($28.55, 26 sold, 3.0 stars) direct link not saved; AliExpress showed a robot check on 7 Dec.
