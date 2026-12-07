@@ -76,3 +76,21 @@ How to use it: a supplier's exact model number must appear in its own row below.
 - Alibaba, Jinghao JH-A17 mini CIC rechargeable: $35 a set for 200-499, $29 for 1,000+ (search results only; page showed a robot check). FDA record lists JH-A17BT, JH-A17CT and JH-A170, not plain JH-A17.
   https://www.alibaba.com/product-detail/JINGHAO-A17-High-Quality-Mini-Cic_1601051118663.html
 - Zhongshan Great-Ears Alibaba store: https://greatears.en.alibaba.com/
+
+## Supplier ranking (7 Dec 2026)
+
+FDA facts below are from openFDA (registration and listing, 510(k) clearances, complaint reports). Prices and minimum orders are from search results; Alibaba pages showed a robot check, so they were not opened.
+
+| Rank | Supplier | FDA record | Price and minimum order | Notes |
+|---|---|---|---|---|
+| 1 | Xiamen Retone Hearing Technology (reg 3010408889) | First Chinese maker listed, 21 Oct 2022. Contract manufacturer. Record names: Atom, Atom Pro, Atom 2, Atom Pro 2, Atom One, Neo, Neo XS, Echo, Bro, Eggo, Gio, K, Smart, Vigor series. No complaint reports under its own name. | $60-$120 a pair at 1 pair; $33 a set at 100 sets; $65-$71 a pair at 100 pairs; sample about $80 a pair | 13 years on Alibaba, 101 staff (its own profile). MDHearing's own FDA record lists NEO and NEO XS models, the same names. Supply link is an inference, not confirmed. Store: https://retonehearing.en.alibaba.com/ |
+| 2 | Huizhou Jinghao Medical Technology (reg 3011586575) | Only Chinese maker with an FDA 510(k) clearance for a self-fitting over-the-counter hearing aid (K221052, 25 Sep 2023, models JH-D58, JH-DW3F, JH-DW5A). Listed since 2 Nov 2022. Contract manufacturer. 2 complaint reports. | $22-$36 each, mostly 200 minimum; one listing $34 at 1 piece | Best paperwork, large first order. |
+| 3 | Austar Hearing Science & Technology (Xiamen) (reg 3008606477) | Listed since 20 Dec 2022. Contract manufacturer. About 265 model names. 2 complaint reports. | $49-$129 a pair at 50 pairs; sample $249 a pair | 18 years in business (its own profile). Store: https://austarxm.en.alibaba.com/ |
+| 4 | Zhongshan Great-Ears Electronic Technology (reg 3013596029) | Listed since 29 Dec 2022. Contract manufacturer. About 76 model names (G-10 to G-99). | $39-$61, minimum 5-10 | Store: https://greatears.en.alibaba.com/ |
+| 5 | Goodmi Intelligent (Shenzhen) (reg 3023007429) | Listed since 15 Jul 2024. Models end in T (GM-100T to GM-693T). | $20 a pair at 1 pair (page read) | Cheapest single pairs. The Alibaba model checked (GM-910) is not in its FDA record. |
+| - | Tomore Medical (Shenzhen) (reg 3019414808) | Listed since 15 Dec 2022. About 83 model names. | $42-$49 at 2 pieces; $56-$68 at 10 | Not ranked: no clear small rechargeable in-canal model found. |
+
+Other FDA facts:
+- 58 Chinese establishments list an over-the-counter hearing aid (code QUF); 16 US ones do.
+- No recalls found for over-the-counter hearing aids in openFDA.
+- Complaint reports for the category are few (about 45 in total); the most are against US brands, not factories.
