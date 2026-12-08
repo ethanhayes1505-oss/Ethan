@@ -261,3 +261,95 @@ Stock (10 units, about $720 / £547) is still needed before stage 1.
 - https://www.adbeacon.com/facebook-ads-benchmarks-2026/
 - https://qikify.com/blogs/all-articles/average-ecommerce-conversion-rate-high-ticket-sales
 - https://clicksgeek.com/industries/audiologists/
+
+---
+
+# Round 3: can the numbers be made to work? (checked 8 Dec 2026)
+
+Short answer: **only with a funnel like the competitor's, and the parts that make theirs work are the parts we will not copy.** Still a pass.
+
+## 1. Our account, split properly (verified, Meta Ads)
+
+| | August test (31 Jul–20 Aug) | November test (13–26 Nov) |
+|---|---|---|
+| Spent | £372 ($490) | £321 ($422) |
+| Store visitors | 180 | 59 |
+| Cost per visitor | £2.07 ($2.72) | £5.44 ($7.16) |
+| Add to carts | 17 | 4 |
+| Sales | 0 | 3 |
+| Cost per sale | none | £107 ($141) |
+
+- All 3 sales: aged 65+, on Facebook feed.
+- Facebook feed is our dearest placement: £51.78 ($68) per 1,000 views, £4.21 ($5.54) per visitor.
+- Age changes the price: 18–24 cost £18.99 ($25) per 1,000 views, 65+ cost £49.58 ($65). That is 2.6x.
+- Instagram Reels was cheap (£25.54 per 1,000 views) and got 4 add to carts but no sales.
+- Meta's industry benchmark tool returned no data for this account.
+
+## 2. How the competitor makes the sums work (verified by reading their page code)
+
+| What they use | What it does |
+|---|---|
+| Advertorial sites with Outbrain code, passing click IDs for NewsBreak, MGID, Taboola, Outbrain, MediaGo | They buy visitors outside Meta too |
+| Taboola, MediaGo, AppLovin and Bing tags on the store | Same, more ad networks |
+| wetracked | A tracking service. Its own blog is about Meta's health and wellness restrictions, so they are likely dealing with that issue (my inference) |
+| ReConvert | Extra offers after checkout |
+| Recharge | Subscriptions |
+| Add-ons at $40–$130, all final sale | Pushes the order above $250 |
+
+- Native ad networks are quoted at $0.10–$0.50 a click (vendor blogs, they sell this traffic). We pay about $4.
+- Their implied buy rate: "12,000+ US customers" (their claim) ÷ about 292,000 visits from April to October (GetHookd estimate, main store only) = about 4%.
+  Both numbers are unverified, so treat 4% as a ceiling.
+- Pre-sell pages: vendors report roughly 2–3x the buy rate of a plain product page. The only real split test found: 4.73% with an advertorial against 2.42% on the product page (one brand, not hearing aids).
+- Their product page returned "too many requests" when I tried to read review counts. Not retried.
+
+## 3. Cost per sale by funnel (estimates)
+
+| Funnel | Share who buy | At $4 a visitor | At $5.54 a visitor (our Facebook feed) |
+|---|---|---|---|
+| Plain product page | 1.5% | $267 (£203) | $369 (£281) |
+| Honest advertorial, best case | 3% | $133 (£101) | $185 (£140) |
+| Competitor-style, if their claim is true | 4% | $100 (£76) | $139 (£105) |
+
+Break-even: $157 (£119) before refunds, about $95 (£72) after refunds.
+Only the bottom row clears the after-refund line, and only at the cheaper visitor cost.
+
+## 4. Rules and enforcement (search results)
+
+- Connecticut's attorney general settled with four hearing aid sellers in 2022 (Lively, Widex USA, Hark Wellness, Wonder Ear) over "FDA approved" marketing. $40,000 in total.
+- Arizona's attorney general settled with Budget Hearing Aids for advertising devices as "FDA APPROVED" or "FDA REGISTERED" and made it remove the FDA logo and terms.
+- So the competitor's "FDA-approved" line is the exact claim that has been penalised.
+- Correction to my earlier advice: I suggested the wording "FDA-listed". Given the Arizona case, even that needs checking with the FDA consultant before use.
+- Meta's copy rule: ads cannot imply the viewer has a condition. "Your hearing loss..." is the standard example of a rejected line (third-party blogs).
+- One blog says a hearing aid brand could not run Meta ads at all. The competitor's 1,000+ live ads show there is no blanket ban.
+- No 2024–2026 enforcement cases were found.
+
+## 5. Market size (search results)
+
+- Over-the-counter aids were about 1% of hearing aid units sold in 2023; about 2% of adults had bought one.
+- Market value estimates for 2025 range from $272M to $2.15B. They conflict, so none is reliable.
+- A 2026 study of 138 Amazon "OTC hearing aid" listings could verify only about 1 in 4 as FDA registered or cleared.
+
+## 6. What this means
+
+- The gap between losing and winning here is the buy rate: about 1.5% on an honest product page against a claimed 4% for them.
+- Their extra comes from fake doctor reviews, "FDA-approved", a countdown timer and a refund policy that keeps money. We will not use those.
+- An honest advertorial might get to about 3%. That is around break-even before refunds and a loss after them.
+- Useful side finding: our only buyers so far were over 65 on Facebook feed. A non-medical product for that age group would use what the account has already learned, without the FDA and refund problems.
+
+## Sources
+
+- Meta Ads account 27786438331011901 (weekly, age and placement breakdowns)
+- https://trymodernhearing.com/pages/lp (page code)
+- https://goldenlivingdaily.life/pages/golden-living-daily-we-tested-the-actual-cost-of-5-top-hearing-aids-au (page code)
+- https://www.wetracked.io/post/meta-health-and-wellness-restrictions
+- https://www.getlandra.com/blog/advertorial-listicle-conversion-statistics
+- https://www.mgid.com/blog/native-vs-social-where-is-traffic-cheaper-in-2026
+- https://portal.ct.gov/AG/Press-Releases/2022-Press-Releases/Attorney-General-Tong-Announces-Settlements-with-Four-Over-The-Counter-Hearing-Aid-Companies
+- https://ktar.com/arizona-news/arizona-ag-settles-with-hearing-device-company-over-deceptive-advertising/4419485/
+- https://www.zappush.com/blog/meta-personal-attributes-policy-health-wellness-ads
+- https://attribuly.com/blog/hearing-aid-dtc-visitor-identification-case-study/
+- https://hearinginsider.com/what-percentage-of-hearing-aids-sold-are-otc-in-2025
+- https://www.gminsights.com/industry-analysis/us-otc-hearing-aids-market
+- https://www.grandviewresearch.com/industry-analysis/over-the-counter-hearing-aids-market-report
+- https://canadianaudiologist.ca/over-the-counter-hearing-aids-in-the-united-states-a-public-health-perspective-after-4-years/
+- https://noblegrowth.co/tools/meta-ads-benchmarks/
