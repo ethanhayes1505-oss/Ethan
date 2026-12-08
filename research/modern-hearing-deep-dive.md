@@ -164,3 +164,100 @@ What would make it a yes:
 - https://sztomore.en.alibaba.com/productlist.html
 - https://hearinginsider.com/otc-hearing-aid-return-rates
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC12020624/
+
+---
+
+# Test budget: what would a hearing aid sale cost us? (checked 8 Dec 2026)
+
+Question: why did I say a proper test needs $1,500–$2,000 (£1,140–£1,520)?
+Answer after research: **that guess was too low.** Using our own account's click costs, 10 sales would more likely cost $2,700–$4,000 (£2,030–£3,040).
+
+## Our own account (verified, Meta Ads, lifetime)
+
+| | Whole account | The two US sales campaigns | Age 65+ only |
+|---|---|---|---|
+| Spent | £693.05 ($912) | £299.09 ($394) | £137.33 ($181) |
+| Cost per 1,000 views | £41.56 ($54.68) | n/a | £49.58 ($65.24) |
+| People who landed on the store | 239 | 56 | 45 |
+| Cost per person landing | £2.90 ($3.82) | £5.34 ($7.03) | £3.05 ($4.02) |
+| Add to carts | 21 | 4 | 6 |
+| Sales | 3 | 3 | 3 |
+| Cost per sale | £231 ($304) | £99.70 ($131) | n/a |
+
+- Correction: the account's lifetime spend is £693, not £297. The £299 is the two US sales campaigns that produced the 3 sales.
+  The other £394 is earlier spend on campaigns not in the current list; it produced no sales. Not broken down.
+- All 3 sales came from people aged 65+.
+
+## Benchmarks (search results, pages not opened)
+
+- Median for 40,000+ online stores on Meta (Triple Whale, Aug 2025 to Jul 2026): $15.06 per 1,000 views, 1.53% of visitors buy, $38.99 per sale.
+- Health and wellness: $21.80 per 1,000 views, $40.53 per sale, 1.5% buy.
+- "Electronics and medical devices": median $51.86 per sale.
+- These are averages over mostly cheap products. Our account pays about 2.5x to 3.6x the benchmark price per 1,000 views.
+- Expensive products: vendor blogs quote 0.5%–1.5% of visitors buying. One of them admits it could not trace that range to real data.
+- No published cost per sale for over-the-counter hearing aids on Meta was found.
+
+## What a real hearing aid company spent (SEC filings, quoted in search results)
+
+Eargo, a public US company selling hearing aids direct to buyers:
+
+| Year | Sales and marketing spend | Systems shipped | Marketing spend per system |
+|---|---|---|---|
+| 2019 | $35.7M | 22,787 | about $1,567 |
+| 2020 | $49.5M | 38,243 | about $1,294 |
+| 2021 | $85.8M | 45,136 | about $1,901 |
+
+- The per-system figure is my division. It includes sales staff, not only adverts.
+- Returns by quarter in 2021–2022: 23% to 46%.
+- Eargo's aids sold for roughly $1,500–$3,000 (from memory, not checked), so it is a pricier product than a $250 pair.
+- Audiology clinics: one agency quotes $200–$500+ to win a new patient (agency claim).
+
+## The sum
+
+Cost per sale = cost per store visitor ÷ share of visitors who buy.
+
+At our 65+ cost of about $4 (£3) per visitor:
+
+| If this share of visitors buy | Cost per sale | 10 sales cost |
+|---|---|---|
+| 0.5% | $800 (£608) | $8,000 (£6,080) |
+| 1.0% | $400 (£304) | $4,000 (£3,040) |
+| 1.5% | $267 (£203) | $2,670 (£2,030) |
+| 2.5% | $160 (£122) | $1,600 (£1,216) |
+
+Break-even is $157 (£119) per sale before refunds, or about $95 (£72) after refunds.
+So at $4 a visitor we would need about 2.5% of visitors to buy just to break even, and about 4.2% after refunds.
+
+Turned around: to break even at a 1.5% buy rate, a visitor must cost no more than about $2.36 (£1.79),
+or about $1.43 (£1.09) once refunds are counted.
+
+## Meta's own rule
+
+Meta's help centre says to wait for "around 50 optimization events" before judging cost per result (verified).
+Fifty sales at $157 each is about $7,850 (£5,970). At $267 each it is about $13,350 (£10,150).
+
+## A risk that could raise the cost further
+
+Meta sorts stores into categories. "Health and wellness" stores can have "specific mid and lower funnel events" restricted (verified, Meta help centre).
+If that hit a hearing aid store, Meta could not be told to find buyers, only clickers. Whether it applies to hearing aids: not found.
+
+## A cheaper way to find out
+
+Stage 1, about $400 (£304): buys roughly 100 visitors. Too few to judge sales, but it shows the cost per visitor.
+- If a visitor costs more than about $2.36 (£1.79), stop. The sums cannot work at a normal buy rate.
+- If a visitor costs less, go on to stage 2: spend up to about $1,600 (£1,216) more and count sales.
+
+Stock (10 units, about $720 / £547) is still needed before stage 1.
+
+## Sources
+
+- Meta Ads account 27786438331011901, lifetime figures
+- https://www.facebook.com/business/help/1707952432550214 (cost per optimization event)
+- https://www.facebook.com/business/help/511197658391698 (data sharing restrictions by category)
+- https://www.sec.gov/Archives/edgar/data/1719395/000119312522150135/d524392d10k.htm (Eargo 10-K, 2021)
+- https://www.sec.gov/Archives/edgar/data/1719395/000156459021013613/ear-10k_20201231.htm (Eargo 10-K, 2020)
+- https://www.sec.gov/Archives/edgar/data/1719395/000095017023009521/ear-20221231.htm (Eargo 10-K, 2022)
+- https://blog.coupler.io/facebook-ads-statistics/amp/
+- https://www.adbeacon.com/facebook-ads-benchmarks-2026/
+- https://qikify.com/blogs/all-articles/average-ecommerce-conversion-rate-high-ticket-sales
+- https://clicksgeek.com/industries/audiologists/
