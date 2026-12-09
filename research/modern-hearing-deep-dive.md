@@ -353,3 +353,39 @@ Only the bottom row clears the after-refund line, and only at the cheaper visito
 - https://www.grandviewresearch.com/industry-analysis/over-the-counter-hearing-aids-market-report
 - https://canadianaudiologist.ca/over-the-counter-hearing-aids-in-the-united-states-a-public-health-perspective-after-4-years/
 - https://noblegrowth.co/tools/meta-ads-benchmarks/
+
+---
+
+# Round 4: the $4-a-visitor figure came from the wake band, not hearing aids (9 Dec 2026)
+
+The user pointed out that "you pay about $4 per visitor" was measured on a different product. That is correct. Reworked below.
+
+Cost per visitor = price to show the ad to 1,000 people ÷ how many of those 1,000 land on the store.
+
+- Price to show ads: partly carries over (same account, same country, same age group, but it moves with season and ad quality).
+- Share who click and land: does not carry over. It depends on the ad and the product.
+- Share who buy: does not carry over either.
+
+## Spread between ads for the same product (verified, Meta Ads, wake band)
+
+| Ad | Month | Price per 1,000 views | Share who landed | Cost per visitor |
+|---|---|---|---|---|
+| photo 1 done | Aug | £37.92 ($50) | 2.5% | £1.55 ($2.04) |
+| photo 3 | Aug | £45.94 ($60) | 1.9% | £2.43 ($3.20) |
+| v3 R3 Whiteboard | Nov | £37.71 ($50) | 1.1% | £3.38 ($4.44) |
+| v3 R4 Comic | Nov | £27.73 ($36) | 0.5% | £5.23 ($6.88) |
+| v3 Angle 3:1 | Nov | £86.83 ($114) | 1.5% | £5.62 ($7.40) |
+
+Same product, 3.5x difference in visitor cost depending on the ad. So $4 is an average of old ads, not a fixed cost.
+
+## What a hearing aid ad would need (estimates, assuming 1.5% of visitors buy)
+
+| Price per 1,000 views | Share that must land to break even before refunds ($2.36 a visitor) | To break even after refunds ($1.43 a visitor) |
+|---|---|---|
+| $50 (August level) | 2.1% | 3.5% |
+| $65 (over-65 average) | 2.8% | 4.5% |
+| $90 (late November level) | 3.8% | 6.3% |
+
+Best ad so far landed 2.5%. So break-even before refunds is within reach of the best past ad at August prices; break-even after refunds needs better than anything the account has done, or a buy rate above 1.5%.
+
+Correction to round 2 and 3: "the sums don't work at your ad costs" was too strong. Correct wording: unproven. A small test is the only way to know.
