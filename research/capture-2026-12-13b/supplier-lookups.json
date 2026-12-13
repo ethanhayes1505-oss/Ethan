@@ -1,0 +1,477 @@
+[
+ {
+  "id": "D1",
+  "what_it_is": "Inflatable lumbar traction/decompression belt worn around the lower back (store page does not state form; inferred).",
+  "listings": [
+   {
+    "title": "OEM Decompression Belt Spinal Traction Device Inflatable Lumbar Support Belt",
+    "price_low_usd": 14.9,
+    "price_high_usd": 14.9,
+    "min_order": "50 Pieces",
+    "url": "https://wuxinmed.en.made-in-china.com/product/wAiYDpMxqGRk/China-OEM-Decompression-Belt-Spinal-Traction-Device-Back-Brace-Belt-Inflatable-Lumbar-Support-Belt-for-Lower-Back-Pain-Relief-Women-Men.html"
+   },
+   {
+    "title": "New Lumbar Traction Massager with Red Light Airbag Support, Inflatable Waist Belt with Vibration and Heating",
+    "price_low_usd": 27,
+    "price_high_usd": 27,
+    "min_order": "1 Piece",
+    "url": "https://wfgd888.en.made-in-china.com/product/tAhYqLaUvdpk/China-New-Lumbar-Traction-Massager-with-Red-Light-Airbag-Support-Inflatable-Waist-Massage-Belt-with-Vibration-and-Heating-Function.html"
+   },
+   {
+    "title": "Inflatable Lumbar Traction Waist Protect Belts",
+    "price_low_usd": 5.2,
+    "price_high_usd": 5.2,
+    "min_order": "200 Pieces",
+    "url": "https://www.made-in-china.com/product/Inflatable-Lumbar-Traction-Waist-Protect-Belts-LnfYBkebgAVv.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 15,
+  "match": "close match",
+  "packed_weight_guess_g": 500,
+  "notes": "Store page does not say what the device is, so the inflatable belt is an inference. Medical claims (sciatica, herniated disc) are risky for ads; rechargeable versions carry batteries."
+ },
+ {
+  "id": "D2",
+  "what_it_is": "Wireless rechargeable EMS/TENS lower-back stimulator, with a charging case and gel pads per the store.",
+  "listings": [
+   {
+    "title": "Wireless EMS Muscle Stimulator Unit Device Lower Back Massager Lumbar Heating Patch Device",
+    "price_low_usd": 15.48,
+    "price_high_usd": 15.48,
+    "min_order": "100 Pieces",
+    "url": "https://skylark6.en.made-in-china.com/product/gwFfuhbHECrU/China-Wireless-EMS-Muscle-Stimulator-Unit-Device-Lower-Back-Massager-Lumbar-Menstrual-Heating-Patch-Device-Tens-Period-Pain-Relief.html"
+   },
+   {
+    "title": "Portable EMS Muscle Stimulator Massage Pad Mini Neck Back Wrist Body Tens Massager",
+    "price_low_usd": 10.28,
+    "price_high_usd": 12.1,
+    "min_order": "2 Pieces",
+    "url": "https://pentasmart.en.made-in-china.com/product/hGYURQrJIKcj/China-Portable-EMS-Muscle-Stimulator-Massage-Pad-Mini-Neck-Back-Wrist-Body-Tens-Massager.html"
+   },
+   {
+    "title": "Wireless Heating Vibration EMS Therapy Waist Belt Massager",
+    "price_low_usd": 14,
+    "price_high_usd": 14,
+    "min_order": "100 Pieces",
+    "url": "https://nyy28777hexi.en.made-in-china.com/product/qzxUyhrEsGWe/China-Wireless-Heating-Vibration-EMS-Therapy-Waist-Belt-Massager.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 12,
+  "match": "similar item only",
+  "packed_weight_guess_g": 300,
+  "notes": "No listing confirmed a dual-pod design with a charging case; price is for a basic EMS unit. Lithium battery shipping and muscle-stimulation pain claims need care."
+ },
+ {
+  "id": "D3",
+  "what_it_is": "Unknown: store page could not be read; likely a wearable neck EMS/TENS massager (guess).",
+  "listings": [
+   {
+    "title": "Rechargeable EMS Stimulator Tens Massager Belt USB Portable Neck Massager",
+    "price_low_usd": 2.7,
+    "price_high_usd": 3.19,
+    "min_order": "50 Pieces",
+    "url": "https://chenfengweilai.en.made-in-china.com/product/ZrPYiRtTJNWu/China-Rechargeable-EMS-Stimulator-Tens-Massager-Belt-USB-Portable-Neck-Massager-Electric-Neck-Message.html"
+   },
+   {
+    "title": "Smart Gift EMS Support Machine Wireless Rechargeable Neck Back Massager",
+    "price_low_usd": 20,
+    "price_high_usd": 20,
+    "min_order": "20 Sets",
+    "url": "https://cnkangyijian.en.made-in-china.com/product/rZcTUmgxTERX/China-Smart-Gift-EMS-Support-Machine-Wireless-Rechargeable-Neck-Back-Massager.html"
+   },
+   {
+    "title": "Ergonomic Cervical Spine Massager with Dual Red Blue Light and EMS Technology",
+    "price_low_usd": 40,
+    "price_high_usd": 40,
+    "min_order": "1 Piece",
+    "url": "https://beirelax.en.made-in-china.com/product/jzNrRHeGHLWU/China-Ergonomic-Cervical-Spine-Massager-with-Dual-Red-Blue-Light-and-EMS-Technology.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 10,
+  "match": "similar item only",
+  "packed_weight_guess_g": 250,
+  "notes": "The store pages returned 406/404, so the product type is guessed. A dizziness claim is a medical claim and is hard to advertise; the device has a battery."
+ },
+ {
+  "id": "D4",
+  "what_it_is": "Small rechargeable anti-snoring device using gentle electrical pulses via stick-on contact patches.",
+  "listings": [
+   {
+    "title": "Intelligent Silent Portable Rechargeable Anti-Snoring Device for Sleep",
+    "price_low_usd": 3.2,
+    "price_high_usd": 3.5,
+    "min_order": "50 Sets",
+    "url": "https://xmcomfortlife.en.made-in-china.com/product/kPfrdlUMJzWJ/China-Intelligent-Silent-Portable-Rechargeable-Anti-Snoring-Device-for-Sleep.html"
+   },
+   {
+    "title": "New Contec Slp10 Anti Snore Sleep Health Care Snoring Stopper Sleep Apnea",
+    "price_low_usd": 12,
+    "price_high_usd": 16,
+    "min_order": "2 Pieces",
+    "url": "https://contecmedical.en.made-in-china.com/product/VmWrJxecJlhy/China-New-Contec-Slp10-Anti-Snore-Sleep-Health-Care-Snoring-Stopper-Sleep-Apnea.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 4,
+  "match": "similar item only",
+  "packed_weight_guess_g": 150,
+  "notes": "Listings did not confirm stimulation or patches; the cheapest one may be a different mechanism. Sleep apnoea claims are a medical claim, and the device has a battery."
+ },
+ {
+  "id": "E1",
+  "what_it_is": "Flexible red/near-infrared LED therapy wrap (660/850nm) for hands and wrists; store JSON confirms TheraWrap at $139.96 but gives no description.",
+  "listings": [
+   {
+    "title": "660nm 850nm LED Therapy Pad Red Light Infrared Wrap for Pain Relief",
+    "price_low_usd": 129,
+    "price_high_usd": 139,
+    "min_order": "1 piece",
+    "url": "https://whhnc8.en.made-in-china.com/product/dOoTplSulzhv/China-660nm-850nm-LED-Therapy-Pad-Red-Light-Infrared-Wrap-for-Pain-Relief.html"
+   },
+   {
+    "title": "Factory OEM ODM 660nm 850nm LED Red Light Therapy Arm Wrap",
+    "price_low_usd": 16,
+    "price_high_usd": 35,
+    "min_order": "1 piece",
+    "url": "https://welltekcn.en.made-in-china.com/product/CaQpNngcvGYS/China-Factory-OEM-ODM-660nm-850nm-Fat-Burning-Idea-LED-Red-Light-Therapy-Arm-Wrap-for-Weight-Lose.html"
+   },
+   {
+    "title": "Red Light Therapy Vibration Brace Wrap for Joint Pain Relief",
+    "price_low_usd": 69,
+    "price_high_usd": 99,
+    "min_order": "1 piece",
+    "url": "https://whhnc8.en.made-in-china.com/product/RFnabIhyhMAz/China-Red-Light-Therapy-Vibration-Brace-Wrap-for-Joint-Pain-Relief.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 30,
+  "match": "similar item only",
+  "packed_weight_guess_g": 550,
+  "notes": "No hand/wrist-specific wrap found; the arm wrap ($16-35) is closest in size, while the $129-139 listings are retail-like pricing. Health claims (numbness, carpal tunnel) are a compliance risk, and it has a battery."
+ },
+ {
+  "id": "E2",
+  "what_it_is": "Unknown: the store JSON has no description. Sibling product 'Red Light Pro' suggests ThermaPro is a red-light/heat therapy pad, so I priced that kind of item.",
+  "listings": [
+   {
+    "title": "Junneeled 60PCS 660nm 850nm Red Light Therapy Pad for Home Use",
+    "price_low_usd": 12,
+    "price_high_usd": 13,
+    "min_order": "1 piece",
+    "url": "https://junneeled.en.made-in-china.com/product/mgbRSivrJDhx/China-Junneeled-Reliable-60PCS-660nm-850nm-Red-Light-Therapy-Pad-for-Home-Use.html"
+   },
+   {
+    "title": "OEM ODM 660nm/880nm LED 6000mAh Pain Relief Red Light Therapy Waist Pad",
+    "price_low_usd": 39,
+    "price_high_usd": 45,
+    "min_order": "2 pieces",
+    "url": "https://tjkonbest.en.made-in-china.com/product/ZapRuXqAgzrv/China-OEM-ODM-660nm-880nm-LED-6000mAh-Pain-Relief-Red-Light-Therapy-Waist-Pad.html"
+   },
+   {
+    "title": "Iluxred Red Light Therapy Belt Adjustable Brightness Pulse Wearable Pad",
+    "price_low_usd": 55,
+    "price_high_usd": 68,
+    "min_order": "1 set",
+    "url": "https://iluxred.en.made-in-china.com/product/MuCpsBloEnkP/China-Iluxred-OEM-ODM-Red-Light-Therapy-Belt-Adjustable-Brightness-Pulse-Function-Wearable-Infrared-Therapy-Pad.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 40,
+  "match": "similar item only",
+  "packed_weight_guess_g": 600,
+  "notes": "The product's physical form could not be confirmed, so this is a guess based on the store's other red-light item. Fibromyalgia pain claims are a medical-claim risk and the item has a battery."
+ },
+ {
+  "id": "E3",
+  "what_it_is": "Unknown: the store JSON has no description. Name and ad copy ('red light pads') suggest a red-light/near-infrared pad set for nerve pain, so I priced that kind of item.",
+  "listings": [
+   {
+    "title": "Multi-Function LED High Power Portable Body Care Red Light Therapy Pad",
+    "price_low_usd": 83,
+    "price_high_usd": 88,
+    "min_order": "1 piece",
+    "url": "https://33807293d7972c18.en.made-in-china.com/product/dOutcZsPSlfK/China-Multi-Function-LED-Mask-High-Power-Portable-Body-Care-Red-Light-Therapy-Pad.html"
+   },
+   {
+    "title": "Iluxred Red Light Therapy Belt Adjustable Brightness Pulse Wearable Pad",
+    "price_low_usd": 55,
+    "price_high_usd": 68,
+    "min_order": "1 set",
+    "url": "https://iluxred.en.made-in-china.com/product/MuCpsBloEnkP/China-Iluxred-OEM-ODM-Red-Light-Therapy-Belt-Adjustable-Brightness-Pulse-Function-Wearable-Infrared-Therapy-Pad.html"
+   },
+   {
+    "title": "OEM ODM 660nm/880nm LED 6000mAh Pain Relief Red Light Therapy Waist Pad",
+    "price_low_usd": 39,
+    "price_high_usd": 45,
+    "min_order": "2 pieces",
+    "url": "https://tjkonbest.en.made-in-china.com/product/ZapRuXqAgzrv/China-OEM-ODM-660nm-880nm-LED-6000mAh-Pain-Relief-Red-Light-Therapy-Waist-Pad.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 45,
+  "match": "similar item only",
+  "packed_weight_guess_g": 700,
+  "notes": "Form unconfirmed, so this is a category guess. Neuropathy claims are a medical-claim risk, and the item has a battery."
+ },
+ {
+  "id": "E4",
+  "what_it_is": "Electronic in-ear hearing protection earbuds for shooting and hunting (sound amplification plus loud-noise limiting).",
+  "listings": [
+   {
+    "title": "Wireless Earplugs Earphone for Hunting and Shooting, In-Ear, Low Power Consumption",
+    "price_low_usd": 12.58,
+    "price_high_usd": 12.58,
+    "min_order": "100 pieces",
+    "url": "https://pensvox.en.made-in-china.com/product/hQyRKGuvsJrg/China-Shen-Zhen-Wireless-Earplugs-Earphone-for-Hunting-and-Shooting-with-in-Ear-Low-Power-Consumption.html"
+   },
+   {
+    "title": "Best Custom Ear Plugs, Custom Mold Hearing Protection",
+    "price_low_usd": 16.5,
+    "price_high_usd": 16.5,
+    "min_order": "500 pieces",
+    "url": "https://pensvox.en.made-in-china.com/product/HQepAnUORJRM/China-Best-Custom-Ear-Plugs-with-a-Full-Range-of-High-Quality-Custom-Mold-Hearing-Protection.html"
+   },
+   {
+    "title": "Raytalk Rugged In-Ear Foam Earbuds for Communication",
+    "price_low_usd": 13.66,
+    "price_high_usd": 13.66,
+    "min_order": "50 pieces",
+    "url": "https://raytalk.en.made-in-china.com/product/eUCptIQlhocK/China-Raytalk-Rugged-in-Ear-Foam-Earbuds-with-Compatible-with-3-5mm-2-5mm-Jacks-for-Communication.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 13,
+  "match": "similar item only",
+  "packed_weight_guess_g": 150,
+  "notes": "The shooting-specific listing is a similar item only, and its noise-reduction (NRR) rating is not shown. Safety or NRR claims need testing, and it has a battery."
+ },
+ {
+  "id": "G1",
+  "what_it_is": "Plain lightweight pure copper anklet chain for men or women.",
+  "listings": [
+   {
+    "title": "Bohemia Beads Turquoise Stone Beads Silver and Gold Metal Chain Copper Anklet",
+    "price_low_usd": 0.84,
+    "price_high_usd": 0.97,
+    "min_order": "12 pieces",
+    "url": "https://skylark6.en.made-in-china.com/product/DOXGETlVYwpJ/China-Bohemia-Beads-Turquoise-Stone-Beads-Silver-and-Gold-Metal-Chain-Copper-Anklet.html"
+   },
+   {
+    "title": "Cuban Link Diamond CZ Crystal Anklet Bracelet for Women",
+    "price_low_usd": 2.62,
+    "price_high_usd": 3.08,
+    "min_order": "30 pieces",
+    "url": "https://seami-jewelry.en.made-in-china.com/product/IwAtTZaDCOhl/China-Cuban-Link-Diamond-CZ-Crystal-Anklet-Bracelet-for-Women-Design.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 1,
+  "match": "similar item only",
+  "packed_weight_guess_g": 30,
+  "notes": "No plain pure copper anklet found; listings are beaded or plated fashion anklets, so the price is a rough low-end proxy. Skin-contact or allergy claims need care."
+ },
+ {
+  "id": "G2",
+  "what_it_is": "Small crescent (half-moon) shoulder bag with a top zip.",
+  "listings": [
+   {
+    "title": "Premium Leather Crescent Shoulder Bag for Women Factory Direct Wholesale",
+    "price_low_usd": 6.68,
+    "price_high_usd": 6.68,
+    "min_order": "2 pieces",
+    "url": "https://junzhanleather.en.made-in-china.com/product/epRrTXDogvht/China-Premium-Leather-Crescent-Shoulder-Bag-for-Women-Factory-Direct-Wholesale.html"
+   },
+   {
+    "title": "Lightweight Crescent Shoulder Bag with Luxury Chain Design",
+    "price_low_usd": 10,
+    "price_high_usd": 12,
+    "min_order": "1 piece",
+    "url": "https://lydianzi.en.made-in-china.com/product/gdzaNDSTLOGw/China-Lightweight-Crescent-Shoulder-Bag-with-Luxury-Chain-Design.html"
+   },
+   {
+    "title": "Rhombus Soft Leather Single Shoulder Adjustable Women Bag Baguette Crescent Bag",
+    "price_low_usd": 4.8,
+    "price_high_usd": 6,
+    "min_order": "300 pieces",
+    "url": "https://hopesbag.en.made-in-china.com/product/fxLRuaPrtgUG/China-Rhombus-Soft-Leather-Single-Shoulder-Adjustable-Women-Bag-Baguette-Crescent-Bag.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 8,
+  "match": "close match",
+  "packed_weight_guess_g": 450,
+  "notes": "Same crescent shape, though top-zip closure is not confirmed on the listings. Low MOQs are available."
+ },
+ {
+  "id": "G3",
+  "what_it_is": "Firm high-arch (35 mm) sports insole for tennis and pickleball, sold as a pair.",
+  "listings": [
+   {
+    "title": "Plantar Fasciitis Arch Support Half Insole for Flat Feet High Arch Pain Relieve",
+    "price_low_usd": 0.35,
+    "price_high_usd": 0.82,
+    "min_order": "50 pairs",
+    "url": "https://hollywarm.en.made-in-china.com/product/ZOGaEhLcHjtU/China-Plantar-Fasciitis-Arch-Support-Half-Insole-for-Flat-Feet-High-Arch-Pain-Relieve-Flat-Arch-Pad-Orthotic-Shoe-Insert.html"
+   },
+   {
+    "title": "Custom High Density Memory Foam Sports Insole Unisex Arch Support Shock Absorption",
+    "price_low_usd": 2,
+    "price_high_usd": 3.5,
+    "min_order": "1,000 pairs",
+    "url": "https://yuetekeji.en.made-in-china.com/product/AfsUHbeEgoYS/China-Custom-High-Density-Memory-Foam-Sports-Insole-Unisex-Arch-Support-Shock-Absorption.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 1.5,
+  "match": "similar item only",
+  "packed_weight_guess_g": 150,
+  "notes": "Same category, but the 35 mm arch height and firmness are not confirmed. Avoid medical claims such as plantar fasciitis relief."
+ },
+ {
+  "id": "G4",
+  "what_it_is": "Celtic witch knot pendant necklace with a birthstone.",
+  "listings": [
+   {
+    "title": "Dainty Birthstone Jewelry 18K PVD Gold Plated Stainless Steel Colorful Marquise CZ Necklace",
+    "price_low_usd": 2.92,
+    "price_high_usd": 3.21,
+    "min_order": "6 pieces",
+    "url": "https://asonjewelry.en.made-in-china.com/product/EPyUpMvxaGkB/China-Dainty-Birthstone-Jewelry-18K-PVD-Gold-Plated-Stainless-Steel-Colorful-Marquise-CZ-Necklace.html"
+   },
+   {
+    "title": "Fashion Statement Bijoux Constellations 925 Sterling Silver Zodiac Birthstone Necklace",
+    "price_low_usd": 10.23,
+    "price_high_usd": 11.57,
+    "min_order": "30 pieces",
+    "url": "https://gzpeishang.en.made-in-china.com/product/URKrijpcJPVm/China-Fashion-Statement-Bijoux-Constellations-Fine-Jewelry-925-Sterling-Silver-Star-Sign-Custom-Gold-Plated-Zodiac-Birthstone-Necklace.html"
+   },
+   {
+    "title": "Dainty Sterling Silver Chain Infinity Knot Pendant Necklace for Women",
+    "price_low_usd": 6,
+    "price_high_usd": 8,
+    "min_order": "30 pieces",
+    "url": "https://goodlinessjew.en.made-in-china.com/product/tFofMEqyZpVk/China-Dainty-Sterling-Silver-Chain-Infinity-Knot-Pendant-Necklace-for-Women.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 4,
+  "match": "similar item only",
+  "packed_weight_guess_g": 30,
+  "notes": "No witch knot pendant found; these are birthstone necklaces and knot-style pendants separately. Price depends on material (steel versus 925 silver) and the custom pendant would likely need tooling."
+ },
+ {
+  "id": "F1",
+  "what_it_is": "Small ~230 g water-based air freshener/purifier used with essential oils (water-filled bowl type, not an electronic purifier).",
+  "listings": [
+   {
+    "title": "Mini Humidifier and purifier, factory-direct (Global Sources, from search result)",
+    "price_low_usd": 6.8,
+    "price_high_usd": 7.3,
+    "min_order": "12 pieces",
+    "url": "https://www.globalsources.com/product/humidifier_1201332234f.htm"
+   },
+   {
+    "title": "Wholesale Price Air Freshener Fragrance 300ml Aroma Diffuser Ultrasonic Mini Humidifier (Global Sources)",
+    "price_low_usd": 6,
+    "price_high_usd": 6,
+    "min_order": "not shown",
+    "url": "https://www.globalsources.com/Aroma-diffuser/Mini-Humidifier-1193400212p.htm"
+   },
+   {
+    "title": "Portable Ozone Purifier Generator for Air and Water (Made-in-China)",
+    "price_low_usd": 15.5,
+    "price_high_usd": 15.5,
+    "min_order": "1 piece",
+    "url": "https://sznanbai.en.made-in-china.com/product/AXInwzBThshm/China-Portable-Ozone-Purifier-Generator-for-Air-and-Water.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 7,
+  "match": "similar item only",
+  "packed_weight_guess_g": 400,
+  "notes": "Made-in-China had no true water-based air washer; the figures are mini humidifier/diffuser prices, partly from a search result. Air purification claims are risky to make, and the ozone units shown are not a safe substitute."
+ },
+ {
+  "id": "F2",
+  "what_it_is": "A Find My-compatible wallet tracker card plus a key tag, sold as a set with a wireless charger.",
+  "listings": [
+   {
+    "title": "T-Mark Wireless Anti Lost Find My Tag Smart Wallet Tracker Card",
+    "price_low_usd": 7,
+    "price_high_usd": 8,
+    "min_order": "10 pieces",
+    "url": "https://tmarktracker.en.made-in-china.com/product/JtbYFiOMAeVP/China-T-Mark-Wireless-Anti-Lost-Find-My-Tag-Smart-Wallet-Tracker-Card.html"
+   },
+   {
+    "title": "FCC CE RoHS Certified Smart Tag Tracker Global Locator No SIM Card Required",
+    "price_low_usd": 1.99,
+    "price_high_usd": 2.99,
+    "min_order": "5 pieces",
+    "url": "https://honeycommiot.en.made-in-china.com/product/NPwUsJIdrHkp/China-FCC-CE-RoHS-Certified-Smart-Tag-Tracker-Global-Locator-No-SIM-Card-Required.html"
+   },
+   {
+    "title": "Find My Certified Item Tracker, Smart Location Tracking Tag",
+    "price_low_usd": 2.95,
+    "price_high_usd": 3.85,
+    "min_order": "100 sheets",
+    "url": "https://huntoo.en.made-in-china.com/product/FROrTKbhMDVj/China-Find-My-Certified-Item-Tracker-Smart-Location-Tracking-Tag-with-Precision-Finding-Private-Mold-Support-Logo-Customization.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 11,
+  "match": "close match",
+  "packed_weight_guess_g": 150,
+  "notes": "Card about $7-8 plus a tag about $3 plus a wireless charger (not priced, about $1-2 assumed), so about $11 per set. Contains batteries and wireless radios; needs FCC and similar certification, and a Find My claim needs genuine MFi certification."
+ },
+ {
+  "id": "F3",
+  "what_it_is": "Set of 3 washable, reusable absorbent puppy potty pads.",
+  "listings": [
+   {
+    "title": "Wholesale Pet Training Cleaning Supplies Washable Reusable Dog PEE Pad",
+    "price_low_usd": 1.34,
+    "price_high_usd": 2.14,
+    "min_order": "50 Pieces",
+    "url": "https://selfaiding.en.made-in-china.com/product/FmUYlKxVHoci/China-Wholesale-Pet-Training-Cleaning-Supplies-Washable-Reusable-Dog-PEE-Pad.html"
+   },
+   {
+    "title": "Washable PEE Pad 2 Pack Floral Pattern Reusable Puppy Training Pads",
+    "price_low_usd": 2.39,
+    "price_high_usd": 2.39,
+    "min_order": "5 Pieces",
+    "url": "https://rongtengpet.en.made-in-china.com/product/WRNUjuwAfskp/China-Washable-PEE-Pad-2-Pack-Floral-Pattern-PEE-Mat-for-Dogs-and-Cats-Super-Absorbent-Reusable-Puppy-Training-Pads.html"
+   },
+   {
+    "title": "Extra-Absorbent Washable Dog PEE Pad Reusable Washable Pet Potty Pad",
+    "price_low_usd": 1.05,
+    "price_high_usd": 2.25,
+    "min_order": "200 Pieces",
+    "url": "https://mokofuwa.en.made-in-china.com/product/bXMnxKcrZwYk/China-Extra-Absorbent-Washable-Dog-PEE-Pad-Reusable-Washable-Pet-Potty-Pad.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 5,
+  "match": "close match",
+  "packed_weight_guess_g": 600,
+  "notes": "Single pads run about $1.3-2.4, so a set of 3 is roughly $4-6 depending on size and layers. Larger 4-layer pads cost $7+ each, so check the size."
+ },
+ {
+  "id": "F4",
+  "what_it_is": "Expandable carry-on travel backpack (24 to 35 L) with zip expansion.",
+  "listings": [
+   {
+    "title": "OEM Expandable Travel Backpack Large Capacity Waterproof Multi-Functional",
+    "price_low_usd": 26.46,
+    "price_high_usd": 28.79,
+    "min_order": "100 pieces",
+    "url": "https://geyang-bag.en.made-in-china.com/product/YRwUsVrKfqhc/China-OEM-Expandable-Travel-Backpack-Large-Capacity-Waterproof-Multi-Functional-Travel-Storage-Hiking-Bag.html"
+   },
+   {
+    "title": "High Quality Travel Anti-Theft Dry Wet Separation Expandable Compression Laptop Backpack",
+    "price_low_usd": 31,
+    "price_high_usd": 44,
+    "min_order": "3 pieces",
+    "url": "https://tuwai888.en.made-in-china.com/product/KUtRXjyYSCkF/China-High-Quality-Travel-Anti-Heft-Dry-Wet-Separation-Expandable-Compression-Laptop-Backpack.html"
+   },
+   {
+    "title": "Rucksack Backpack Customized Logo Waterproof Polyester Expandable for Flight Travel",
+    "price_low_usd": 13.8,
+    "price_high_usd": 15.7,
+    "min_order": "1 piece",
+    "url": "https://rojaleather.en.made-in-china.com/product/SgOpyMjAfDcx/China-Rucksack-Backpack-Customized-Logo-Waterproof-Polyester-Expandable-Feather-for-Flight-Travel-and-Men.html"
+   }
+  ],
+  "unit_cost_estimate_usd": 30,
+  "match": "close match",
+  "packed_weight_guess_g": 1300,
+  "notes": "Premium-feel bags with good materials cost about $26-45 at small orders; cheap ones are $7-15 but lower quality. Bulky and heavier to ship."
+ }
+]
