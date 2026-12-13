@@ -27,12 +27,49 @@ How many other stores are running the product does not matter. It is not checked
 | E | Supplier needs a big first order | More money tied up before the first sale | Suggested |
 | F | Supplier price not found | Mark-up and profit are a guess until a supplier quotes | Suggested |
 
-## Good signs (move a product up the list)
+## Proof it is already selling (from other sellers' methods)
 
-| # | Sign | Source |
+A product that passes more of these moves up the list. None of them is a must.
+
+| # | Check | Pass mark | Who says it |
+|---|---|---|---|
+| P1 | Solves a clear pain or problem | You can name the problem in one line | Anthony Camacho, Elon Moose |
+| P2 | Ad age | Running 7 days or more (30+ is stronger) | Anthony Camacho |
+| P3 | Ad rating in GetHookd | 3 stars or more | Anthony Camacho |
+| P4 | Brand is spending | Brand has 50 or more active ads | Anthony Camacho |
+| P5 | Store traffic | 400K+ visitors a month, with half or more coming from ads | Anthony Camacho |
+| P6 | Weak competitor still selling | Poor website or weak ads, but still getting sales | Davie Fogarty |
+| P7 | Bought again | Something people re-order | One seller on X (name not confirmed) |
+| P8 | Easy to show working in a short video | Yes or no | Suggested |
+
+Notes on the mark-up rule: the 3 times figure matches a common rule on X (about 67% margin).
+One French checklist asks for 4 times minimum and 5 times ideal. One podcast host says "buy for 1, sell for 5".
+
+Extra warning flags from the same research: patented products, and products that spoil.
+These are covered under flags C and D above.
+
+All seller figures above come from search summaries of their posts, not the full posts.
+Their income claims are their own and are not verified.
+
+## GetHookd settings for the capture
+
+Set these before capturing, so the note only holds ads worth checking.
+
+| Filter | Setting | Why |
 |---|---|---|
-| i | The ad has been running 30 days or more | Suggested |
-| ii | Easy to show working in a short video | Suggested |
+| Channels | Facebook, Instagram | Where you advertise |
+| Language | English | US buyers |
+| Country | United States | US buyers |
+| Run Time | Minimum 7 days | Camacho's rule |
+| Performance Score | 3 stars or more | Camacho's rule |
+| Brand active ads | More than 50 | Camacho's rule |
+| Technology | Shopify | Store prices can be read automatically |
+| Page Type | Product Page | The link goes straight to the product and its price |
+| Limit Ads Per Brand | 1 | Stops one brand filling the page with duplicates |
+
+Other GetHookd tools worth using: Shops (store traffic, best-seller list with US prices),
+Saved filters (a filtered view can be shared as a link), and the Claude connection (MCP),
+which needs an annual plan, monthly Team or Agency, or the free trial.
 
 ## Your additions
 
