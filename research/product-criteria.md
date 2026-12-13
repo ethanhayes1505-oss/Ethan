@@ -37,7 +37,7 @@ A product that passes more of these moves up the list. None of them is a must.
 | P2 | Ad age | Running 7 days or more (30+ is stronger) | Anthony Camacho |
 | P3 | Ad rating in GetHookd | 3 stars or more | Anthony Camacho |
 | P4 | Brand is spending | Brand has 50 or more active ads | Anthony Camacho |
-| P5 | Store traffic | 400K+ visitors a month, with half or more coming from ads | Anthony Camacho |
+| P5 | Store traffic | 100K+ visitors a month, with half or more coming from ads | Yours (Anthony Camacho uses 400K+) |
 | P6 | Weak competitor still selling | Poor website or weak ads, but still getting sales | Davie Fogarty |
 | P7 | Bought again | Something people re-order | One seller on X (name not confirmed) |
 | P8 | Easy to show working in a short video | Yes or no | Suggested |
