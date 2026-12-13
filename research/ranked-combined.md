@@ -14,7 +14,7 @@ How to read it
 | # | Product | Store | Sells for | Supplier cost | Mark-up | Left per sale | Flags |
 |---|---|---|---|---|---|---|---|
 | 1 | Expandable travel backpack, 24 to 35 L | blackvoyage.com | $224.98 (£171) | $30 (£23) | 7.5x | $174 (£132) | 1.3 kg, bulky to ship |
-| 2 | Inflatable back decompression belt | aurenovastore.com | $139 (£106) | $15 (£11) | 9x | $110 (£83) | Health claims. Store page does not show the device clearly, so the belt type is inferred |
+| 2 | Moved to section E (was wrongly listed as an inflatable belt) | | | | | | |
 | 3 | Garment bag that zips into a duffel | luhxe.com | $129 (£98) | $14 (£11) | 9x | $97 (£74) | Supplier wants 50 to 200 pieces |
 | 4 | Washable dog pee pads, pack of 3 | shop.puppypad.co | $99.99 (£76) | $5 to $21 (£4 to £16) | 5x to 20x | $66 to $82 (£50 to £62) | Cost depends on pad size and layers |
 | 5 | Crescent shoulder bag | emmafy.com | $99.94 (£76) | $8 (£6) | 12x | $79 (£60) | None found |
@@ -25,13 +25,13 @@ How to read it
 
 | # | Product | Store | Sells for | Supplier cost | Left per sale | Flags |
 |---|---|---|---|---|---|---|
-| 8 | Shooting-range earbuds | tryravine.com | $199.99 (£152) | $13 (£10) | $174 (£132) | Noise-protection rating needs testing. Supplier wants 50 to 100 pieces |
+| 8 | Shooting-range earbuds (corrected 13 Dec, see section E) | tryravine.com | $199.99 (£152) | $38 to $60 (£29 to £46) | $127 to $149 (£97 to £113) | Noise rating must be backed by test data. Same-looking item listed at $69.99 elsewhere |
 | 9 | Witch knot birthstone necklace | avera-paris.com | $130.93 (£100) | $4 (£3) | $118 (£90) | Exact pendant not found, likely custom made |
 | 10 | Red light wrap for hands | kovaria.com | $139.96 (£106) | $30 (£23) | $96 (£73) | Health claims, battery |
 | 11 | Tennis arch insole | solvixgear.com | $99.98 (£76) | $1.50 (£1) | $88 (£67) | Sizes. Arch height not confirmed |
 | 12 | Water-based air freshener | petmizer.com | $99.99 (£76) | $7 (£5) | $80 (£61) | "Purifies air" claim is risky |
 | 13 | Men's cooling briefs with cold inserts | saunaprotocol.co | $92 (£70) | $4 (£3), plain briefs only | $78 (£59) | Sizes, fertility claims |
-| 14 | Twin-pod back muscle stimulator | try.nuracalm.com | $99 (£75) | $12 (£9) | $66 to $74 (£50 to £56) | Health claims, battery |
+| 14 | Twin-pod back muscle stimulator (corrected 13 Dec, see section E) | try.nuracalm.com | $99 (£75) | not found for the exact set | not scored | Health claims, battery, FDA clearance |
 | 15 | Copper anklet | helensjewelry.com | $69.99 (£53) | about $1 (£1) | $62 (£47) | Plain copper version not found. Health claims if sold for pain |
 
 ## C. Could not be scored (what the product physically is was not confirmed)
@@ -62,3 +62,20 @@ Borderline on price, not sent for lookup: clip-on earbuds $59 to $69 (vionb.com)
 Everything under about $65 fails the $53 rule and was skipped.
 
 Supplier listings for every row: `capture-2026-12-13/supplier-lookups.json` and `capture-2026-12-13b/supplier-lookups.json`.
+
+## E. Closer look at three products (13 Dec 2026)
+
+Corrections after checking store photos and the ads in the capture.
+
+| Product | Store | Sells for | Supplier cost | Left per sale | Ad in capture |
+|---|---|---|---|---|---|
+| Shooting-range earbuds (Ravine FieldOps) | tryravine.com | $199.99 (£152) | $38 at 1 piece, $60 at 200 pieces. Specs not confirmed | $127 to $149 (£97 to £113) | Running 260 days, 5 stars |
+| Neck stimulator (Sereni Stim) | aurenovastore.com | $99 (£75) | $12 to $20 (£9 to £15) | $66 to $74 (£50 to £56) | Running 79 days, 5 stars. This is the product the Aurenova ad sells |
+| Lumbar stretch cushion (Sereni Align) | aurenovastore.com | $139 (£106) | $80 for the closest cushion listings, $22 to $24 for one unverified listing | $41 to $98 (£31 to £74), not confirmed | No ad for it in the capture |
+| Twin-pod stimulator in charging case (NuraCalm DualPulse) | try.nuracalm.com | $99 (£75) | Not found for the exact set | Not scored | Running 46 days, 5 stars. Links to a sciatica page; not confirmed whether that page sells the device or the cream |
+
+Notes
+- Sereni Align is a plug-in cushion with heat, massage and a lifting stretch, not an inflatable belt. The earlier $15 cost was for the wrong item.
+- Earbuds: the earlier $13 cost was for plain earplugs. A reseller lists a same-looking ARM NEXT 27 dB earbud at $69.99 (from a search result, not confirmed). Named competitors sell around $150.
+- Lookalike retail prices at Walmart (from search results): neck stimulators $12 to $48, wireless stimulator sets with a case $29 to $50, lumbar stretch devices $49 to $90.
+- Rules (from search results, not a full read of the regulations): muscle and nerve stimulators are FDA Class II devices that need clearance. A hearing protector sold with a noise reduction rating must carry the EPA label backed by test data. How the FDA treats the stretch cushion was not confirmed.
