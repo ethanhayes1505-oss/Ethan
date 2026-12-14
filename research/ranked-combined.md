@@ -27,7 +27,7 @@ How to read it
 |---|---|---|---|---|---|---|
 | 8 | Shooting-range earbuds (corrected 13 Dec, see section E) | tryravine.com | $199.99 (£152) | $38 to $60 (£29 to £46) | $127 to $149 (£97 to £113) | Noise rating must be backed by test data. Same-looking item listed at $69.99 elsewhere |
 | 9 | Witch knot birthstone necklace | avera-paris.com | $130.93 (£100) | $4 (£3) | $118 (£90) | Exact pendant not found, likely custom made |
-| 10 | Red light wrap for hands | kovaria.com | $139.96 (£106) | $30 (£23) | $96 (£73) | Health claims, battery |
+| 10 | Red light wrap for hands (corrected 14 Dec) | kovaria.com | $69.98 (£53) on seven listings, $139.96 on one | $30 (£23) | about $28 (£21) at $69.98, fails | Health claims, battery |
 | 11 | Tennis arch insole | solvixgear.com | $99.98 (£76) | $1.50 (£1) | $88 (£67) | Sizes. Arch height not confirmed |
 | 12 | Water-based air freshener | petmizer.com | $99.99 (£76) | $7 (£5) | $80 (£61) | "Purifies air" claim is risky |
 | 13 | Men's cooling briefs with cold inserts | saunaprotocol.co | $92 (£70) | $4 (£3), plain briefs only | $78 (£59) | Sizes, fertility claims |
