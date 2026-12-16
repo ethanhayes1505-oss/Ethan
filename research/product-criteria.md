@@ -76,3 +76,17 @@ which needs an annual plan, monthly Team or Agency, or the free trial.
 Add rules here, one per line.
 
 - 
+
+## Looser list (added 16 Dec 2026, at your request)
+
+A second, lower bar so more products show up. Products that only pass this bar go on a separate "looser list" and are marked as such. The main rules above are unchanged.
+
+| # | Rule | Main list | Looser list |
+|---|---|---|---|
+| 1 | Sell price | $40–$50 (£30–£38) or more | $40 (£30) or more |
+| 2 | Mark-up | 3 times or more | 3 times or more |
+| 3 | Left per sale before ads | $53 (£40) or more | $30 (£23) or more |
+| 4 | Weight | Under 2 kg | Under 2 kg |
+
+The $30 figure is suggested. It comes from Davie Fogarty's rule that an order needs about $30 or more left to pay for ads.
+The lower the amount left per sale, the cheaper each sale has to be on Meta for the product to make money.
