@@ -15,7 +15,7 @@ Checked 17 Dec 2026. US ads, active only. $1 = £0.76.
 1. **One brand already does your whole idea: Primals.** 34 products, all sold as "no plastic, no toxins": toothbrushes, floss, copper tongue scraper, shower filter, air filter, cotton boxers.
 2. **Primals does not sell kitchen items.** No utensils, no copper bottle, no cutting boards.
 3. **The kitchen brands (Woodsen, Earth Organics, Herthe, Kivori) do not sell toothbrushes.**
-4. So nobody I found sells bathroom and kitchen together as one brand. That is the gap your bundle idea sits in. This is only from the brands I found, so treat it as a lead, not proof.
+4. So no large brand I found sells bathroom and kitchen together. **Correction, later on 17 Dec:** Thallō (thallolife.com, Australia, small) sells a boar bristle electric toothbrush and a teak utensil set in one store. See microplastics-brand-review.md.
 
 ---
 

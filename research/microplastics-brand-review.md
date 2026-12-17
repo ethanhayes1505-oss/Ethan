@@ -155,3 +155,81 @@ Fine as a small add-on at checkout. I would not build a bundle around it.
 - **Horse bristle electric toothbrush (store):** $144 (£109), 499 g, comes with 2 heads, no "was" price.
 - **Claims on its page:** "protects hormones", "supports gut health", "low-EMF, 30x less electric field", "removes 10x more plaque than manual", "365-day battery per charge". Do not reuse without proof.
 - **Still missing:** Primals' "Most used landings" table, to show which product their ads push.
+
+---
+
+## Added 17 Dec (later): Primals landings, two more sellers, Alibaba suppliers
+
+### Check 1 passed: the toothbrush is what Primals advertises
+
+From your GetHookd screenshot of "Most used landings":
+
+- Every top page is a toothbrush page on try.primals.shop: "why-p…" (135 ads), "toothbr…" (118), "natural…" (111), "5-reas…" (71), "first-na…" (71), "6-reas…" (53), "electric…" (48), "8-reas…" (47).
+- Ads are spread over 129 landing pages. No page has more than 8% of the ads.
+- Most are list-style articles ("5 reasons", "6 reasons", "8 reasons", "8 things").
+- **The "7 active ads" is explained.** GetHookd counts try.primals.shop as a separate shop: 111.6K monthly visits and 2.3K live ads. The ads moved there. Primals did not stop.
+
+### Two more sellers (store pages read)
+
+| | Thallō | Sustainable Tomorrow |
+|---|---|---|
+| Website | thallolife.com | thesustainabletomorrow.com |
+| Based | Australia, prices in Australian dollars | France, prices in US dollars |
+| Electric toothbrush | A$139.99 (about $91 / £69), "was A$187.49" | $79.95–$89.95 (£61–£68) |
+| Bristles | Boar hair | Castor-oil bristles as standard. Horse hair heads sold separately |
+| Heads | 4-pack A$23.43 (about $15 / £12) | 3 for $24.95 (£19), or $9.95 (£8) on subscription |
+| Also sells | Teak utensil set A$112.42, copper tongue scraper, silk floss, microplastic guide | Toothpaste tablets, bamboo cutlery, travel case |
+| Monthly visits | 12.4K (Oct) | 16K (Nov). Between 7.6K and 19.8K all year |
+| Active ads | 27 to its own site, 170 on its page | 24 |
+| Store opened | 2026 | Toothbrush listed June 2023 |
+
+Australian dollar converted at 0.65 US dollars. That rate is my assumption, not checked.
+
+- **Thallō already sells the toothbrush and wooden utensils together.** My earlier line that nobody does both was wrong. Thallō is small and Australian.
+- **Both are small.** Sustainable Tomorrow has sold this for three years and stayed under 20K visits a month. The product alone does not make a brand big. Primals' size comes from its ad volume: 31,694 ads in a year.
+
+### Alibaba listings you sent
+
+Supplier for A and B: Zhejiang Ruthoule Electronic Technology, Wenzhou. Verified, 2 years on Alibaba, 4.8/5 from 106 ratings, 72% on-time dispatch.
+
+| | Listing A ("Powerful Sonic… LED Display") | Listing B ("V8 320 Days Battery… Wood Grain") | Listing C (bamboo with stand) |
+|---|---|---|---|
+| Price, small order | £7.05 ($9.28) for 1–49 | £7.05 ($9.28) for 1–49 | £18.20 ($23.95) for 10–99 |
+| Price, 50+ | £6.98 ($9.18) | £6.77 ($8.91) | not visible |
+| Bristle type listed | Soft | Hard | not visible |
+| Sample | not shown | Free | cut off in screenshot |
+| Reviews | 1 | 1 | none |
+
+**Left per sale** (shipping estimated at $10, card fee 2.9% + $0.30)
+
+| Sell price | With A or B | With C |
+|---|---|---|
+| $144 (£109), Primals' price | about $120 (£91) | about $106 (£80) |
+| $89.95 (£68), Sustainable Tomorrow's price | about $68 (£52) | about $53 (£40) |
+
+All pass your main rules on paper.
+
+**Problems with the listings**
+
+1. **Neither A nor B says the bristles are animal hair.** The titles say "soft bristles" and "eco-friendly". The photos show a brown head, but a photo is not proof.
+2. **B's title says "Wood Grain".** That usually means a wood-look finish on plastic, not real bamboo. A plastic handle would break the brand's whole promise.
+3. **B charges by Micro USB**, the old connector.
+4. **72% on-time dispatch.** More than 1 order in 4 leaves late.
+5. **The certificate shown is the European one (CE).** It is not a US approval.
+6. **£7 for a toothbrush sold at $144.** If it feels cheap, buyers refund.
+7. **C looks like the real bamboo one** (bamboo stand, tan and black heads) and costs 2.6 times more. I cannot confirm from the photo.
+8. **No answer yet on how orders reach US customers.** Alibaba sells in bulk. Either you hold stock in the US or the supplier posts each order.
+
+### US rule for electric toothbrushes (checked today)
+
+- The US regulator lists powered toothbrushes as Class 1 devices that do **not** need clearance before sale.
+- The maker must be registered with the regulator. Whether you as the importer must also register: not confirmed.
+- Ask the supplier for their US registration number.
+
+### Checks now
+
+| Check | Status |
+|---|---|
+| 1. Toothbrush is what drives Primals | **Passed** |
+| 2. Sample in hand: real bristle, real bamboo, does not shed | Open |
+| 3. US import rule | Half done. No clearance needed. Registration question open |
