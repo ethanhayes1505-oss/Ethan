@@ -134,3 +134,24 @@ Fine as a small add-on at checkout. I would not build a bundle around it.
 - Any DSers supplier price, delivery time to the US, or sample quality.
 - Whether Woodsen's November traffic holds after Christmas.
 - US import rules for electric toothbrushes.
+
+---
+
+## Added 17 Dec: Primals data (your GetHookd screenshot + store)
+
+| | |
+|---|---|
+| Monthly visits | 51.1K (Dec 2025) → 109.8K (May) → 267.8K (Aug, peak) → 183.1K (Oct) → 230K (Nov) |
+| Active ads, all pages | 4,523 at peak → 3,777 → chart's last point says 7 |
+| Same screen, other counts | 892–893 active on the Primals page. 1,716 active found by GetHookd |
+| New ads launched | 31,694 in 12 months. Peak month 11,093 |
+| Ads still running after 30 days | 2% (47 of 1,995). Woodsen: 18% |
+| Ad pages | 7 |
+| Reviews | 421 as of 26 Nov |
+
+- **The "7" is very likely a chart error.** The same screen counts 892+ active ads, and Meta's ad library showed dozens of Primals ads that started today (17 Dec) across five pages.
+- **A real cut did happen:** from 4,523 at peak to about 1,716 now. Reason not known.
+- **Electric toothbrush is new.** Boar version listed 30 May 2026, horse version 20 July 2026 (store). Visits roughly doubled from May onward. That lines up in time. It does not prove the toothbrush caused it.
+- **Horse bristle electric toothbrush (store):** $144 (£109), 499 g, comes with 2 heads, no "was" price.
+- **Claims on its page:** "protects hormones", "supports gut health", "low-EMF, 30x less electric field", "removes 10x more plaque than manual", "365-day battery per charge". Do not reuse without proof.
+- **Still missing:** Primals' "Most used landings" table, to show which product their ads push.
