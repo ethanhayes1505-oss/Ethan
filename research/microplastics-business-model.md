@@ -105,6 +105,12 @@ Product cost $9 to $24, card fee about $4.50. That leaves $115 to $130 before ad
 | Test ads cost more than about $100 per order at $144 | The model does not pay at that price. Try a bundle or the utensil set |
 | Head reorders do not come | It becomes a one-sale product and needs more new buyers every day |
 
+## Notes added after your reply (17 Dec)
+
+- **The 6% figure cuts both ways.** Only 6% of Americans surveyed use refillable or plastic-free personal care products. That means most people have not switched yet, so the market is open. Use it as an angle: "most people still have not made this swap". The figure covers personal care products in general, not toothbrushes alone, so do not word it as "94% brush with plastic".
+- **20,000 visits a month is enough.** The $1,000 a day sales target needs about 12,000 to 14,000. Sustainable Tomorrow's traffic would cover it if the price and order rate hold.
+- **Dentists and soft bristles.** The dental association's advice is about softness, not material. Choose the softest natural bristle the supplier offers. Keep "plastic causes cancer" and fluoride claims out of ads and off the store: they are health claims that are not proven, and Meta and US regulators act on those.
+
 ## Not checked
 
 - Real ad cost for this product. No public figure exists.
