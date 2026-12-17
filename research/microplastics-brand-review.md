@@ -233,3 +233,14 @@ All pass your main rules on paper.
 | 1. Toothbrush is what drives Primals | **Passed** |
 | 2. Sample in hand: real bristle, real bamboo, does not shed | Open |
 | 3. US import rule | Half done. No clearance needed. Registration question open |
+
+---
+
+## Added 17 Dec (later still): listing A priced for US delivery
+
+From here on, dollars only (your instruction).
+
+- Listing A with "Deliver to: US": $8.91 for 1–49, $8.82 for 50–4,999, $8.37 for 5,000–9,999, $8.28 for 10,000+.
+- That price is a 10% promotion ending 31 Dec. Normal price shown: $9.90.
+- Shipping shown as free, capped at $20 per order. Delivery to the US guaranteed by 9 Jan, about 3 weeks.
+- Left per sale with A at $8.91, shipping estimated at $10: about $121 at a $144 sell price, about $68 at $89.95.
