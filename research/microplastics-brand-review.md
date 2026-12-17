@@ -1,0 +1,136 @@
+# Honest review: toothbrush + utensils + copper bottle brand
+
+Written 17 Dec 2026. $1 = £0.76.
+
+**Where each fact comes from**
+
+- "Your GetHookd screenshots" = the four Woodsen pages you sent today. Traffic there is GetHookd's estimate.
+- "Store" = read from the brand's own product page.
+- "Search" = from a web search summary. I did not open the review pages themselves.
+- "Not checked" = I do not know yet.
+
+---
+
+## Verdict
+
+| Product | Your plan | My verdict |
+|---|---|---|
+| Wooden utensil set | Extra product | **Strongest of the three. This is the one with proof.** |
+| Brush refills (heads or 4-pack) | Upsell, repeat purchase | **Good idea. Best part of the plan.** Depends on the supplier |
+| Electric toothbrush | Main ad every time | **Not yet. Highest risk.** Three checks needed first |
+| Copper water bottle | Part of the bundle | **Weakest. Small add-on at most** |
+
+The brand idea is good. My problem is the order. The proof you have today is for utensils, not for the toothbrush.
+
+---
+
+## 1. Wooden utensils
+
+**What your Woodsen screenshots show**
+
+| | |
+|---|---|
+| Monthly visits | 19K (Aug) → 34.5K (Sep) → 66.6K (Oct) → 424.3K (Nov) |
+| Visitors from the US | 97.8% |
+| Active ads | 301 in early autumn → 3,002 now |
+| New ads launched | 11,222 in 12 months. 5,196 in November alone |
+| Where the ads send people | 96% go to the utensil set pages |
+| Ads still running after 30 days | 18% (890 of 5,005) |
+| Ad pages | 3: "Non-Toxic…", "Your Daily…", "Woodsen" |
+| Store | Shopify Plus, opened 2025. Utensil set listed 23 June 2026 |
+
+**Numbers** (from earlier work)
+
+- Sells for $99 (£75), shown as "was $198". Supplier $7.50–$12. Left per sale $74–$78 (£56–£59).
+- Passes all four of your main rules.
+
+**For**
+
+- Real, current demand, almost all from the US.
+- No health or legal problem with the product itself.
+- Light, cheap to ship, does not break.
+
+**Against**
+
+- **One team is flooding this.** Woodsen launches about 5,000 new ads a month. You would be showing ads to the same people.
+- **Only one big month.** November is gift season. I cannot tell yet if it holds in January.
+- **It is a plain product.** A Trustpilot reviewer says they found the same 7-piece set on Walmart at half the price (search).
+- **Only 18% of their ads last 30 days.** They win by testing huge numbers of ads, not by having one great ad.
+- Woodsen's reviews: GetHookd shows 4.1 from 216 reviews. Trustpilot's regional pages in search show 3.3–3.5 on a handful of reviews, with complaints about billing and no reply from support. I could not settle which is right.
+
+---
+
+## 2. Electric toothbrush as the main ad
+
+**For**
+
+- Highest price: Primals sells it at $140–$144 (£106–£109) (store).
+- Built-in repeat purchase: heads at $38–$40 (£29–£30) per 4 (store).
+- It is the most "different" product. Nobody mistakes it for a Walmart item.
+
+**Against**
+
+1. **No proof in hand yet.** I have Woodsen's numbers. I do not have Primals' numbers. You said you will send them.
+2. **Supplier not confirmed.** I never found a maker of real animal-bristle electric heads. Your DSers links need checking: what the bristles really are, and whether the heads stay in.
+3. **Dentists push back** (search). The dental association recommends soft bristles. One dentist quoted says boar bristles are "very abrasive, so they're bad for your enamel". An older source says animal bristle holds bacteria and dries slowly.
+4. **Buyer complaints on Primals' brush** (search, small sample): bristles too hard, a bristle coming loose while brushing, one "bristle lodged in my throat", heads that do not work on an Oral-B handle. At $140 those become refunds.
+5. **The claims that sell it are ones you should not use.** Primals' page says "improves hormonal balance", "protects gut & reduces inflammation", "shared by 500+ clinicians" (store). Those are health claims. Your own rule is honest ads and no copied competitor copy. Without them the ad is weaker.
+6. **Primals already runs this exact product from at least four ad pages.** You would go head-on at their best product.
+7. **Rules for selling it in the US.** From my own knowledge, not checked today: electric toothbrushes count as medical devices with the US regulator, and they have lithium batteries, which limits shipping options. Check before ordering stock.
+
+**The three checks before making it the main ad**
+
+1. Primals' GetHookd data shows the toothbrush is what their ads and traffic are built on.
+2. A sample from your supplier is in your hand: real bristle, fits, does not shed.
+3. The US import rule for electric toothbrushes is confirmed.
+
+---
+
+## 3. Brush refills as the come-back product
+
+- Primals' manual 4-pack: $38 (£29), 109 g (store). Cheap to post.
+- This is what makes a customer worth more than one order. Utensils and bottles are bought once.
+- It only works if the first brush is good. A buyer who found it too hard does not reorder.
+- Supplier cost: not checked. Send the DSers link.
+
+---
+
+## 4. Copper water bottle
+
+**Numbers**
+
+| Sell price | Left per sale |
+|---|---|
+| $74.95 (£57), Woodsen's price | $55–$56 (£42–£43) |
+| $44.95 (£34), Earth Organics' price | $26–$27 (£20–£21) |
+
+Supplier $6.25–$7.36. Shipping estimated at $10.
+
+**Against**
+
+- **Safety rule.** The US food regulator's position is that drinks more acidic than pH 6 should not touch copper (search). That means plain water only. No juice, no lemon water, no sports drinks. You would have to tell buyers.
+- **It clashes with the brand.** The brand says "nothing leaches into your body". A copper bottle puts copper into the water. One seller already has to defend this in its ads ("EPA limit 1.3 mg, ours 0.4 mg").
+- **Few people advertise it.** Copper bottle keywords brought back almost nothing in Meta's ad library.
+- The usual health claims for copper water cannot be used honestly.
+
+**For**
+
+- Cheap to buy, looks premium, fits the "no plastic" story as a swap for a plastic bottle.
+
+Fine as a small add-on at checkout. I would not build a bundle around it.
+
+---
+
+## What I would do
+
+1. Send me the DSers links and the Primals data. I will cost each product and check them against your rules.
+2. Order one sample of the toothbrush and heads before anything else.
+3. Keep the utensil set in the plan as the proven product, not a side item.
+4. Decide the main ad after the three checks. If they pass, toothbrush first. If not, utensils first with brush refills as the come-back product.
+
+## Not checked
+
+- Primals' traffic and ad numbers.
+- Any DSers supplier price, delivery time to the US, or sample quality.
+- Whether Woodsen's November traffic holds after Christmas.
+- US import rules for electric toothbrushes.
