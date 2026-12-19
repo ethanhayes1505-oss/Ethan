@@ -15,7 +15,7 @@ Updated 17 Dec 2026 (evening). Dollars only.
 | Product | Supplier cost | Store price | Left before ads | Mark-up |
 |---|---|---|---|---|
 | Horsehair Bristle Electric toothbrush | $28.95 to $29.18 | $144 | About $110 | 4.9 times |
-| Horsehair Replacement Brush Heads (4-pack) | $14.99 to $21.02 | $40 | About $18 to $24 | 1.9 to 2.7 times |
+| Horsehair Replacement Brush Heads (4-pack) | $14.99 to $21.02 | $49 (raised from $40 on 19 Dec) | About $26 to $32 | 2.3 to 3.3 times |
 | Acacia Wood Utensil Set (7-piece) | $31.89 | $99 | About $64 | 3.1 times |
 
 Left before ads = price minus supplier cost minus card fee (2.9% plus $0.30). Shipping not included: the AliExpress listings showed free shipping, not confirmed inside DSers.
