@@ -172,3 +172,5 @@ Notes:
 - The menu is store data, so the new menu links are already live. Nothing was removed, "Catalog" was renamed "Shop All".
 - No free shipping, delivery time or review claims were added.
 - This draft also still holds the earlier unpublished page photos and banner fix.
+
+Published to the live Horizon theme on Dec 19 (top of site, page photos and banner fix).
