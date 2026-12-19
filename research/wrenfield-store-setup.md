@@ -155,3 +155,20 @@ Same treatment as the toothbrush: studio product shots with labels added by scri
 Page sections now use: `wrenfield-home-banner-3.jpg` (home banner, 21:9; the banner now keeps the photo's shape on wide screens), `wrenfield-brush-glass.jpg` (the toothbrush / the fix), `wrenfield-plastic-brush-worn.jpg` (the problem), `wrenfield-brush-flatlay.jpg` (in the box), `wrenfield-brush-evening.jpg` (60-night trial), and the three studio shots on the home page range cards.
 
 First-batch photos are no longer on any product. They are still in Shopify Files.
+
+## Top of the site redone (Dec 19)
+
+Saved as a draft on the Horizon theme. Not live until published.
+
+| Part | Before | Now |
+|---|---|---|
+| Top bar | "Welcome to our store", white | Dark green bar, 3 rotating lines: "60-night trial on every toothbrush" (links to the toothbrush), "Natural horsehair bristles. Not nylon.", "4 brush heads in the box. About a year of brushing." |
+| Logo | Plain text | WRENFIELD wordmark image (`wrenfield-logo.png`, white version `wrenfield-logo-white.png`) |
+| Menu | Home, Catalog, Contact | Home, Toothbrush, Brush Heads, Utensil Set, Shop All, Contact. Centered, uppercase heading font |
+| Header | No line | Thin line under the header |
+| Under the banner | Nothing | Trust strip (`sections/wf-strip.liquid`): Horsehair bristles, not nylon / Bamboo brush heads / 4 heads in the box / 60-night trial |
+
+Notes:
+- The menu is store data, so the new menu links are already live. Nothing was removed, "Catalog" was renamed "Shop All".
+- No free shipping, delivery time or review claims were added.
+- This draft also still holds the earlier unpublished page photos and banner fix.
