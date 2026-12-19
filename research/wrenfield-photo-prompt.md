@@ -39,3 +39,38 @@ A single product in the frame. No watermark, no logos, no added text.
 - The supplier listing photo shows mode labels on the handle: Clean, White, Polish, Gum Care, Sensitive.
 - Do not show the charging cable plugged in until the port position is known from the sample.
 - In hand-held shots the handle can come out too thin. Say "thick handle about as wide as two fingers".
+
+---
+
+## Studio product version (for the product gallery)
+
+Same product line and reference image, 1:1, use case "product". Text labels are added afterwards with a script in the store fonts (Fjalla One, Archivo Narrow), never by the image model, so the wording is exact.
+
+```
+A real commercial product photograph shot on a medium-format camera.
+
+PRODUCT (match reference image 1 exactly): [PRODUCT DESCRIPTION].
+Keep the exact shape, proportions, color and materials from the reference.
+
+SCENE: [SCENE LINE], on a seamless warm off-white paper backdrop.
+The plain backdrop fills the entire frame edge to edge.
+[Where the empty space is, if text will be added.]
+
+CAMERA: straight-on at product height, 90mm lens at f/8, everything in
+sharp focus, square frame.
+
+LIGHT: soft directional light from the upper left, soft natural contact
+shadows, gentle highlight along the handle.
+
+REALISM: true-to-life materials. Visible bamboo grain with small natural
+color variation, slightly uneven individual bristle hairs, a faint texture
+in the paper backdrop, a real cast shadow under every item. Natural color,
+moderate contrast.
+
+[What is in the frame], nothing else. No watermark, no logos, no added text.
+```
+
+Notes:
+
+- Do not write "shot in a photo studio". The model then shows softboxes and reflectors in the frame.
+- Gallery set made 19 Dec 2026: studio hero, labeled details, horsehair close-up, nylon comparison, what's in the box, in hand.
