@@ -195,3 +195,5 @@ Open:
 - The switch promises a replacement for lost, stolen or damaged orders. The store has to honor that.
 - Price is a first pick, easy to change.
 - Tax setting on the protection product is Shopify's default.
+
+Published to the live Horizon theme on Dec 19 (cart upsells and Shipping Protection). Still needs one manual add-to-cart test.
