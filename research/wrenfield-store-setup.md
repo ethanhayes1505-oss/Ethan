@@ -197,3 +197,33 @@ Open:
 - Tax setting on the protection product is Shopify's default.
 
 Published to the live Horizon theme on Dec 19 (cart upsells and Shipping Protection). Still needs one manual add-to-cart test.
+
+## Buy box rebuilt and advertorial page added (Dec 19)
+
+Saved as a draft on the Horizon theme. Not live until published.
+
+### Toothbrush buy box
+
+| Part | Now |
+|---|---|
+| Bullets | Green check marks (`blocks/wf-points.liquid`) |
+| Bundle picker | Label "Choose your bundle". Each option is a card: what is in the pack, price, was-price and saving. Savings come from the variant's compare-at price ($10 and $20, both real against your own prices) |
+| Under the button | Trust row: 60-night trial, Secure checkout, 4 heads in the box, plus the store's payment icons (`blocks/wf-trust.liquid`) |
+| Value box | "A year of brush heads in the box", with the live price of the heads 4-pack (`blocks/wf-valuebox.liquid`) |
+| Quick answers | Soft? / How long does a head last? / What if I do not like it? (`blocks/wf-answers.liquid`). The old "60-night trial" sentence moved into the third answer |
+| Panels | Added "The 5 modes" (Clean, White, Polish, Gum Care, Sensitive) and "Caring for natural bristles" |
+| New section | "What each part is made of": bristles, head, handle, power |
+
+Ideas taken from the three competitor pages the user sent (structure only, no names, offers or wording): objection answers in the buy box, a heads-included value block, mode names, a materials section, a care panel.
+
+Left out because the store does not have them: review stars, free-shipping bar, warranty, battery life, vibrations per minute, timer, sourcing and sterilising claims.
+
+### Advertorial
+
+- Page: "5 things nobody tells you about your toothbrush bristles", `/pages/toothbrush-bristles`, `gid://shopify/Page/185038700882`, template `page.advertorial`.
+- Theme files: `sections/wf-advertorial.liquid`, `sections/wf-fineprint.liquid`, `templates/page.advertorial.json`.
+- Order: Advertorial label, headline, byline, top image, 5 numbered points (plastic bristles, the 2.3 million study with its limits, 1938, the eco trap, the swap), product box with live price, "The honest bit", comparison table, 60-night trial, FAQ, small print with source links.
+- Phone: a fixed "Shop the toothbrush" bar at the bottom.
+- Every fact comes from `research/horsehair-toothbrush-angles.md`. No fake reviews, press logos, author or countdown.
+
+Still to confirm on the sample (unchanged): soft bristles, waterproof handle, 5 modes, USB-C, handle material.
