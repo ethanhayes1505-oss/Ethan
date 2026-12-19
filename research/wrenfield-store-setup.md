@@ -78,3 +78,46 @@ Saved on the Horizon theme as a draft version. **Not published.** Built from `wr
 5. Old product description still says "bamboo handle". The listing says the handle is ABS plastic. It is hidden on the new page but still in Shopify.
 6. Left off the page until known: delivery time, warranty length, free shipping line, mode names, where the horsehair comes from.
 7. Real reviews: none yet, so the page uses the research strip.
+
+---
+
+## All pages and photos built (19 Dec 2026)
+
+The first product page draft was published to the Horizon theme on the user's say-so. This second round is saved as a draft version and waits for the user's yes before publishing.
+
+**Pages**
+
+| Page | Template | What is on it |
+|---|---|---|
+| Home | `templates/index.json` | Banner → research strip → the toothbrush → the problem (2.3 million) → video slot → range (3 products) → 60-night trial → FAQ |
+| Toothbrush | `product.toothbrush` | As before, now with photos and a 4-slot video strip after the solution section |
+| Brush heads | `product.heads` | Buy box → refill section → FAQ (4) → "Complete the set" |
+| Utensil set | `product.utensils` | Buy box → kitchen section → care section → FAQ (3) → "Complete the set" |
+
+**New theme files:** `sections/wf-hero.liquid` (banner), `sections/wf-videos.liquid` (video strip; upload a video per slot in the theme editor, never autoplays). `wf-cards` cards can now carry a link.
+
+**Photos (Higgsfield, Nano Banana Pro, 2 credits each, 17 made, 14 kept)**
+
+Reference photos came from the user's earlier listing screenshots. The three AliExpress links could not be read (login wall), and it was not bypassed.
+
+| Product | Photos on the product |
+|---|---|
+| Toothbrush | hero, bristle close-up, shelf, in the box, rinse, woman brushing, counter (7) |
+| Brush heads | four in a row, four in a dish (2) |
+| Utensil set | flat lay, crock by the stove, cooking (3) |
+
+Also in Shopify Files: `wrenfield-home-banner.png`, `wrenfield-plastic-bristles.png` (page sections only).
+
+**Photo caveats**
+
+- These are AI pictures made from supplier photos. Swap in real photos when the sample arrives.
+- The hero shows mode names printed on the handle. The model guessed them. Check against the real brush.
+- The counter photo has one extra brush head in the cup.
+
+**Also changed in Shopify:** brush heads product now uses `product.heads`, utensil set uses `product.utensils`. All three products were switched to active for a few minutes to check the pages, then back to draft.
+
+**Still to do (added)**
+
+1. Videos: four empty slots on the home page and the toothbrush page.
+2. Heads page says "Made for the Wrenfield Horsehair Sonic Toothbrush". Confirm the fit on the sample before going live.
+3. Menu still has the default Home / Catalog / Contact links and the "Welcome to our store" bar.
