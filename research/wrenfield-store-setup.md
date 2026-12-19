@@ -121,3 +121,22 @@ Also in Shopify Files: `wrenfield-home-banner.png`, `wrenfield-plastic-bristles.
 1. Videos: four empty slots on the home page and the toothbrush page.
 2. Heads page says "Made for the Wrenfield Horsehair Sonic Toothbrush". Confirm the fit on the sample before going live.
 3. Menu still has the default Home / Catalog / Contact links and the "Welcome to our store" bar.
+
+---
+
+## Toothbrush gallery swapped to the product set (19 Dec 2026)
+
+On the user's yes, the seven first-batch photos were taken off the toothbrush product and six new ones put on. The old ones are still in Shopify Files and still used in the page sections.
+
+| Order | File | What it is |
+|---|---|---|
+| 1 | `wrenfield-brush-studio.jpg` | Studio shot, brush and three spare heads |
+| 2 | `wrenfield-brush-details.jpg` | Labeled details |
+| 3 | `wrenfield-brush-horsehair.jpg` | Bristle close-up, "Natural horsehair. Not nylon." |
+| 4 | `wrenfield-brush-vs-nylon.jpg` | Nylon head next to horsehair head |
+| 5 | `wrenfield-brush-box.jpg` | What's in the box |
+| 6 | `wrenfield-brush-in-hand.jpg` | In hand |
+
+Text on the photos was added with a script in the store fonts (source images and script are not kept in the repo). Prompts are in `wrenfield-photo-prompt.md`. Seven phone-style photos were also made and not used yet.
+
+Claims on the photos to confirm on the sample: waterproof handle, 5 sonic modes, USB-C charging.
