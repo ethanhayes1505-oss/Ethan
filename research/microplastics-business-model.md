@@ -76,7 +76,7 @@ Product cost $9 to $24, card fee about $4.50. That leaves $115 to $130 before ad
 | # | Point | Proof |
 |---|---|---|
 | 1 | The health science is thin | Experts quoted say there is not enough evidence that toothbrush bristles release a dangerous amount. Harm from dental microplastics "has not yet been proven". The US food regulator's position is that evidence does not show a health risk from microplastics in food (search) |
-| 2 | Primals' numbers do not match what I found | Primals says 2.3 million microplastics a year, about 6,300 a day. Press coverage of studies gives 30 to 120 particles a day. I could not verify either number. Do not reuse theirs |
+| 2 | Primals' numbers do not match what I found | Primals says 2.3 million microplastics a year, about 6,300 a day. Press coverage of studies gives 30 to 120 particles a day. **Corrected 19 Dec:** the 2.3 million figure does come from a real 2025 study, which I have now read. It measures particles released, not swallowed, and its authors say it does not directly add health risk. See horsehair-toothbrush-angles.md for safe wording |
 | 3 | People say they care but few buy | Only 6% of Americans surveyed use plastic-free personal care products (search: Greenpeace 2025) |
 | 4 | Organic alone rarely scales a brand | The fastest-growing beauty brands on TikTok in early 2026 were almost all driven by paid content. A wellness brand that made $1 million in a month used about 15,000 affiliates posting 500 videos a week (search) |
 | 5 | Small sellers of this product stayed small | Sustainable Tomorrow: three years, never above 20,000 visits a month. Thallō: 12,400 (GetHookd, store) |
