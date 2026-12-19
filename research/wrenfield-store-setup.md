@@ -48,3 +48,33 @@ Left before ads = price minus supplier cost minus card fee (2.9% plus $0.30). Sh
 - Say: natural horsehair bristles, bamboo brush heads.
 - Do not say: plastic-free, protects hormones, prevents cancer, anti-fluoride claims.
 - Do not reuse competitor names, photos, numbers or wording.
+
+---
+
+## Product page draft built (19 Dec 2026)
+
+Saved on the Horizon theme as a draft version. **Not published.** Built from `wrenfield-pdp-plan.md`, styled close to Primals (white page, bold condensed headings, bright green buttons).
+
+**Changed in Shopify**
+
+| What | Before | Now |
+|---|---|---|
+| Toothbrush title | Horsehair Bristle Electric Toothbrush | Wrenfield Horsehair Sonic Toothbrush |
+| Toothbrush options | One default variant, $144 | "Bundle": 1 Brush $144 · Brush + 4 Extra Heads $193 (was $203) · 2 Brushes $268 (was $288) |
+| Toothbrush page template | Default | `product.toothbrush` |
+| Toothbrush status | Draft | Draft (switched to active for a few minutes to check the page, then back) |
+| Theme look | Black on white, Inter font | Deep green text, Fjalla One headings, Archivo Narrow body, green buttons |
+
+**Page order:** buy box with fold-out panels → research strip → problem (2.3 million) → eco trap → solution → comparison table → history → in the box → 60-night trial → FAQ (10) → "Complete the set".
+
+**Theme files added:** `sections/wf-split.liquid`, `wf-cards.liquid`, `wf-compare.liquid`, `wf-faq.liquid`, `snippets/wf-head.liquid`, `wf-icon.liquid`, `wf-styles.liquid`, `templates/product.toothbrush.json`, `DESIGN.md`. One line added to `layout/theme.liquid`.
+
+**Still to do**
+
+1. Product photos: none on the product yet. Four photo slots on the page show a grey box with a note.
+2. Map the two new bundle variants in DSers (brush + heads listing; brush x2).
+3. Confirm on the sample: soft bristles, IPX7, 5 modes, which refill head fits.
+4. Write the refund policy so it matches the 60-night trial.
+5. Old product description still says "bamboo handle". The listing says the handle is ABS plastic. It is hidden on the new page but still in Shopify.
+6. Left off the page until known: delivery time, warranty length, free shipping line, mode names, where the horsehair comes from.
+7. Real reviews: none yet, so the page uses the research strip.
