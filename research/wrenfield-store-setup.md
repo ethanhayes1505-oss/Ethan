@@ -140,3 +140,18 @@ On the user's yes, the seven first-batch photos were taken off the toothbrush pr
 Text on the photos was added with a script in the store fonts (source images and script are not kept in the repo). Prompts are in `wrenfield-photo-prompt.md`. Seven phone-style photos were also made and not used yet.
 
 Claims on the photos to confirm on the sample: waterproof handle, 5 sonic modes, USB-C charging.
+
+---
+
+## Brush heads, utensils and page photos redone (19 Dec 2026)
+
+Same treatment as the toothbrush: studio product shots with labels added by script.
+
+| Product | Gallery order |
+|---|---|
+| Brush heads | studio row, labeled details, "A fresh head every 3 months", nylon comparison (shared with the toothbrush), in hand, dish |
+| Utensil set | crock studio shot, 7 pieces named, grain close-up, plastic vs wood, care, in hand, crock by the stove, cooking |
+
+Page sections now use: `wrenfield-home-banner-3.jpg` (home banner, 21:9; the banner now keeps the photo's shape on wide screens), `wrenfield-brush-glass.jpg` (the toothbrush / the fix), `wrenfield-plastic-brush-worn.jpg` (the problem), `wrenfield-brush-flatlay.jpg` (in the box), `wrenfield-brush-evening.jpg` (60-night trial), and the three studio shots on the home page range cards.
+
+First-batch photos are no longer on any product. They are still in Shopify Files.
