@@ -174,3 +174,24 @@ Notes:
 - This draft also still holds the earlier unpublished page photos and banner fix.
 
 Published to the live Horizon theme on Dec 19 (top of site, page photos and banner fix).
+
+## Cart upsells and Shipping Protection (Dec 19)
+
+Saved as a draft on the Horizon theme. Not live until published.
+
+| Part | What it does |
+|---|---|
+| Upsell cards ("Add to your order") | Up to 2 products not already in the cart, each with an Add button. Order: Brush Heads $59, Utensil Set $99, Toothbrush $144. Heads are skipped if the "Brush + 4 Extra Heads" pack is in the cart |
+| Shipping Protection switch | Off by default. Customer turns it on, $4.95 is added. Turn it off, it is removed. Removed by itself if it is the only thing left in the cart |
+| Where | Cart drawer and the cart page |
+
+Shipping Protection product: `gid://shopify/Product/11472739238226`, handle `shipping-protection`, variant `56041414230354`, $4.95, status Unlisted (not shown in Shop All or search), no shipping needed, not a DSers product.
+
+Theme files: `snippets/wf-cart-extras.liquid`, `assets/wf-cart-extras.js`, small edit to `snippets/cart-products.liquid` (loads the script, hides the protection line in the item list, renders the extras), styles in `snippets/wf-styles.liquid`.
+
+Checked: design (off and on states) on a test page, script syntax. NOT checked: a real add to cart, because cart tests on the live store are off limits. Needs one manual test after publish.
+
+Open:
+- The switch promises a replacement for lost, stolen or damaged orders. The store has to honor that.
+- Price is a first pick, easy to change.
+- Tax setting on the protection product is Shopify's default.
