@@ -227,3 +227,5 @@ Left out because the store does not have them: review stars, free-shipping bar, 
 - Every fact comes from `research/horsehair-toothbrush-angles.md`. No fake reviews, press logos, author or countdown.
 
 Still to confirm on the sample (unchanged): soft bristles, waterproof handle, 5 modes, USB-C, handle material.
+
+Published to the live Horizon theme on Dec 19 (buy box rebuild and advertorial page).
