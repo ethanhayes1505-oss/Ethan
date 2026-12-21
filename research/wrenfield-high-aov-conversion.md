@@ -71,3 +71,41 @@ Do not add: "most popular" badges (no sales data yet), stock counters, countdown
 - https://www.gov.uk/government/publications/the-prevalence-and-potential-harm-of-defaults-in-online-shopping
 - https://anderson-review.ucla.edu/a-common-marketing-nudge-can-foster-consumer-distrust
 - https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
+
+---
+
+## Round 2: making the store read as genuine (21 Dec 2026)
+
+Same labels as above.
+
+| Finding | Detail | Label | Source |
+|---|---|---|---|
+| Stanford Guidelines for Web Credibility, 10 rules from 3 years of research on 4,500+ people | 1 make it easy to verify what you say. 2 show a real organization. 3 show expertise. 4 show honest people stand behind it. 5 make it easy to contact you. 6 look professional. 7 be easy to use. 8 keep content current. 9 use restraint with promotions. 10 avoid errors, however small | Checked | Stanford |
+| Nielsen Norman Group: 4 things that signal trust | Design quality, upfront disclosure, complete and current content, links out to the rest of the web | Checked | NN/g, 2016 |
+| NN/g on upfront disclosure | Show shipping charges before asking for billing details; show contact information prominently; linking to outside sources shows confidence | Checked | NN/g |
+| NN/g: reviews | Every participant in the study said they would read reviews before choosing | Checked | NN/g |
+| A small negative after the positives can raise liking ("blemishing effect") | Works when the negative is minor, comes after the good points, and the shopper is not studying hard. Does not work if the negative comes first or is strong. No percentages on the page | Checked (press summary of the paper) | Stanford GSB on Ein-Gar, Shiv, Tormala 2012 |
+| Two-sided messages make the source more credible | Effect sizes not checked | Search | Eisend 2006 meta-analysis |
+| 42% of users try to judge a product's size from its photos; 28% of sites had no "in scale" photo | Recommends at least one photo with a hand, a person or a known object | Checked | Baymard, 2017 |
+| Shoppers who look for negative reviews at least sometimes | 96% (2021 survey, 6,538 people) | Search (vendor) | PowerReviews |
+| Shoppers more likely to trust a product with customer photos or video in its reviews | 65% (2016) | Search (vendor) | PowerReviews |
+| Delivery date ("Arrives Jan 26 to 28") beats shipping speed ("2 to 4 days") | Shoppers stop to work out the date themselves | Search | Baymard |
+| Products marketed as sustainable: 23.8% of US packaged goods share, 41% of the growth, 2013 to 2024 | Price premium about 28% in the 2022 report | Search | NYU Stern |
+
+Caveat on the blemishing effect: buyers of a $144 product often do study hard, and in that condition the paper found positive-only did better. So the honest notes are short, minor, and placed after the selling points, never before.
+
+## Built from this (draft, 21 Dec 2026)
+
+| Where | What | Based on |
+|---|---|---|
+| Toothbrush buy box | Price in context line under the price: about 39 cents a day over the first year ($144 / 365, worked out live from the price) | Gourville |
+| Toothbrush buy box | Trial sentence directly above the trust icons | Baymard returns 13% |
+| Heads buy box | $14.75 a head line ($59 / 4), check-mark bullets, trust row, 3 quick answers | Price per unit, same standard as the toothbrush |
+| Utensils buy box | Check-mark bullets, trust row, 3 quick answers | Same standard |
+| All three product pages | "The honest bit: good to know before you buy", 3 short cards each, after the selling sections | Blemishing effect, Eisend |
+| Home and all three product pages | "Our standards: what you can hold us to", 3 cards with a link to the full page | Stanford 1, 4, 9 |
+| Home and toothbrush page | Linked sources at the bottom | Stanford 1, NN/g |
+| New page template "Our standards" | 6 standards | Stanford 2, 4, 5 |
+| Header | Country picker switched off (owner asked) | Owner request |
+
+Not built, needs the owner: shipping line (no US shipping zone exists yet), reviews, About page with the real story, public support email, warranty, installments line, video.
