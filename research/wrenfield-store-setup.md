@@ -256,3 +256,12 @@ Checked by screenshot: toothbrush buy box (phone), brush heads page (phone, whol
 **Publish attempt (21 Dec 2026):** owner said publish. Shopify refused: the toothbrush template had been changed on Shopify outside the chat. Compared both copies section by section. The one real change is the owner's: the quantity selector on the toothbrush page is switched off. The rest is Shopify filling in default settings. Both are now copied into the draft, so the draft equals Shopify's copy plus the new sections. Shopify still cannot merge the two automatically, so publishing needs the "replace Shopify's copy" option, which needs the owner's yes. Also fixed: block name "Wrenfield price in context" was over the 25 character limit, renamed "Wrenfield price line".
 
 **Published (21 Dec 2026):** owner approved replacing Shopify's copy; the trust pass is live. Page "Our standards" created (`gid://shopify/Page/185142968658`, `/pages/our-standards`, template `standards`) and checked by phone screenshot. It is linked from the "Our standards" sections on the home and product pages, not from a menu (the footer shows no menu). The quantity selector stays switched off on the toothbrush page, as the owner set it. Still open: US shipping zone, reviews, About page, public support email, warranty, utensil page not screenshot-checked.
+
+## Free US shipping (21 Dec 2026)
+
+Owner first said $1.99, then changed to free US shipping.
+
+- **Live now (store setting):** USA market (`gid://shopify/Market/126642159954`) has shipping switched on with one flat rate, "Free Shipping", $0.00 (`gid://shopify/DeliveryFlatRateOptionDefinition/1615878029650`). No delivery time is set. The store uses market-driven shipping, so the market setting is what checkout reads. A matching United States zone was also added to the General delivery profile, but Shopify says that profile does not affect checkout on this store.
+- **Draft, saved, waiting for publish:** "Free US shipping" sentence above the trust icons on all three products; a fourth top bar message "Free US shipping on every order."; a "How much is shipping?" question in the FAQ on home and all three product pages.
+- Checked by phone screenshot: utensil set page (whole page, which also covers the earlier unchecked utensil layout).
+- Not tested: a real checkout with a US address.
