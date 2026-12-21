@@ -265,3 +265,42 @@ Owner first said $1.99, then changed to free US shipping.
 - **Draft, saved, waiting for publish:** "Free US shipping" sentence above the trust icons on all three products; a fourth top bar message "Free US shipping on every order."; a "How much is shipping?" question in the FAQ on home and all three product pages.
 - Checked by phone screenshot: utensil set page (whole page, which also covers the earlier unchecked utensil layout).
 - Not tested: a real checkout with a US address.
+
+## Phone, Meta and Shopify Payments pass (21 Dec 2026)
+
+Owner asked: check it on phone, check nothing would get flagged by Meta or Shopify Payments, add what is missing, leave the videos, add reviews to show the class.
+
+**Owner's answers:** delivery to the US 7 to 12 business days; 60 days to return everything; customer pays return postage; reviews for the class go on a separate, clearly labeled demo page (not on product pages).
+
+**What the two platforms look at** (Checked = read on the platform's own page; Search = search result only):
+
+| Platform | What it checks | Level |
+|---|---|---|
+| Shopify Payments | Product claims match the product; delivery times match what is promised; refund practice; support that replies; real reviews; no unverified health claims | Checked |
+| Meta | No cure claims, no "do you have X" wording, no deceptive pricing | Checked |
+| Meta | Landing page must work, load and match the ad | Search |
+| Meta | Buyer surveys about delivery time and quality feed a score that can raise ad costs | Search |
+
+**Live now (store data):**
+- Refund policy page (`/pages/refund-policy`) and Shipping policy page (`/pages/shipping-policy`). Text also saved in `research/wrenfield-policies.md` for pasting into Settings > Policies (Claude's connection cannot write there).
+- Toothbrush description fixed. It said "bamboo handle" while the page says the handle is plastic.
+- Footer menu now holds: Our standards, Contact, Shipping policy, Refund policy, Privacy policy, Your Privacy Choices, Search. It only shows once the draft theme is published.
+
+**Draft theme, waiting for publish:**
+- Delivery time "usually 7 to 12 business days" above the trust icons and in the shipping FAQ, with a link to the shipping policy.
+- "Can I return it?" FAQ on home, heads and utensils; toothbrush return answer now says 60 days and who pays postage.
+- Footer "Help" links (the footer had no links to policies or contact).
+- Five footer social icons removed: they pointed at the plain Facebook, Instagram, YouTube, TikTok and X homepages, not at Wrenfield accounts. Add real links back in the theme editor when the accounts exist.
+- New section "Wrenfield reviews" (`sections/wf-reviews.liquid`): average and star bars worked out from the reviews, cards, optional "Verified buyer" tag. With "Mark every review as a sample" on, it shows a notice and tags every card "Sample".
+- New template `page.reviews-demo` with 8 sample reviews (average 4.5), sample mode on. The page itself is created after publish and is not linked from any menu.
+
+**Wording scan:** searched the theme for cure, cancer, toxic, guaranteed, clinically, limited time, "only N left" and similar. Nothing risky found.
+
+**Only the owner can do:**
+1. Paste the two policies into Settings > Policies and add Terms of service from Shopify's template.
+2. A public business email and address (the current ones are personal).
+3. Buy the domain, then verify it in Meta.
+4. Finish Shopify Payments checks (ID, bank) and place one test order with a US address. Claude's connection cannot see the Payments account.
+5. UK market: the country picker is hidden, but the UK market is still on with GBP rates while the shipping policy says US only.
+6. Confirm on the sample: soft bristles, IPX7, 5 modes, USB-C. These are stated on the page.
+7. Real reviews, once there are buyers.
