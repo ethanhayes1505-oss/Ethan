@@ -320,3 +320,5 @@ Owner asked: check it on phone, check nothing would get flagged by Meta or Shopi
 **Published (21 Dec 2026):** the empty review sections are live on home and the three product pages. Nothing shows to shoppers until the owner adds a review in the theme editor.
 
 **Reviews section now visible when empty (21 Dec 2026, draft waiting for publish):** owner could not see the review section because an empty one rendered nothing. It now shows its heading, five grey stars and a box "No reviews yet. Reviews from buyers will show here." until reviews are added. Both lines are editable in the section settings. Checked by phone screenshot: brush heads page.
+
+**Published (21 Dec 2026):** the reviews section with its "No reviews yet" box is live on home and the three product pages.
