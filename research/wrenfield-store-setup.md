@@ -229,3 +229,26 @@ Left out because the store does not have them: review stars, free-shipping bar, 
 Still to confirm on the sample (unchanged): soft bristles, waterproof handle, 5 modes, USB-C, handle material.
 
 Published to the live Horizon theme on Dec 19 (buy box rebuild and advertorial page).
+
+## Trust pass on all products (21 Dec 2026, draft saved, not published)
+
+Research behind it: `research/wrenfield-high-aov-conversion.md`.
+
+| Where | Change |
+|---|---|
+| Toothbrush buy box | "About 39 cents a day over its first year" line under the price (worked out live: lowest price / 365). Trial sentence above the trust icons |
+| Brush heads buy box | "$14.75 a head" line (price / 4), check-mark bullets, trust row (Secure checkout, 4 heads in the pack, payment icons), 3 quick answers |
+| Utensil set buy box | Check-mark bullets, trust row (Secure checkout, 7 pieces in the set, payment icons), 3 quick answers |
+| All three product pages | "The honest bit: good to know before you buy" (3 cards), then "Our standards: what you can hold us to" (3 cards) |
+| Home | "Our standards" section before the FAQ, linked sources under the FAQ |
+| Toothbrush page | Linked sources under the FAQ |
+| Header | Country picker switched off (owner asked). The store still has two markets: United Kingdom and USA |
+| New template `page.standards` | Six standards. The page itself (`/pages/our-standards`) is created after publish, because the template is not live until then |
+
+New theme files: `blocks/wf-perday.liquid`, `templates/page.standards.json`. Edited: `blocks/wf-trust.liquid` (optional sentence above the icons, 2 or 3 items), `snippets/wf-styles.liquid`, `sections/header-group.json`, `templates/index.json`, the three product templates.
+
+Checked by screenshot: toothbrush buy box (phone), brush heads page (phone, whole page), home (desktop, whole page). Not checked: utensil page, the standards page (no page uses it yet), lower half of the toothbrush page (screenshot cut off at 8000 px; it uses the same sections as the heads page).
+
+**Shipping problem found:** the only shipping zone is United Kingdom, with rates in GBP (Standard 4.99, Standard free, Express 6.99). There is no United States zone, so a US buyer would get no shipping option at checkout. Owner to decide the US rate.
+
+**Theme update prompt:** owner was offered "Update to Horizon 4.5.1". Advised Cancel: the updated copy would not carry code edits made inside Horizon's own files (`variant-main-picker.liquid`, `cart-products.liquid`).
