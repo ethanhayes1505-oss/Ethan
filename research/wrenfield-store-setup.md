@@ -306,3 +306,5 @@ Owner asked: check it on phone, check nothing would get flagged by Meta or Shopi
 7. Real reviews, once there are buyers.
 
 **Phone screenshots of the draft (21 Dec 2026):** home, toothbrush page (top 8000 px), advertorial, contact page with the new footer, reviews demo template. All render correctly at 390 px wide. Not tested: add to cart, the cart extras and a real US checkout (owner to do by hand; no automated cart tests on the live store).
+
+**Publish attempt (21 Dec 2026, later):** owner said publish. Shopify refused: the brush heads and utensil templates were saved on Shopify at 15:23 UTC, four minutes after the last publish. Compared field by field. The one real change is the owner's: quantity selector switched off on both pages (same as the toothbrush). The rest is Shopify filling in blank defaults. The owner's change is copied into the draft. Home and toothbrush templates on Shopify are unchanged since the last publish (same timestamp as that publish). Shopify still cannot merge automatically, so publishing needs the "replace Shopify's copy" option and the owner's yes. After publish: create `/pages/reviews-demo` with template `reviews-demo`.
