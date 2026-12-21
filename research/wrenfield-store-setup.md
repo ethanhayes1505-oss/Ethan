@@ -316,3 +316,5 @@ Owner asked: check it on phone, check nothing would get flagged by Meta or Shopi
 **Published (21 Dec 2026):** the labeled sample review sections are live on the home page and the three product pages. Still to do before ads: hide them or replace with real reviews.
 
 **Review sections emptied (21 Dec 2026, draft waiting for publish):** owner asked for the sample label off and 100 more made-up reviews; declined (fake reviews shown as real on a live store). Owner then asked for a section to add reviews by hand. The "Wrenfield reviews" section stays on home and the three product pages, now with no reviews and sample mode off. An empty section shows nothing on the storefront. To add a review: Online Store > Themes > Customize > open the page > "Wrenfield reviews" > Add review (name, stars, title, text, product, verified buyer). The average and star bars work themselves out. The labeled demo page `/pages/reviews-demo` is unchanged.
+
+**Published (21 Dec 2026):** the empty review sections are live on home and the three product pages. Nothing shows to shoppers until the owner adds a review in the theme editor.
