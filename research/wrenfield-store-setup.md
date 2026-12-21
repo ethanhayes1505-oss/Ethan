@@ -304,3 +304,5 @@ Owner asked: check it on phone, check nothing would get flagged by Meta or Shopi
 5. UK market: the country picker is hidden, but the UK market is still on with GBP rates while the shipping policy says US only.
 6. Confirm on the sample: soft bristles, IPX7, 5 modes, USB-C. These are stated on the page.
 7. Real reviews, once there are buyers.
+
+**Phone screenshots of the draft (21 Dec 2026):** home, toothbrush page (top 8000 px), advertorial, contact page with the new footer, reviews demo template. All render correctly at 390 px wide. Not tested: add to cart, the cart extras and a real US checkout (owner to do by hand; no automated cart tests on the live store).
