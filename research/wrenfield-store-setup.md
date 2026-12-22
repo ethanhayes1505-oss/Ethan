@@ -332,3 +332,34 @@ Owner asked: check it on phone, check nothing would get flagged by Meta or Shopi
 - **Reviews:** a second chat ("Website reviews for AI demo") had already saved, unpublished, a reworked reviews section on the same theme: it can read reviews from a shared list (Shopify admin > Content > Metaobjects > Reviews, empty today) as well as from boxes in the theme editor. Both chats save to the one Horizon theme, so publishing sends that rework live too. Added here: a review box with no review text does not show and is not counted. This matters because the live home, toothbrush, brush heads and utensil pages each have 24 blank 5-star boxes added in the theme editor, which currently show as "5.0, based on 24 reviews" with empty cards.
 - **Owner's theme editor changes carried into the draft so publishing does not lose them:** the four uploaded videos on home and toothbrush, the toothbrush section order (videos second), "Natural Horse Hair" in the comparison table, and the 24 blank review boxes on each of the four pages (same ids). Every other section was fingerprinted against Shopify's copy and matches.
 - **Not tested:** add to cart, the count, the Shipping Protection switch and checkout (no automated cart tests on the live store; owner to test by hand after publish). Publishing needs "replace Shopify's copy" because the four templates were saved in the theme editor.
+
+**New toothbrush buy box (22 Dec 2026, draft waiting for publish):** owner sent screenshots of another store's buy box and asked for the same layout. Built with Wrenfield's own wording and real numbers only. Left out on purpose: countdown timer, prize draw, "most popular" badge and review counts (none would be true).
+
+- **Bundle cards (1, 2 or 4 brushes):** `snippets/wf-bundle-option.liquid`, hooked into the theme's own variant picker (`snippets/variant-main-picker.liquid`), so the theme's own add to cart button and variant ids do the work. Each card shows price per brush, heads included, real saving (from compare-at) and the perks. "Save up to 20%" by the heading is worked out from the prices (`snippets/wf-bundle-upto.liquid`). The old "Brush + 4 Extra Heads" option is hidden on the page but still exists in Shopify.
+- **Unlock row** (`snippets/wf-unlocks.liquid`): 60-night trial (every order), free US shipping (2 or more), free Shipping Protection (2 or more), plus "Add a 2nd brush for $124" with an Add button that picks the 2-brush card.
+- **Free Shipping Protection with 2 or 4 brushes:** automatic discount "Free Shipping Protection" (`gid://shopify/DiscountAutomaticNode/1962599481682`, live now, harmless) takes the $4.95 off when a 2-brush or 4-brush variant is in the cart. `assets/cart-icon.js` adds Shipping Protection to the cart right after one of those bundles is added. The cart switch shows "Free" (`snippets/wf-cart-extras.liquid`).
+- **Review slider** (`blocks/wf-review-slider.liquid`, under the trust row): reads the shared Reviews list (Shopify admin > Content > Metaobjects > Reviews). Hidden from shoppers until the list has a review; a note shows in the theme editor. "See all reviews" jumps to the reviews section (`id="reviews"`). New template `page.reviews.json` for a standalone reviews page (page itself to be created after publish).
+- **Spare heads box** (`blocks/wf-heads-addon.liquid`, `snippets/wf-heads-panel.liquid`, `assets/wf-buybox.js`): horsehair / boar tabs, pack cards with price per head, one add button. Boar tab says "Coming soon" until the boar product is Active.
+- **Value box fix:** "A 4-pack of heads is $59" now reads the 4-pack variant, not the product's lowest price.
+- **Shipping wording changed to "$1.99, free on orders over $200"** (owner's choice): top bar, trust rows, FAQ answers on four templates, cart shipping row and cart reassurance line.
+
+**Variant ids (Checked in Shopify, 22 Dec 2026):**
+
+| Product | Variant | Price | Id |
+|---|---|---|---|
+| Toothbrush | 1 Brush | $144 | 56004615668050 |
+| Toothbrush | Brush + 4 Extra Heads (hidden on page) | $193 | 56038753075538 |
+| Toothbrush | 2 Brushes | $268 (was $288) | 56038753108306 |
+| Toothbrush | 4 Brushes (new) | $460 (was $576) | 56088484839762 |
+| Horsehair heads | 4-Pack | $59 | 56004615700818 |
+| Boar heads (DRAFT, `gid://shopify/Product/11482642186578`) | 4-Pack | $59 placeholder | 56087871619410 |
+| Boar heads (DRAFT) | 2-Pack | $35 placeholder | 56087871652178 |
+| Shipping Protection | Default | $4.95 | 56041414230354 |
+
+Horsehair heads product renamed "Horsehair Replacement Brush Heads" (handle unchanged), option renamed "Pack". Heads prices other than the 4-pack are placeholders until there is a supplier (owner's words).
+
+**To do at publish, in this order (needs the owner's yes):** publish and replace Shopify's copy; switch the US shipping rate to $1.99 under $200 and free at $200 or more (today: free on everything; delivery profile `gid://shopify/DeliveryProfile/154712244562`, US zone `gid://shopify/DeliveryZone/753501929810`); add the horsehair 2-Pack at $35 (held back because the live page would have shown "A 4-pack of heads is $35" before the fix is published); update the shipping policy page; create the page `/pages/reviews` with template `reviews`.
+
+**Not tested (no automated cart tests on the live store):** add to cart for each bundle, the automatic Shipping Protection add and its "Free" price, the cart count, the spare heads add button, checkout shipping price. Owner to test by hand after publish. Phone screenshot of the toothbrush page checked: cards, unlock row, heads box render correctly.
+
+**DSers:** each variant above shows in DSers as its own line. Map 2 Brushes to the supplier item at quantity 2 and 4 Brushes at quantity 4 (DSers "Bundle" mapping), the same for head packs.
