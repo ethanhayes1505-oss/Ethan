@@ -393,3 +393,9 @@ Owner asked for checkout to show the full saving on 2 and 4 brushes (checkout on
 - Live pages read back as a US visitor: bundle cards $144 / $268 (was $288) / $460 (was $576), price block matches, spare heads box shows both tabs, heads page shows the Bristle picker with both choices.
 - New brush supplier (owner's Alibaba link, item 1601223818544): page could not be read by fetch (empty response); not retried.
 - Still untested: add to cart, the free protection swap and checkout totals (owner to test by hand).
+
+**Shorter toothbrush page and a warmer spare heads box (22 Dec 2026, draft waiting for publish):** owner said the product page reads like an advertorial and the spare heads box looks bland and sits too low. Owner also said: do not pitch the heads for other electric toothbrushes, it is an upsell only for now.
+
+- Hidden with `disabled: true` (not deleted, can be switched back on in the theme editor): sections `wf_research` (three research cards), `wf_ecotrap` (bamboo handle, plastic bristles band), `wf_heritage` (natural bristle came first), `wf_promise` (what you can hold us to); buy box block `wf_answers` (three questions already in the FAQ). Page goes from 17 sections to 13. `wf_sources` stays because the remaining problem section still cites figures.
+- Spare heads box moved from the bottom of the buy box to directly under the trust row. New heading "Add a year of spare heads", pill "Ships free with your brush", one line on how long heads last, three tick points, soft green background, larger photo, solid dark add button. New block settings `sub` and `points`.
+- Theme commit `fa4b60e`, awaiting publish. Checked by phone screenshot of the draft. Not checked: the add button itself (no cart tests on the live store).
