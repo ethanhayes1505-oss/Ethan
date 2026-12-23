@@ -432,3 +432,18 @@ Owner asked for checkout to show the full saving on 2 and 4 brushes (checkout on
 - Follow-up: footer help links aligned in two columns. Trial card, FAQ cards, "Goes well with your brush" row and footer checked on a phone-size screenshot using a temporary template `product.wfcheck` (long pages are cut off at 8000 px), which was deleted afterwards. Theme commit `acd5488` then this design commit; awaiting the owner's yes to publish. Not checked: add to cart, desktop view of the new product row.
 
 **Published (23 Dec 2026, evening):** owner said publish. The design pass is live: stat cards, feature cards, lined box list, boxed trial steps, FAQ cards, "Goes well with your brush" row in place of the related-products block, dark green footer on every page. Checked by reading the live toothbrush, brush heads and utensil pages as a US visitor.
+
+## Whole-site check (23 Dec 2026, read-only, nothing changed)
+
+Read every live page as a US visitor plus the store settings. Found:
+
+- **Test review live on the toothbrush page**: a review block in the theme with gibberish text ("ergg / greegr") shows as "5.0, based on 1 review". Not from the reviews metaobject (0 entries).
+- **Store policies**: only Privacy policy is set in Settings > Policies. Terms of service, Refund policy, Shipping policy and Contact information are empty there (the refund and shipping text exists only as normal pages), so checkout links only the privacy policy. The privacy policy points to a contact information policy that does not exist.
+- **Contact email** shown in the privacy policy is the owner's personal Gmail.
+- **UK market is active** (shipping £4.99 / £6.99) while the shipping policy says US only.
+- **Domain** is still the myshopify.com address.
+- **No favicon, no social sharing image on the home page, no search descriptions** on any page; home page title is just "Wrenfield".
+- **Home, brush heads and utensil pages** still carry the "Our standards" and "Good to know" blocks and Shopify's single related-product card that were removed from the toothbrush page.
+- **Leftovers**: separate boar heads product (active, on no channel), expired old discount, published class-demo reviews page (labeled, hidden from search, not linked).
+- No orders yet, so checkout has never been run end to end.
+- Passed: every menu link loads, all products buyable in the US, free US shipping set, three discounts active, pickup line hidden, store not password locked.
