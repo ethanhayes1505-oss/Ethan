@@ -416,3 +416,5 @@ Owner asked for checkout to show the full saving on 2 and 4 brushes (checkout on
 - Still unverified with the new brush supplier: 5 mode names, IPX7, USB-C, 4 heads in the box.
 - **Found in the shared draft, not mine:** a `wf_sample_reviews` section ("Sample reviews (demo)", three made-up reviews, footnote "Replace with verified customer reviews before publishing") on the toothbrush and brush heads templates, added unpublished by the owner's other chat. Not live. Set to `disabled: true` on both (not deleted) so a publish does not put made-up reviews on product pages. Any publish from either chat sends the whole Horizon draft live, so check for it each time.
 - Checked by phone screenshot (problem, fix, comparison) and desktop screenshot (trial steps, first FAQ question). Not checked: the full FAQ on a phone, add to cart.
+
+**Published (23 Dec 2026, later):** owner said publish. The rewritten lower toothbrush page is live (fix section, comparison, trial steps, 8 question FAQ, tighter spacing). Demo review sections stayed hidden. Checked by reading the live toothbrush and brush heads pages as a US visitor.
