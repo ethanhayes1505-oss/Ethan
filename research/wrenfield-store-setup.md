@@ -454,3 +454,11 @@ Read every live page as a US visitor plus the store settings. Found:
 - Saved in the theme, awaiting the owner's yes to publish: gibberish test review block blanked on the toothbrush page (the 24 review slots are kept); "Good to know", "Our standards" and Shopify's related-product block hidden on the brush heads and utensil pages and replaced with the two-card product row; "Our standards" block hidden on the home page; home page search title and description added in `snippets/meta-tags.liquid`. Brush heads page checked on a phone-size draft screenshot.
 - Left for the owner: business email, custom domain, UK market on or off, favicon and sharing image, test order.
 - Published on the owner's yes (23 Dec 2026). Read back live as a US visitor: test review gone, tidied brush heads, utensil and home pages showing, home search title and description in place.
+
+**Re-check after the owner filled in Settings > Policies (23 Dec 2026, read-only):**
+- Refund and shipping boxes: correct.
+- Terms of service box: holds the shipping policy text by mistake. The `/pages/terms-of-service` page is still correct.
+- Contact information box: square brackets left in, address line is not an address, and its email differs from the one in the legal notice.
+- Legal notice box: square brackets left in; shows the owner's full name and home street publicly.
+- Store email in Settings > General is still the personal Gmail; a storefront chat widget is now present on every page.
+- Still open: custom domain, favicon, sharing image, no test order yet. UK market stays on until launch by the owner's choice.
