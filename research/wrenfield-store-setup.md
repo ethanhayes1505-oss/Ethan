@@ -462,3 +462,13 @@ Read every live page as a US visitor plus the store settings. Found:
 - Legal notice box: square brackets left in; shows the owner's full name and home street publicly.
 - Store email in Settings > General is still the personal Gmail; a storefront chat widget is now present on every page.
 - Still open: custom domain, favicon, sharing image, no test order yet. UK market stays on until launch by the owner's choice.
+
+## Brush heads guide page (23 Dec 2026, live)
+
+- Owner asked to delete the demo reviews page and add a page explaining both bristles with photos and add to cart for each.
+- Deleted `/pages/reviews-demo` (now 404). Its unused template file is still in the theme.
+- New page `/pages/brush-heads` (template `page.brush-heads`, section `sections/wf-bristles.liquid`, snippet `snippets/wf-bristle-card.liquid`): photo of both heads, two side-by-side cards (Horsehair · Soft, Boar · Firm) each with its own add button, two close-ups, a comparison table, FAQ and a product row. Main menu "Brush Heads" now points here; the product page is reached from "Full details".
+- Two new Higgsfield photos, made from the existing product photos as references: `wrenfield-heads-pair.png` (both heads) and `wrenfield-heads-horsehair-close.png`.
+- Add buttons are plain forms that post to the cart and land on the cart page. Not tested (no automated cart tests on the live store).
+- Texture wording (horsehair finer and softer, boar thicker and stiffer) is general knowledge about the two hairs, not confirmed by the supplier. Bristle colors in the photos are generated, so check them against the real heads.
+- Publish was first refused because theme settings had been changed on Shopify outside this chat; rebased to keep those changes, then published on the owner's instruction. Live page read back as a US visitor and screenshotted at phone size.
