@@ -403,3 +403,14 @@ Owner asked for checkout to show the full saving on 2 and 4 brushes (checkout on
 **More sections hidden on the toothbrush page (23 Dec 2026, draft waiting for publish):** owner sent phone screenshots and asked to remove "What each part is made of" (`wf_materials`), "Good to know before you buy" (`wf_honest`) and "Our standards" (`wf_promise`, already hidden in the earlier draft), keeping "How it compares". All set to `disabled: true`, not deleted. Page is now 11 sections: buy box, videos, the problem, the fix, how it compares, in the box, reviews, guarantee, FAQ, sources, recommendations. The plastic handle and not-vegan facts still show in the FAQ ("Is the whole brush plastic-free?", "Is it vegan?"), so keep those two questions.
 
 **Published (23 Dec 2026):** owner sent a screenshot of the Horizon theme (Active) and said to do it on that theme, taken as the yes to publish. Live now: the shorter toothbrush page (six sections and the buy box questions hidden) and the restyled spare heads box under the add to cart button. Checked by reading the live page as a US visitor.
+
+**Lower toothbrush page rewritten (23 Dec 2026, draft waiting for publish):** owner sent screenshots of everything under the add to cart button and asked for the same idea, cleaner and more convincing, based on competitor pages, nothing made up.
+
+- Research (Checked, two competitor brush product pages read; a third would not load): short scannable blocks, a plainly stated trial with its terms, numbered how-it-works steps on one, short-cell comparison table on one, short FAQs. Neither argues price by cost per day. Structure only was used; no competitor names or copy on the store.
+- The problem: same idea, tighter wording. Stats and sources unchanged.
+- The fix: heading now "Horsehair bristles on a modern sonic handle"; one paragraph; four points (soft horsehair, a year of heads, the five mode names, IPX7 and USB-C). All facts were already on the site.
+- How it compares: columns renamed "Typical electric" and "Bamboo manual"; one or two word cells; "Natural refill heads" row replaced with "Brush head" (bamboo / plastic / bamboo).
+- 60-night trial: paragraph replaced with three numbered steps, including the terms (refund within 60 days of delivery, even if used, buyer pays return postage). New `step` block type in `sections/wf-split.liquid`, styles `.wf-steps` in `wf-styles.liquid`.
+- FAQ: 11 questions merged to 8. The rinse and dry advice from the hidden "Good to know" section now lives in "How do I charge and clean it?". Plastic handle and not vegan questions kept.
+- Section padding 64 to 48 on these sections.
+- Still unverified with the new brush supplier: 5 mode names, IPX7, USB-C, 4 heads in the box.
