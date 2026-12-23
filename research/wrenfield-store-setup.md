@@ -447,3 +447,9 @@ Read every live page as a US visitor plus the store settings. Found:
 - **Leftovers**: separate boar heads product (active, on no channel), expired old discount, published class-demo reviews page (labeled, hidden from search, not linked).
 - No orders yet, so checkout has never been run end to end.
 - Passed: every menu link loads, all products buyable in the US, free US shipping set, three discounts active, pickup line hidden, store not password locked.
+
+**Fixes after the whole-site check (23 Dec 2026):**
+- Live now (store data): Terms of service page created at `/pages/terms-of-service` (plain draft, governed by England and Wales, not checked by a lawyer) and added to the footer menu; search descriptions set on the three products.
+- Could not do: writing to Settings > Policies is refused for this connection (needs the `write_legal_policies` scope). The owner has to paste the terms, refund and shipping text there for checkout to link them.
+- Saved in the theme, awaiting the owner's yes to publish: gibberish test review block blanked on the toothbrush page (the 24 review slots are kept); "Good to know", "Our standards" and Shopify's related-product block hidden on the brush heads and utensil pages and replaced with the two-card product row; "Our standards" block hidden on the home page; home page search title and description added in `snippets/meta-tags.liquid`. Brush heads page checked on a phone-size draft screenshot.
+- Left for the owner: business email, custom domain, UK market on or off, favicon and sharing image, test order.
