@@ -418,3 +418,14 @@ Owner asked for checkout to show the full saving on 2 and 4 brushes (checkout on
 - Checked by phone screenshot (problem, fix, comparison) and desktop screenshot (trial steps, first FAQ question). Not checked: the full FAQ on a phone, add to cart.
 
 **Published (23 Dec 2026, later):** owner said publish. The rewritten lower toothbrush page is live (fix section, comparison, trial steps, 8 question FAQ, tighter spacing). Demo review sections stayed hidden. Checked by reading the live toothbrush and brush heads pages as a US visitor.
+
+**Design pass on the lower toothbrush page (23 Dec 2026, draft waiting for publish):** owner said the rewrite had not changed any designs, pointing at the lone "Complete the set" card at the bottom of the page. Correct: the earlier pass was mostly wording.
+
+- Problem stats: two tinted cards side by side (was a stacked list with a side bar).
+- The fix: four feature cards in a 2x2 grid with round tick badges. New `points_style` setting on `sections/wf-split.liquid` (list, cards, lines).
+- In the box: points separated by hairlines (`lines` style), works on the dark band.
+- 60-night trial: the three steps sit in one white bordered card with dividers.
+- FAQ: each question is its own white rounded card (applies to every page that uses the FAQ section).
+- Bottom of page: Shopify's related-products block hidden on the toothbrush page (it showed one half-width card). Replaced by new section `sections/wf-also.liquid` "Goes well with your brush": horizontal cards (photo, name, one line, price, arrow) for the spare heads 4-pack and the utensil set.
+- Footer (every page): background changed from white to dark green `#0f3d26` in `sections/footer-group.json`; help links in two columns; lighter divider.
+- Checked by phone screenshot of the draft: stat cards, feature cards, box list. NOT yet seen: trial card, FAQ cards, the new product row and the footer (screenshot tool cut off at 8000 px, then rate-limited).
