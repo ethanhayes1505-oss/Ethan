@@ -499,3 +499,20 @@ Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
 - Our standards page: six cards now sit three to a row.
 - Checked by reading the draft preview pages and rendering them locally on desktop and phone: no Liquid errors, review sections unchanged.
 - Not done: no new images, reviews untouched, nothing published.
+
+### Wrenfield 2, photo explanations (25 Dec 2026)
+
+Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
+
+Why: the user said the draft still read like an advertorial and asked for long paragraphs to become photo explanations.
+
+Research (text fetch, once each): the direct competitor's page is itself an advertorial stack (problem, mechanism, effects, about 260 words of fear copy). Blueland's product page has no problem section, no paragraph over about 33 words, and explains with tiles, numbered steps and icon labels. Suri, Quip and Bite pages could not be read.
+
+Toothbrush page changes:
+- New "Why horsehair" photo pair (nylon photo, horsehair photo, one line each, sources in small print). Replaces "The problem" (red stats, blood and brain line) and "The fix".
+- New "What you get, part by part" labelled photo (flat-lay photo, four parts with lines on desktop and numbers on phones, box contents listed beside it). Replaces the materials cards and the "In the box" band.
+- "What switching feels like" is now four photo steps with one line each.
+- Switched off, not deleted: wf_problem, wf_solution, wf_materials, wf_box, wf_sources on the toothbrush page; wf_problem on the home page.
+- New section files: sections/wf-duo.liquid, sections/wf-anatomy.liquid. sections/wf-weeks.liquid rewritten as photo steps.
+
+Photo finding: the mode names printed on the handle are garbled in most existing generated photos (hero, studio, in-hand, glass). Only the flat-lay photo has them right, so the labelled photo uses that one. The garbled ones are still in the live gallery and on the home page; not changed, user to decide.
