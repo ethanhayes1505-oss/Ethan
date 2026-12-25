@@ -525,3 +525,4 @@ Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
 - "What switching feels like" (toothbrush page and Brush Heads guide) uses the first four. Home "The toothbrush" photo is now -morning.jpg, replacing the brush-in-glass photo with garbled handle lettering.
 - Reviews section (sections/wf-reviews.liquid): the list is now a swipe row with arrow buttons, three per view on desktop, one and a bit on phones. Review text, names, stars and counts are unchanged; the review data in the templates is byte-identical before and after.
 - These photos are generated, not photos of real customers. They are used as illustrations only, never as customer photos or inside reviews.
+- The 60-night trial photo on the toothbrush page is also -morning.jpg now (was the evening photo). Slider arrows sit above the row; cards keep equal height.
