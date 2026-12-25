@@ -516,3 +516,12 @@ Toothbrush page changes:
 - New section files: sections/wf-duo.liquid, sections/wf-anatomy.liquid. sections/wf-weeks.liquid rewritten as photo steps.
 
 Photo finding: the mode names printed on the handle are garbled in most existing generated photos (hero, studio, in-hand, glass). Only the flat-lay photo has them right, so the labelled photo uses that one. The garbled ones are still in the live gallery and on the home page; not changed, user to decide.
+
+### Wrenfield 2, phone-style photos and review slider (25 Dec 2026)
+
+Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
+
+- Generated eight phone-style photos with Higgsfield (flat-lay photo as product reference), checked hands and handle lettering at full size, kept five. Uploaded as wrenfield-daily-brushing.jpg, -rinse.jpg, -showing.jpg, -fresh-head.jpg, -morning.jpg.
+- "What switching feels like" (toothbrush page and Brush Heads guide) uses the first four. Home "The toothbrush" photo is now -morning.jpg, replacing the brush-in-glass photo with garbled handle lettering.
+- Reviews section (sections/wf-reviews.liquid): the list is now a swipe row with arrow buttons, three per view on desktop, one and a bit on phones. Review text, names, stars and counts are unchanged; the review data in the templates is byte-identical before and after.
+- These photos are generated, not photos of real customers. They are used as illustrations only, never as customer photos or inside reviews.
