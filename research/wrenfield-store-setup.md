@@ -526,3 +526,11 @@ Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
 - Reviews section (sections/wf-reviews.liquid): the list is now a swipe row with arrow buttons, three per view on desktop, one and a bit on phones. Review text, names, stars and counts are unchanged; the review data in the templates is byte-identical before and after.
 - These photos are generated, not photos of real customers. They are used as illustrations only, never as customer photos or inside reviews.
 - The 60-night trial photo on the toothbrush page is also -morning.jpg now (was the evening photo). Slider arrows sit above the row; cards keep equal height.
+
+### Wrenfield 2, video slider, mirror photo, fit list (26 Dec 2026)
+
+Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
+
+- Videos section (home and toothbrush page): on phones the four videos are one swipe row with previous and next buttons; desktop keeps four across. Heading changed from "See it in use" to "See what people think". Not "our customers": the store has no orders yet, so the videos cannot be called customer videos.
+- The photo of the woman brushing (wrenfield-daily-morning.jpg) was replaced on the home "The toothbrush" block and the 60-night trial block with a bathroom mirror selfie, wrenfield-daily-mirror.jpg (generated, checked at full size).
+- "Probably not for you if" list removed from the toothbrush page at the owner's request, including its settings in sections/wf-fit.liquid. The section is now "Is it right for you?" with the "A good fit if" list only. Vegan and allergy answers are still in the FAQ, the plastic handle is still stated in the labelled photo section, and the 7 to 12 business day delivery time is still in the trial section.
