@@ -538,3 +538,11 @@ Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
 - Toothbrush page section order in Wrenfield 2 (26 Dec 2026): reviews moved up to sit straight under the videos (was eighth, after the first-weeks steps). Order now: buy box, videos, reviews, why horsehair, labelled photo, compare, ledger, fit list, first-weeks steps, trial, FAQ, also.
 - Phone buy bar in Wrenfield 2 (26 Dec 2026): the theme's own sticky add-to-cart bar was already switched on but the theme hides it whenever Shopify Inbox chat is on the page. assets/sticky-add-to-cart.js `#isChatActive()` now returns false, so the bar shows once the buy box scrolls out of view. On phones the bar shows product name, option, price and a worded "Add to cart" button (CSS in snippets/wf-styles.liquid). The chat button sits just above the bar. Not tested: tapping the bar button (no cart tests on the storefront) and how the open chat window looks over the bar.
 - 26 Dec 2026: the owner published Wrenfield 2 themselves; it is now the live theme (id 215825547602). Changes saved from here on wait for a publish, which needs the owner's yes each time. Review arrows are now centered under the review cards and larger on phones (published with the owner's go-ahead after reloading the theme from Shopify to keep their editor edits).
+
+## Step photos replaced (27 Dec 2026)
+
+- User said two "What switching feels like" photos (man brushing, woman "Week 2") looked AI.
+- New files on the store: `wrenfield-daily-brushing-2.jpg` (flash snap from the doorway, man side-on) and `wrenfield-daily-showing-2.jpg` (mirror selfie, phone over face). Both generated, not real customers.
+- Swapped in `templates/product.toothbrush.json` and `templates/page.brush-heads.json`; published live with the user's yes.
+- Local copies: `assets/site-photos/`. Facebook topic page images: `assets/facebook-page/`.
+- Toothbrush page address: `/products/natural-bristle-electric-toothbrush`.
