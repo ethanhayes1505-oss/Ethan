@@ -2,7 +2,7 @@
 
 Each post is one photo plus one fact, where the fact comes from, what the study did not show, and one simple thing to try. Copy the caption exactly as written. The "Source" line is part of the post.
 
-## 1. Photo: 01-windowsill-close.jpg
+## 1. Photo: 01-windowsill-square.jpg
 
 Hello. This page shares what the research really says about plastic in an ordinary home, one fact at a time.
 
@@ -10,7 +10,7 @@ Every post names its source. Where a study is small or the science isn't settled
 
 We're run by the team at Wrenfield, so now and then we'll mention something we make. Most of the time we won't.
 
-## 2. Photo: 02-water-bottle-close.jpg
+## 2. Photo: 02-water-bottle-square.jpg
 
 A liter of bottled water contained about 240,000 tiny plastic particles on average in a 2024 study from Columbia and Rutgers. The range was 110,000 to 370,000, and about 90% were nanoplastics, too small to see.
 
@@ -20,7 +20,7 @@ One thing to try: a refillable steel or copper bottle and tap or filtered water.
 
 Source: Columbia and Rutgers researchers, PNAS, January 2024.
 
-## 3. Photo: 03-bar-soap-close.jpg
+## 3. Photo: 03-bar-soap-square.jpg
 
 Even the best-recycled plastic bottles mostly don't get recycled. The EPA's figure for PET bottles and jars in 2018 was about 29%.
 
@@ -30,7 +30,7 @@ One thing to try: a bar of soap instead of a bottle of body wash. Keep it on a s
 
 Source: US Environmental Protection Agency, plastics data for 2018.
 
-## 4. Photo: 04-chopping-board-close.jpg
+## 4. Photo: 04-chopping-board-square.jpg
 
 Chopping on a plastic board could shed an estimated 14 to 71 million plastic particles a year, according to a 2023 study in Environmental Science & Technology.
 
@@ -40,7 +40,7 @@ One thing to try: a wooden board. Wash it by hand and stand it up to dry.
 
 Source: "Cutting Boards: An Overlooked Source of Microplastics in Human Food?", Environmental Science & Technology, 2023.
 
-## 5. Photo: 05-loose-tea-close.jpg
+## 5. Photo: 05-loose-tea-square.jpg
 
 One plastic mesh tea bag released about 11.6 billion microplastic particles into a single cup in a 2019 McGill University study.
 
@@ -50,7 +50,7 @@ One thing to try: loose-leaf tea with a metal strainer.
 
 Source: Hernandez and colleagues, Environmental Science & Technology, 2019.
 
-## 6. Photo: 09-laundry-close.jpg
+## 6. Photo: 09-laundry-square.jpg
 
 A single wash load of acrylic clothing could release more than 700,000 tiny fibres into waste water, a 2016 University of Plymouth study estimated.
 
@@ -60,7 +60,7 @@ One thing to try: wash synthetics less often, and choose cotton or blends when y
 
 Source: Napper and Thompson, Marine Pollution Bulletin, 2016.
 
-## 7. Photo: 08-dish-brush-close.jpg
+## 7. Photo: 08-dish-brush-square.jpg
 
 Melamine "eraser" sponges wear away as you scrub, and what wears away is plastic. A 2024 study measured about 6.5 million fibres for every gram of sponge worn down.
 
@@ -70,7 +70,7 @@ One thing to try: a wooden dish brush with plant-fibre bristles. On most of them
 
 Source: Su and colleagues, Environmental Science & Technology, 2024.
 
-## 8. Photo: 07-glass-jars-close.jpg
+## 8. Photo: 07-glass-jars-square.jpg
 
 Only about 8.7% of all plastic thrown away in the US was recycled in 2018, according to the EPA. About 27 million tons went to landfill that year.
 
@@ -80,7 +80,7 @@ One thing to try: soak the label off an old jar in warm water and use it for ric
 
 Source: US Environmental Protection Agency, plastics data for 2018.
 
-## 9. Photo: 06-toothbrush-close.jpg
+## 9. Photo: 06-toothbrush-square.jpg
 
 Almost all toothbrush bristles are nylon, which is a plastic. That includes the bristles on most bamboo brushes.
 
