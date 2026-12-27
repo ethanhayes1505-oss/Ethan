@@ -546,3 +546,16 @@ Saved to the unpublished theme Wrenfield 2 only. Live theme not touched.
 - Swapped in `templates/product.toothbrush.json` and `templates/page.brush-heads.json`; published live with the user's yes.
 - Local copies: `assets/site-photos/`. Facebook topic page images: `assets/facebook-page/`.
 - Toothbrush page address: `/products/natural-bristle-electric-toothbrush`.
+
+## Supplier specs from the owner's Alibaba screenshot (27 Dec 2026)
+
+Listing: item 1601223818544, Shenzhen Zhituo Future Technology Co., Ltd. (manufacturer, 6 years, store rating 4/5 from 49).
+
+- Vibration 40,000 a minute. Max runtime 45 days. Battery 500 mAh lithium. Type-C charging. IPX7. Housing ABS, "ABS+bamboo". Size 2.8 x 25 cm.
+- Supplier warranty 1 year. After-sales: free spare parts, return and replacement.
+- Working modes on the listing: Sensitive / Clean / White / Polish / Massage. The store page says "Gum Care" where the listing says "Massage": not resolved.
+- Packing on the listing: 1 handle + 2 bamboo brush heads + bamboo travel case. The store page says 4 heads in the box: the extra 2 must be added to each order (DSers mapping) or the page is wrong. Travel case is not mentioned on the store.
+- Not on the listing: 2-minute timer, how bristles are fixed.
+- Price shown: about 10.67 GBP for 1-499 pieces, shipping fee about 9.33 GBP for 1 piece.
+
+Added to the toothbrush page accordion (renamed "Specs and the 5 modes"): 40,000 vibrations a minute, up to 45 days on one charge (500 mAh), USB-C, IPX7. Theme commit saved, waiting for the owner's yes to publish. Warranty not added: owner's decision.
