@@ -567,3 +567,9 @@ Owner's instruction after the supplier listing showed 2 heads per box. Changed i
 Also added to the toothbrush page: bamboo travel case (in the box list) and 1-year warranty on the handle (both from the supplier listing).
 Not changed: sample review cards that mention four heads (reviews rule); the "Year one" cost section still treats the box as year one.
 OPEN AND BLOCKING: the listing title says "Charcoal Bristle ... Plant-based Heads" (nylon). Owner must get the supplier to confirm orders ship with horsehair heads before ads run.
+
+## Supplier decision (27 Dec 2026): staying with All-win Appliance Store
+
+Owner looked at two Alibaba alternatives, then chose to keep the AliExpress listing (item 1005013497534272): bamboo-look handle, 4 heads, 5 modes, IPX7, USB Type-C. Shown at $34.75 for the "Charcoal Dupont 4Hds" option, UK delivery; 8 sold, 1 review, 43 in stock.
+- The 2-heads change and the other supplier's specs (40,000 vibrations, 45 days, 1-year warranty, travel case) were discarded: theme reset to the live version, nothing was published. Store still says 4 heads.
+- Still to confirm by the owner: the horsehair option (second swatch) is the one mapped in DSers, its price with US delivery, and US delivery time.
