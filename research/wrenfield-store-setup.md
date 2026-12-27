@@ -559,3 +559,4 @@ Listing: item 1601223818544, Shenzhen Zhituo Future Technology Co., Ltd. (manufa
 - Price shown: about 10.67 GBP for 1-499 pieces, shipping fee about 9.33 GBP for 1 piece.
 
 Added to the toothbrush page accordion (renamed "Specs and the 5 modes"): 40,000 vibrations a minute, up to 45 days on one charge (500 mAh), USB-C, IPX7. Theme commit saved, waiting for the owner's yes to publish. Warranty not added: owner's decision.
+- Owner's listing photos (27 Dec 2026): handle is printed Clean / White / Polish / Gum Care / Sensitive, so the store's mode names are right ("Massage" in the listing table is the supplier's wording). Bamboo travel case holds the handle and 2 heads. One photo shows another brand's wording printed on the handle ("sustainable tomorrow"): owner to confirm their units ship unbranded. 4-heads-in-box question still open.
