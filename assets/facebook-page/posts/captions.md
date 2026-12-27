@@ -1,69 +1,89 @@
-# The Low-Plastic Bathroom: first eight posts
+# The Low-Plastic Bathroom: nine teaching posts
 
-Post one a day, or two a day if you want the page filled faster. Each post is one photo plus its caption. Copy the caption exactly as written.
+Each post is one photo plus one fact, where the fact comes from, what the study did not show, and one simple thing to try. Copy the caption exactly as written. The "Source" line is part of the post.
 
 ## 1. Photo: 01-windowsill.jpg
 
-Hello. This page is for small, boring, doable swaps that cut the plastic in an ordinary home.
+Hello. This page shares what the research really says about plastic in an ordinary home, one fact at a time.
 
-No guilt and no perfect pantries. One thing at a time, starting with whatever runs out next.
+Every post names its source. Where a study is small or the science isn't settled, we'll say so.
 
 We're run by the team at Wrenfield, so now and then we'll mention something we make. Most of the time we won't.
 
 ## 2. Photo: 02-water-bottle.jpg
 
-The easiest swap we ever made: one bottle you refill instead of a pack you throw away.
+A liter of bottled water contained about 240,000 tiny plastic particles on average in a 2024 study from Columbia and Rutgers. The range was 110,000 to 370,000, and about 90% were nanoplastics, too small to see.
 
-Steel or copper both work. Pick one you like the look of, because you'll only keep using it if you want to carry it.
+What it didn't show: whether those particles harm people. The researchers said that question is still open. The study tested three brands.
 
-What was your first swap?
+One thing to try: a refillable steel or copper bottle and tap or filtered water.
+
+Source: Columbia and Rutgers researchers, PNAS, January 2024.
 
 ## 3. Photo: 03-bar-soap.jpg
 
-A bar of soap replaces a plastic bottle of body wash, and it lasts longer than you'd think.
+Even the best-recycled plastic bottles mostly don't get recycled. The EPA's figure for PET bottles and jars in 2018 was about 29%.
 
-Two tips that make it work:
-1. Use a slatted dish so the bar dries between showers.
-2. Keep it out of the direct spray.
+That means roughly seven in ten were not recycled.
 
-A soggy bar is the only reason people give up on them.
+One thing to try: a bar of soap instead of a bottle of body wash. Keep it on a slatted dish so it dries between showers.
+
+Source: US Environmental Protection Agency, plastics data for 2018.
 
 ## 4. Photo: 04-chopping-board.jpg
 
-Our plastic chopping board got so scored that it never looked clean, so we replaced it with a wooden one.
+Chopping on a plastic board could shed an estimated 14 to 71 million plastic particles a year, according to a 2023 study in Environmental Science & Technology.
 
-Wood needs one thing plastic doesn't: wash it by hand and stand it up to dry. Rub in a little food-safe oil every month or so.
+What it didn't show: harm. The team tested the particles on mouse cells and saw no substantial effect on cell survival. It was also a small study, with five people chopping.
 
-Same goes for wooden spoons. They last for years if they never go in the dishwasher.
+One thing to try: a wooden board. Wash it by hand and stand it up to dry.
+
+Source: "Cutting Boards: An Overlooked Source of Microplastics in Human Food?", Environmental Science & Technology, 2023.
 
 ## 5. Photo: 05-loose-tea.jpg
 
-A lot of tea bags are sealed with a small amount of plastic. Loose-leaf tea with a metal strainer skips the bag altogether.
+One plastic mesh tea bag released about 11.6 billion microplastic particles into a single cup in a 2019 McGill University study.
 
-It takes about ten seconds longer, and a tin of loose tea usually works out cheaper per cup.
+Worth knowing: this was about the "silky" plastic mesh bags, not ordinary paper ones. The study tested four teas, and the authors said the amount was unlikely to cause immediate harm. Long-term effects haven't been studied.
 
-If you're not ready to switch, some brands now sell bags without the plastic seal. Check the box.
+One thing to try: loose-leaf tea with a metal strainer.
 
-## 6. Photo: 06-toothbrush.jpg
+Source: Hernandez and colleagues, Environmental Science & Technology, 2019.
 
-The swap we missed for years: toothbrush bristles. Almost all of them are nylon, which is a plastic, including on most bamboo brushes.
+## 6. Photo: 09-laundry.jpg
 
-We wanted an electric brush without nylon bristles and couldn't find one we liked, so we made one. The bristles are horsehair. The handle is still plastic, and it isn't vegan. We'd rather say that up front.
+A single wash load of acrylic clothing could release more than 700,000 tiny fibres into waste water, a 2016 University of Plymouth study estimated.
 
-It's at wrenfields.store if you want to look.
+Polyester released fewer, about 496,000, and a polyester-cotton blend far fewer, about 138,000. These are estimates for a 6 kg load.
 
-## 7. Photo: 07-glass-jars.jpg
+One thing to try: wash synthetics less often, and choose cotton or blends when you next replace something.
 
-You don't need matching jars. Old jam jars and pasta-sauce jars do the same job for free.
+Source: Napper and Thompson, Marine Pollution Bulletin, 2016.
 
-Soak the label off in warm water, dry the jar fully, and fill it from the bag. Rice, oats, lentils and pasta all keep well this way.
+## 7. Photo: 08-dish-brush.jpg
 
-It looks tidier, and you can see when you're running low.
+Melamine "eraser" sponges wear away as you scrub, and what wears away is plastic. A 2024 study measured about 6.5 million fibres for every gram of sponge worn down.
 
-## 8. Photo: 08-dish-brush.jpg
+Worth knowing: this was a lab test rubbing sponges on rough metal, and it was about melamine sponges, not every kind of sponge.
 
-A wooden dish brush and a solid block of dish soap replace the plastic sponge and the plastic bottle by the sink.
+One thing to try: a wooden dish brush with plant-fibre bristles. On most of them you can replace just the head.
 
-The brush head wears out after a few months. On most of them you can replace just the head and keep the handle.
+Source: Su and colleagues, Environmental Science & Technology, 2024.
 
-Stand the brush bristles-down in a cup so it dries.
+## 8. Photo: 07-glass-jars.jpg
+
+Only about 8.7% of all plastic thrown away in the US was recycled in 2018, according to the EPA. About 27 million tons went to landfill that year.
+
+So reusing beats recycling. A jam jar you wash and refill never enters that system at all.
+
+One thing to try: soak the label off an old jar in warm water and use it for rice, oats or lentils.
+
+Source: US Environmental Protection Agency, plastics data for 2018.
+
+## 9. Photo: 06-toothbrush.jpg
+
+Almost all toothbrush bristles are nylon, which is a plastic. That includes the bristles on most bamboo brushes.
+
+One lab study estimated a plastic brush sheds about 2.3 million particles a year. Other estimates are far lower, and nobody has shown whether it matters for health.
+
+We wanted an electric brush without nylon bristles, so we made one with horsehair. The handle is still plastic, and it isn't vegan. It's at wrenfields.store if you want to look.
