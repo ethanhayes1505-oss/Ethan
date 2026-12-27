@@ -560,3 +560,10 @@ Listing: item 1601223818544, Shenzhen Zhituo Future Technology Co., Ltd. (manufa
 
 Added to the toothbrush page accordion (renamed "Specs and the 5 modes"): 40,000 vibrations a minute, up to 45 days on one charge (500 mAh), USB-C, IPX7. Theme commit saved, waiting for the owner's yes to publish. Warranty not added: owner's decision.
 - Owner's listing photos (27 Dec 2026): handle is printed Clean / White / Polish / Gum Care / Sensitive, so the store's mode names are right ("Massage" in the listing table is the supplier's wording). Bamboo travel case holds the handle and 2 heads. One photo shows another brand's wording printed on the handle ("sustainable tomorrow"): owner to confirm their units ship unbranded. 4-heads-in-box question still open.
+
+## Heads in the box changed from 4 to 2 (27 Dec 2026, saved, waiting for publish)
+
+Owner's instruction after the supplier listing showed 2 heads per box. Changed in the theme: toothbrush page (points, trust row, value box, in-the-box list, FAQ, comparison row, cost section, spec list), home page, advertorial page, announcement bar, bundle box (1 brush = 2 heads, 2 = 4, 4 = 8, brush + extra heads = 6), and the cross-links on the heads, brush-heads and utensils pages. "About a year of brushing" became "about 6 months" wherever it described the box. The refill 4-pack wording is unchanged.
+Also added to the toothbrush page: bamboo travel case (in the box list) and 1-year warranty on the handle (both from the supplier listing).
+Not changed: sample review cards that mention four heads (reviews rule); the "Year one" cost section still treats the box as year one.
+OPEN AND BLOCKING: the listing title says "Charcoal Bristle ... Plant-based Heads" (nylon). Owner must get the supplier to confirm orders ship with horsehair heads before ads run.
