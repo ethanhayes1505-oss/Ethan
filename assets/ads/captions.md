@@ -5,7 +5,7 @@ Headline for all six: Horsehair bristles. Sonic handle. $144.
 Button: Shop now
 
 ## Angle 1: The swap you missed
-Photos: 01-swap-mirror-selfie.jpg, 02-swap-pointing-text.jpg
+Photos: 01-swap-fridge-list.jpg, 02-swap-sink-pile.jpg
 
 You swapped the plastic water bottle. Maybe the chopping board and the food tubs too.
 
@@ -28,7 +28,7 @@ What you get:
 $144.
 
 ## Angle 2: Plant-based is still nylon
-Photos: 03-nylon-vs-horsehair-text.jpg, 04-bristles-closeup-text.jpg
+Photos: 03-nylon-plastic-vs-hair.jpg, 04-nylon-bamboo-sticky-notes.jpg
 
 If you bought a bamboo toothbrush to cut down on plastic, check what the bristles are made of.
 
@@ -50,7 +50,7 @@ What you get:
 $144.
 
 ## Angle 3: The first week, honestly
-Photos: 05-firstweek-unboxing.jpg, 06-firstweek-sink-flash.jpg
+Photos: 05-firstweek-mirror-tape.jpg, 06-firstweek-unboxing-bed.jpg
 
 Horsehair is not nylon, and the first week feels different. Here's what to expect before you buy.
 
