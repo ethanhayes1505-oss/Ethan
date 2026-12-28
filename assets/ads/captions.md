@@ -1,78 +1,72 @@
-# Wrenfield: first six ads (drafts for approval)
+# Wrenfield: six ads for approval (set 2, editorial style)
 
-Three angles, two photos each. All link to https://wrenfields.store/products/natural-bristle-electric-toothbrush
-Headline for all six: Horsehair bristles. Sonic handle. $144.
-Button: Shop now
+Built after going through the competitor screenshots (28 Dec 2026). Style and structure only: no competitor names, wording, offers or health numbers are used.
 
-## Angle 1: The swap you missed
-Photos: 01-swap-fridge-list.jpg, 02-swap-sink-pile.jpg
+All six: headline **Horsehair bristles. Sonic handle. $144.** Button **Shop now**. Link: the toothbrush page.
 
-You swapped the plastic water bottle. Maybe the chopping board and the food tubs too.
+| File | Angle | Words on the image |
+|---|---|---|
+| 19-one-swap-left.jpg | The swap you missed | You swapped the bottle, the board and the lunch box. The bristles are still nylon. |
+| 24-until-1938.jpg | The swap you missed | Until 1938, toothbrush bristles were animal hair. |
+| 20-bamboo-nylon-tags.jpg | Bamboo is still nylon | Bamboo on the handle. Nylon on your teeth. |
+| 22-whiteboard.jpg | Bamboo is still nylon | Whiteboard: NYLON "plastic bristles." / HORSEHAIR "real hair. no plastic bristles." |
+| 21-swatches.jpg | What it's made of | Same job. One of them is plastic. |
+| 23-the-part-that-touches.jpg | What it's made of | The part that touches your teeth isn't plastic. |
 
-Then there's the toothbrush.
+## Captions
 
-The bristles on almost every toothbrush are nylon. Nylon is plastic. It's the one plastic thing most of us put in our mouths twice a day, and it's easy to miss because nobody looks closely at bristles.
+**19, one swap left**
 
-We make an electric toothbrush with horsehair bristles in place of nylon.
+You swapped the bottle, the chopping board and the lunch boxes. The bristles are still nylon.
 
-It's a normal sonic brush in every other way: five modes, a waterproof handle, USB-C charging. The handle is plastic, and we say so. The bristles are the part that touches your teeth, so that's the part we changed.
+It's the one most people miss, because nobody reads a toothbrush. Nylon is plastic, and it's what almost every brush head is made of, electric ones included.
 
-Horsehair feels softer than you'd expect. If you'd like a firmer brush, we make boar heads that fit the same handle.
+Wrenfield is a sonic electric toothbrush with horsehair bristles instead. Four heads in the box, about a year's worth. One payment, no subscription. Free US shipping, and 60 nights to try it.
 
-What you get:
-• Four horsehair heads in the box, about a year of brushing
-• One payment. No subscription.
-• 60 nights to try it. If it's not for you, send it back.
-• Free US shipping
+**24, until 1938**
 
-$144.
+Until 1938, toothbrush bristles were animal hair. Then nylon arrived and took over the whole aisle.
 
-## Angle 2: Plant-based is still nylon
-Photos: 03-nylon-plastic-vs-hair.jpg, 04-nylon-bamboo-sticky-notes.jpg
+We went back to hair and kept the modern part: a rechargeable sonic handle with five modes.
 
-If you bought a bamboo toothbrush to cut down on plastic, check what the bristles are made of.
+Four horsehair heads in the box. $144, free US shipping, 60 nights to try it.
 
-Most "plant-based" bristles are made from castor oil. That sounds natural, but the castor oil is turned into a type of nylon. The handle changed. The part that goes in your mouth is still plastic.
+**20, bamboo tags**
 
-That's not a scandal. Bristles are hard to make without nylon, and most brands don't have another option.
+Bamboo on the handle. Nylon on your teeth.
 
-We went back to what toothbrushes used before nylon existed: animal hair. Ours uses horsehair, set in a bamboo head, on a modern sonic handle.
+Plenty of "eco" and "plant-based" brushes change the handle and keep plastic bristles. Check the small print on yours.
 
-To be straight about it: the handle is plastic. It holds a motor and a battery and has to be waterproof. The bristles are not plastic, and they're the part doing the brushing.
+Wrenfield bristles are horsehair. Sonic handle, four heads in the box, one payment and no subscription. Free US shipping.
 
-What you get:
-• Four horsehair heads in the box, about a year of brushing
-• Soft horsehair as standard, firmer boar heads if you prefer
-• One payment. No subscription.
-• 60 nights to try it
-• Free US shipping
+**22, whiteboard**
 
-$144.
+The short version, on a whiteboard.
 
-## Angle 3: The first week, honestly
-Photos: 05-firstweek-mirror-tape.jpg, 06-firstweek-unboxing-bed.jpg
+Nylon bristles are plastic. Ours are horsehair, on a sonic handle that charges by USB-C.
 
-Horsehair is not nylon, and the first week feels different. Here's what to expect before you buy.
+Four heads in the box, about a year's worth. $144 with free US shipping and 60 nights to try it.
 
-The first few days: the bristles feel softer and a little thicker than you're used to. A few loose hairs can come away from a new head. That's normal for natural bristle, and it settles.
+**21, swatches**
 
-After that: it's just your toothbrush. Same two minutes, same sonic buzz, five modes to choose from.
+Same job. One of them is plastic.
 
-Looking after it: rinse the head and stand the brush upright so it dries. Change the head about every three months.
+On the left, nylon: what nearly every toothbrush uses. On the right, horsehair: what Wrenfield uses.
 
-Who it's for: people who've already cut plastic out of the kitchen and want it out of their toothbrush bristles too. The handle is still plastic. The bristles are not.
+Sonic electric handle, five modes, four horsehair heads in the box. One payment, no subscription. Free US shipping.
 
-If the first week isn't for you, that's what the trial is for.
+**23, the part that touches your teeth**
 
-What you get:
-• Four horsehair heads in the box, about a year of brushing
-• One payment. No subscription.
-• 60 nights to try it
-• Free US shipping
+The part that touches your teeth isn't plastic.
 
-$144.
+We'll be straight with you: the handle is, like every electric toothbrush, because it holds a motor and a battery. The bristles are horsehair and the heads are bamboo.
+
+Four heads in the box. $144, free US shipping, 60 nights to try it.
 
 ## To confirm before these run
-- "A few loose hairs can come away from a new head, and it settles": true for natural-bristle brushes in buyer reviews, not yet checked on our own sample.
-- "No subscription": true as long as the store sells no subscription.
-- Photos are generated from the product reference. The Meta AI label stays off (owner's rule).
+
+- "No subscription" is only true if you sell no subscription.
+- "60 nights to try it" and "four heads in the box" must match the store on the day you launch.
+- 23 says the handle is plastic. That matches your product page. Drop this ad if you would rather not say it.
+- The photos are generated. Meta's AI label stays off, as agreed.
+- Earlier lo-fi photos (01 to 18) are still in this folder if you want to mix one in.
