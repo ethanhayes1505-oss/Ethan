@@ -70,3 +70,16 @@ Four heads in the box. $144, free US shipping, 60 nights to try it.
 - 23 says the handle is plastic. That matches your product page. Drop this ad if you would rather not say it.
 - The photos are generated. Meta's AI label stays off, as agreed.
 - Earlier lo-fi photos (01 to 18) are still in this folder if you want to mix one in.
+
+## Set 3: native photos (handwriting in the scene, no designed layout)
+
+These six reuse the captions above. Same headline, button and link.
+
+| File | Use the caption from |
+|---|---|
+| 26-notebook-list.jpg | 19, one swap left |
+| 27-chalkboard-1938.jpg | 24, until 1938 |
+| 29-cupboard-tape.jpg | 20, bamboo tags |
+| 22-whiteboard.jpg | 22, whiteboard |
+| 25-mirror-note.jpg | 21, swatches (change the first line to "Your bristles are plastic. These aren't.") |
+| 28-box-flap.jpg | 23 (change the first line to "Horsehair. Not nylon.") |
