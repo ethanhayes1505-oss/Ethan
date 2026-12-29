@@ -1,7 +1,7 @@
-# Bristle zoom: one 24-second take
+# Bristle zoom: one 23-second take
 
-Model: Seedance 2.6 · 9:16 · 24 seconds · about 168 credits
-Start image: start.jpg · End image: end.jpg · Audio reference: voice-full.wav (Arthur, 23.6 s)
+Model: Seedance 2.6 · 9:16 · 23 seconds · about 161 credits
+Start image: start.jpg · End image: end.jpg · Audio reference: voice-full.wav (Holden, 22.8 s)
 
 Prompt:
 
@@ -13,6 +13,6 @@ One continuous, unbroken camera move with no cuts, in a glossy stylised CGI look
 
 11 to 17 seconds: the camera pulls back through the bristles and sweeps sideways along a row of toothbrush heads standing in the same bathroom: a bamboo one, a black charcoal one, an electric one. Each has the same clear plastic bristles catching the light.
 
-17 to 24 seconds: the camera reaches the last brush in the row, a bamboo electric toothbrush with dark brown bristles, and pushes in close. Its bristles are dark, matte, natural strands of hair with fine texture, warm light glowing through them. The camera then eases back and comes to rest exactly on the final image: the bamboo electric toothbrush standing in the peach cup on the sink.
+17 to 23 seconds: the camera reaches the last brush in the row, a bamboo electric toothbrush with dark brown bristles, and pushes in close. Its bristles are dark, matte, natural strands of hair with fine texture, warm light glowing through them. The camera then eases back and comes to rest exactly on the final image: the bamboo electric toothbrush standing in the peach cup on the sink.
 
 No text on screen, no logos, no people, no hands.
