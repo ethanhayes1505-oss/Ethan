@@ -1,11 +1,11 @@
 # Bristle video, anatomy style: 25 seconds
 
-Draft: draft-with-voice.mp4 (480p, Seedance 2.5 draft, job c1e93235-590f-42fc-af9d-3f56f26ae1b0)
-Voice: voice-full.wav (Holden, serious take, 24.5 s)
-Full-quality 1080p render of this draft is quoted at 400 credits.
+Final: bristle-video-final.mp4 (1080x1920, last frame held 3 s to fit the voice)
+Voice: voice-full.wav (Holden, serious take with hook, 27.8 s)
+
 
 Voiceover:
-This is one bristle from your toothbrush, two hundred times bigger. It's nylon. Nylon is plastic. The tips split as you brush. One study measured about two point three million plastic particles a year coming off one toothbrush. Scientists have now found plastic particles in human blood. Nobody knows yet what they do there. Ours has horsehair bristles. Actual hair. No plastic.
+You've put plastic in your mouth about seven hundred times this year. This is your toothbrush bristle, up close. It's nylon. Nylon is plastic, and the tips split as you brush. One study measured about two point three million plastic particles a year coming off one toothbrush. Scientists have now found plastic in human blood. Nobody knows yet what it does there. Ours has horsehair bristles. No plastic.
 
 Sources: toothbrush particles, Wang et al. 2025 (PMID 40680448). Plastic in blood, Leslie et al. 2022 (PMID 35367073). Neither study links toothbrushes to blood.
 
