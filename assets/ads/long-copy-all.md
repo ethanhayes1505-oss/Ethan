@@ -38,7 +38,7 @@ two columns. you've been on the left your whole life without anyone asking.
 
 ---
 
-## 03 bamboo tags
+## 03 cupboard tape
 
 bamboo on the handle. nylon on your teeth. that's most "eco" toothbrushes.
 
@@ -64,7 +64,7 @@ the head is bamboo.
 
 and the bristles are horsehair. actual hair, not nylon made to look like something else.
 
-so if you put our tag next to theirs, theirs reads "handle: bamboo, bristles: nylon". ours reads the opposite way where it counts.
+so that's the two bits of tape on the cupboard. theirs says "bamboo handle, nylon bristles". ours says "horsehair bristles".
 
 it's a proper sonic electric toothbrush. five modes, usb-c charging, two minutes like any other.
 

@@ -52,8 +52,8 @@ Description: horsehair sonic toothbrush
 
 ---
 
-## 03 bamboo tags
-Files: `20-bamboo-nylon-tags`
+## 03 cupboard tape
+Files: `29-cupboard-tape`
 
 Primary text:
 
