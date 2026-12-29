@@ -11,9 +11,7 @@ Files: `26-notebook-list` (feed, square, story)
 
 Primary text:
 
-you ticked off the water bottle, the chopping board and the lunch boxes.
-
-then twice a day you put a head full of nylon in your mouth.
+you swapped the water bottle, the chopping board and the lunch boxes. then twice a day you put a brush full of nylon in your mouth.
 
 nylon is plastic. it's what nearly every toothbrush bristle is made of, and that includes the bamboo ones, the charcoal ones and the "plant-based" ones. the handle changes. the part in your mouth doesn't.
 
@@ -37,9 +35,9 @@ Files: `22-whiteboard`
 
 Primary text:
 
-we drew it on a whiteboard because it really is this simple.
+we drew it on a whiteboard because it really is this simple. nylon is plastic, and nearly every toothbrush bristle is nylon.
 
-nylon is plastic. nearly every toothbrush bristle is nylon, electric ones included.
+that goes for electric ones too.
 
 ours are horsehair. actual hair, so there's no plastic in the bristles at all.
 
@@ -59,9 +57,9 @@ Files: `20-bamboo-nylon-tags`
 
 Primary text:
 
-bamboo on the handle. nylon on your teeth.
+bamboo on the handle. nylon on your teeth. that's most "eco" toothbrushes.
 
-that's most "eco" toothbrushes. the part you hold got swapped and the part in your mouth didn't.
+the part you hold got swapped and the part in your mouth didn't.
 
 "plant-based" bristles are the same trick. they're nylon that started out as a plant. still nylon. still plastic.
 
@@ -81,9 +79,9 @@ Files: `07-horse`
 
 Primary text:
 
-yes. actual horse hair.
+yes. actual horse hair. it's what toothbrush bristles were made of before plastic took over.
 
-people ask us that more than anything else, so here's the short answer: before nylon came along in 1938, toothbrush bristles were animal hair. plastic is the new idea. hair is the old one.
+people ask us that more than anything else. plastic is the new idea. hair is the old one.
 
 horsehair is the soft kind. it's finer than boar, which is the stiff scratchy one.
 
@@ -101,9 +99,9 @@ Files: `13-caught-brushing`
 
 Primary text:
 
-nobody thinks about their toothbrush. that's sort of the problem.
+nobody thinks about their toothbrush. it's the one plastic thing in the house that goes in your mouth twice a day.
 
-it's the one plastic thing in the house that goes in your mouth twice a day, every day, and it never makes the list.
+and it never makes the list.
 
 nearly every bristle is nylon, and nylon is plastic. that goes for electric heads too.
 
@@ -121,9 +119,9 @@ Files: `18-bin`
 
 Primary text:
 
-count the toothbrushes you've been through. three or four a year, every year.
+count the toothbrushes you've been through. three or four a year, and every one of them had plastic bristles.
 
-every one of them had nylon bristles. nylon is plastic. and each one went in your mouth about 180 times before you binned it.
+nylon is plastic. each one went in your mouth about 180 times before you binned it.
 
 you can't do much about those. you can pick what the next one is made of.
 
@@ -140,5 +138,4 @@ Description: horsehair bristles, no nylon
 - No subscription is sold.
 - 60 nights to try it, and free US shipping.
 - Four heads in the box (DSers mapped to the "Wireless Horsehair 4" option).
-- 1938 for nylon bristles is from memory and has not been looked up.
 - The 2.3 million figure is from Wang et al., Ecotoxicology and Environmental Safety, 2025 (PMID 40680448). It is a lab simulation. Do not reword it to "into your body".
