@@ -12,7 +12,8 @@ import numpy as np
 
 W, H, FPS = 1080, 1920, 30
 # iPhone HDR (HLG) to normal colour. Without this, clips look washed out.
-HDR = ("zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=300,format=gbrpf32le,"
+# npl sets brightness: higher is darker. 300 was too bright for a client.
+HDR = ("zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=500,format=gbrpf32le,"
        "zscale=p=bt709,tonemap=mobius:param=0.6:desat=0,zscale=t=bt709:m=bt709:r=tv,"
        "format=yuv420p,eq=saturation=0.74:contrast=1.03")
 
@@ -55,6 +56,8 @@ def shot(job):
     x, y = min(max(cx * sw - cw / 2, 0), sw - cw), min(max(cy * sh - ch / 2, 0), sh - ch)
     cw, ch, x, y = (int(v / 2) * 2 for v in (cw, ch, x, y))
     vf = f"fps={FPS},crop={cw}:{ch}:{x}:{y},scale={W}:{H}:flags=lanczos," + (HDR if hdr else "format=yuv420p")
+    if clip.get("gamma", 1) != 1:
+        vf += f",eq=gamma={clip['gamma']}"
     k = clip.get("whiten", 0)
     if k:
         vf += f",colorbalance=gh={.03 * k:.4f}:bh={-.07 * k:.4f}:bm={-.02 * k:.4f}"
