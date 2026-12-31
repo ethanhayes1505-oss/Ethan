@@ -1,5 +1,6 @@
 {
   "output": "out",
+  "colour": "original",
   "voiceover": {"file": "src/voiceover.mov", "keep": [[0.28, 2.12], [2.76, 5.62]], "speed": 1.05},
   "clips": {
     "closeup": {"file": "src/closeup.mov", "whiten": 0.5},

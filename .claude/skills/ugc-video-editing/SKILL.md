@@ -26,7 +26,7 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
    - `cuts`: when each shot starts, in raw voiceover seconds. The first equals the start of `keep`.
    - `videos`: one shot per cut, as `[clip, start, centre x, centre y, zoom, push in]`. Centres run 0-1.
    - `colour`: set to `"original"` at the top level to keep the phone's own HDR colour with no changes.
-     Prefer this when the client wants a natural look. `whiten` and `gamma` are ignored. It renders slower.
+     This is the default: a client approved it and asked for it on every video. `whiten` and `gamma` are ignored. It renders slower.
    - `whiten`: 0-1, takes the purple tint off white products. Start at 0.5; too much turns grass and walls green.
    - `gamma`: optional, per clip. Below 1 darkens a clip that is brighter than the rest.
 4. Run `python3 scripts/ugc.py project.json`. iPhone HDR colour is converted automatically.
