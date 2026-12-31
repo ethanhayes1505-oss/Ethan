@@ -1,0 +1,49 @@
+{
+ "video": "assets/video/raw/c3.mp4",
+ "audio": "assets/video/raw/v3.wav",
+ "out": "assets/video/short-videos/03-300-toothbrushes.mp4",
+ "segs": [
+  [
+   0.0,
+   13.9
+  ]
+ ],
+ "pad": 0,
+ "caps": [
+  [
+   0.3,
+   1.6,
+   "you'll use about 300 toothbrushes"
+  ],
+  [
+   1.6,
+   2.95,
+   "in your life"
+  ],
+  [
+   3.35,
+   4.95,
+   "every one has nylon bristles"
+  ],
+  [
+   5.3,
+   6.3,
+   "nylon is plastic"
+  ],
+  [
+   6.55,
+   8.2,
+   "and the tips split as you brush"
+  ],
+  [
+   8.85,
+   10.95,
+   "that's a lifetime of plastic in your mouth"
+  ],
+  [
+   11.75,
+   13.5,
+   "ours has horsehair bristles"
+  ]
+ ]
+}

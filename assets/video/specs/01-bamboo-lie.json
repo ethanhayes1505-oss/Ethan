@@ -1,0 +1,62 @@
+{
+ "video": "assets/video/raw/c1.mp4",
+ "audio": "assets/video/raw/v1.wav",
+ "out": "assets/video/short-videos/01-bamboo-lie.mp4",
+ "segs": [
+  [
+   1.2,
+   9.0
+  ],
+  [
+   9.0,
+   10.6
+  ],
+  [
+   12.0,
+   15.0
+  ]
+ ],
+ "pad": 0.7,
+ "caps": [
+  [
+   0.4,
+   1.6,
+   "your bamboo toothbrush"
+  ],
+  [
+   1.6,
+   2.85,
+   "still has plastic bristles"
+  ],
+  [
+   3.3,
+   4.3,
+   "the handle is bamboo"
+  ],
+  [
+   4.7,
+   5.7,
+   "the bristles are nylon"
+  ],
+  [
+   5.95,
+   7.35,
+   "and nylon is plastic"
+  ],
+  [
+   7.8,
+   9.15,
+   "that's the part that goes in your mouth"
+  ],
+  [
+   9.45,
+   10.8,
+   "ours has horsehair bristles"
+  ],
+  [
+   11.15,
+   12.8,
+   "check the bristles, not the handle"
+  ]
+ ]
+}

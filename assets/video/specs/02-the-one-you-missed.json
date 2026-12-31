@@ -1,0 +1,70 @@
+{
+ "video": "assets/video/raw/c2.mp4",
+ "audio": "assets/video/raw/v2.wav",
+ "out": "assets/video/short-videos/02-the-one-you-missed.mp4",
+ "segs": [
+  [
+   0.4,
+   1.55
+  ],
+  [
+   2.6,
+   4.35
+  ],
+  [
+   5.0,
+   6.8
+  ],
+  [
+   7.4,
+   11.5
+  ],
+  [
+   12.13,
+   15.0
+  ]
+ ],
+ "pad": 0.2,
+ "caps": [
+  [
+   0.0,
+   0.95,
+   "you filter your water"
+  ],
+  [
+   1.25,
+   2.8,
+   "you swapped the plastic chopping board"
+  ],
+  [
+   3.0,
+   4.55,
+   "you threw out the plastic lunch boxes"
+  ],
+  [
+   4.8,
+   5.75,
+   "then twice a day"
+  ],
+  [
+   5.9,
+   6.9,
+   "you brush with nylon"
+  ],
+  [
+   7.35,
+   8.4,
+   "nylon is plastic"
+  ],
+  [
+   8.9,
+   10.5,
+   "ours has horsehair bristles"
+  ],
+  [
+   10.95,
+   11.65,
+   "no plastic"
+  ]
+ ]
+}

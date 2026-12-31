@@ -1,0 +1,94 @@
+{
+ "video": "assets/video/raw/c4.mp4",
+ "audio": "assets/video/raw/v4.wav",
+ "out": "assets/video/short-videos/04-nobody-told-you.mp4",
+ "segs": [
+  [
+   0.6,
+   3.8
+  ],
+  [
+   4.0,
+   6.7
+  ],
+  [
+   7.0,
+   9.5
+  ],
+  [
+   10.0,
+   13.7
+  ],
+  [
+   13.71,
+   16.08
+  ],
+  [
+   16.08,
+   20.04
+  ]
+ ],
+ "pad": 0.3,
+ "caps": [
+  [
+   0.4,
+   1.7,
+   "nobody ever told you"
+  ],
+  [
+   1.7,
+   2.9,
+   "what your toothbrush bristles are made of"
+  ],
+  [
+   3.3,
+   3.95,
+   "it's nylon"
+  ],
+  [
+   4.4,
+   5.65,
+   "nylon is plastic"
+  ],
+  [
+   6.0,
+   8.05,
+   "before nylon, bristles were animal hair"
+  ],
+  [
+   8.45,
+   9.65,
+   "then plastic took over"
+  ],
+  [
+   9.75,
+   11.35,
+   "and now almost every brush has it"
+  ],
+  [
+   11.55,
+   12.6,
+   "even the bamboo ones"
+  ],
+  [
+   13.0,
+   14.55,
+   "the tips split as you brush"
+  ],
+  [
+   15.0,
+   15.9,
+   "we went back to hair"
+  ],
+  [
+   16.45,
+   17.3,
+   "horsehair bristles"
+  ],
+  [
+   17.5,
+   18.5,
+   "on a sonic handle"
+  ]
+ ]
+}
