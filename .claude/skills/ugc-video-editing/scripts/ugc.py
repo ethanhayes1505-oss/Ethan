@@ -17,6 +17,12 @@ HDR = ("zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=500,format=
        "zscale=p=bt709,tonemap=mobius:param=0.6:desat=0,zscale=t=bt709:m=bt709:r=tv,"
        "format=yuv420p,eq=saturation=0.74:contrast=1.03")
 
+# Normal colour to HDR, only for clips that have already lost their HDR.
+# npl was matched by eye to phone clips from the same pitch: higher is brighter.
+TO_HDR = ("zscale=tin=bt709:min=bt709:pin=bt709:rin=tv:t=arib-std-b67:m=bt2020nc:p=bt2020:r=tv:npl=550,"
+          "format=yuv444p10le")
+X265 = "log-level=error:colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited"
+
 
 def probe(path):
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_streams",
@@ -49,13 +55,40 @@ def make_voice(src, keep, speed, dst):
                     "-map", "[a]", "-ac", "2", str(dst)], check=True)
 
 
-def shot(job):
-    label, clip, (_, start, cx, cy, zoom, push), n = job
+def crop(clip, cx, cy, zoom):
     sw, sh, hdr = clip["info"]
     cw, ch = min(sw, sh * W / H) / zoom, min(sh, sw * H / W) / zoom
     x, y = min(max(cx * sw - cw / 2, 0), sw - cw), min(max(cy * sh - ch / 2, 0), sh - ch)
     cw, ch, x, y = (int(v / 2) * 2 for v in (cw, ch, x, y))
-    vf = f"fps={FPS},crop={cw}:{ch}:{x}:{y},scale={W}:{H}:flags=lanczos," + (HDR if hdr else "format=yuv420p")
+    return f"fps={FPS},crop={cw}:{ch}:{x}:{y},scale={W}:{H}:flags=lanczos,", hdr
+
+
+def shot_original(job):
+    """Yield frames with the phone's own HDR colour untouched."""
+    label, clip, (_, start, cx, cy, zoom, push), n = job
+    vf, hdr = crop(clip, cx, cy, zoom)
+    vf += "format=yuv444p10le" if hdr else TO_HDR
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(start), "-i", str(clip["path"]), "-an",
+                          "-vf", vf, "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "yuv444p10le", "-"],
+                         stdout=subprocess.PIPE)
+    size = W * H * 3 * 2
+    for i in range(n):
+        b = p.stdout.read(size)
+        if len(b) < size:
+            raise SystemExit(f"{label}: the clip runs out ({i} of {n} frames)")
+        q = 1 + push * i / max(1, n - 1)
+        m = np.float32([[q, 0, W / 2 * (1 - q)], [0, q, H / 2 * (1 - q)]])
+        yield b"".join(cv2.warpAffine(c, m, (W, H), flags=cv2.INTER_LINEAR,
+                                      borderMode=cv2.BORDER_REPLICATE).tobytes()
+                       for c in np.frombuffer(b, np.uint16).reshape(3, H, W))
+    p.stdout.close()
+    p.wait()
+
+
+def shot(job):
+    label, clip, (_, start, cx, cy, zoom, push), n = job
+    vf, hdr = crop(clip, cx, cy, zoom)
+    vf += HDR if hdr else "format=yuv420p"
     if clip.get("gamma", 1) != 1:
         vf += f",eq=gamma={clip['gamma']}"
     k = clip.get("whiten", 0)
@@ -115,6 +148,7 @@ def main():
     for c in clips.values():
         c["path"] = base / c["file"]
         c["info"] = probe(c["path"])
+    original = p.get("colour") == "original"
     wanted = sys.argv[2:] or list(p["videos"])
     for name in wanted:
         if len(p["videos"][name]) != len(p["cuts"]):
@@ -123,17 +157,24 @@ def main():
     make_voice(base / p["voiceover"]["file"], keep, speed, voice)
     for name in wanted:
         dst = out / f"{name}.mp4"
+        pix = "yuv444p10le" if original else "bgr24"
+        video = (["-c:v", "libx265", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p10le",
+                  "-tag:v", "hvc1", "-x265-params", X265, "-color_primaries", "bt2020",
+                  "-color_trc", "arib-std-b67", "-colorspace", "bt2020nc", "-color_range", "tv"] if original else
+                 ["-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264", "-preset", "veryfast",
+                  "-crf", "18", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
+                  "-colorspace", "bt709"])
         enc = subprocess.Popen(
-            ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
+            ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", pix, "-s", f"{W}x{H}",
              "-r", str(FPS), "-i", "-", "-i", str(voice), "-map", "0:v", "-map", "1:a",
-             "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264", "-preset", "veryfast",
-             "-crf", "18", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
-             "-colorspace", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+             *video, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
              "-shortest", str(dst)], stdin=subprocess.PIPE)
         jobs = [(f"{name} shot {i + 1}", clips[s[0]], s, bounds[i + 1] - bounds[i])
                 for i, s in enumerate(p["videos"][name])]
+        for f in (f for j in jobs for f in shot_original(j)) if original else ():
+            enc.stdin.write(f)
         with ThreadPoolExecutor(2) as ex:
-            for a in range(0, len(jobs), 2):  # two at a time keeps memory down
+            for a in range(0, 0 if original else len(jobs), 2):  # two at a time keeps memory down
                 for f in ex.map(shot, jobs[a:a + 2]):
                     enc.stdin.write(f.tobytes())
         enc.stdin.close()

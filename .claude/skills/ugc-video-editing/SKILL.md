@@ -25,6 +25,8 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
    - `speed`: 1.0-1.08. Any faster may sound rushed.
    - `cuts`: when each shot starts, in raw voiceover seconds. The first equals the start of `keep`.
    - `videos`: one shot per cut, as `[clip, start, centre x, centre y, zoom, push in]`. Centres run 0-1.
+   - `colour`: set to `"original"` at the top level to keep the phone's own HDR colour with no changes.
+     Prefer this when the client wants a natural look. `whiten` and `gamma` are ignored. It renders slower.
    - `whiten`: 0-1, takes the purple tint off white products. Start at 0.5; too much turns grass and walls green.
    - `gamma`: optional, per clip. Below 1 darkens a clip that is brighter than the rest.
 4. Run `python3 scripts/ugc.py project.json`. iPhone HDR colour is converted automatically.
@@ -38,6 +40,7 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
 - A person must watch it with the sound on. Claude can't hear it, so say so.
 
 ## Mistakes to avoid
+- Always ask for original files. Clips exported from other apps may have lost their HDR and won't match exactly.
 - Don't make it too bright. Texture should still show in white socks. A client noticed this straight away.
 - Blurring or painting over old captions leaves smudges. Cover them with solid boxes.
 - Heavy zooms on low-quality footage look soft.
