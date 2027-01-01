@@ -149,6 +149,14 @@ def main():
         c["path"] = base / c["file"]
         c["info"] = probe(c["path"])
     original = p.get("colour") == "original"
+    for k, c in clips.items():
+        if original and not c["info"][2]:
+            how = c.get("source")
+            if how == "untagged-hdr":    # the values are still HDR, only the label is gone: leave them alone
+                c["info"] = (*c["info"][:2], True)
+            elif how != "sdr":           # never recolour a clip without being told to
+                raise SystemExit(f"{k}: not marked as HDR. Compare it with an original first, then set "
+                                 "\"source\" to \"untagged-hdr\" (left alone) or \"sdr\" (converted, looks filtered).")
     wanted = sys.argv[2:] or list(p["videos"])
     for name in wanted:
         if len(p["videos"][name]) != len(p["cuts"]):

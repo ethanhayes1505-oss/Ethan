@@ -33,14 +33,32 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
 5. Look at each `-check.jpg`, which shows the first and last frame of every shot.
 6. Measure loudness: about -14 LUFS, peaks under -1.
 
+## Before editing: write the brief down
+- List every request from the client's messages and tick each off before sending. Later messages win.
+- List every clip the client sent. Each one is used, or the user is told plainly which is not and why, before sending.
+- If a clip won't upload, say so straight away. Don't quietly work around it.
+- Text, captions and effects only where the client asked. Show a still of any new text style before making every video.
+
+## On-screen text
+- Small, slim and clean. Clients called heavy capitals "bulky" and boxed text looks cheap.
+- If the client sends a font example, match it. One that worked: a thin Playfair Display Italic line over
+  Barlow Condensed Black capitals, all white (`scripts/text.py`; both fonts are free in the `@fontsource` npm packages).
+- White must look white, not grey. Use a soft shadow for contrast, never a box.
+- Never put words over a logo, a face or writing on the product. Look at every shot; swap the shot if they clash.
+- One line for a whole video stays up from the first frame to the last.
+
 ## Check before sending
+- Run `python3 scripts/check.py project.json <folder of client clips>`. It fails if any colour moved or a clip was missed.
+  Don't say "no filters" until it passes.
 - Nothing blurry while the camera focuses. No empty shots, or the person leaving too early.
 - No awkward framing. No near-identical shots back to back.
 - White looks white and skin looks natural.
 - A person must watch it with the sound on. Claude can't hear it, so say so.
 
 ## Mistakes to avoid
-- Always ask for original files. Clips exported from other apps may have lost their HDR and won't match exactly.
+- Never "correct" a clip's colour by guesswork; it looks like a filter. A clip not marked as HDR may only have lost its label:
+  Google Vids exports keep the same values. Compare one against its original, then set `"source": "untagged-hdr"`.
+- When sending a fixed version, say which old files to delete. Same-named versions get mixed up.
 - Don't make it too bright. Texture should still show in white socks. A client noticed this straight away.
 - Blurring or painting over old captions leaves smudges. Cover them with solid boxes.
 - Heavy zooms on low-quality footage look soft.
