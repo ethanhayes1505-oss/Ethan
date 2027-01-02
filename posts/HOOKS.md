@@ -1,5 +1,7 @@
 # Lumira: hooks and captions
 
+> Start with POSTING-PLAN.md. It has the full 7-day order and the newest videos.
+
 ## Your clips, sharp versions: post these first (posts/yours)
 
 **1-not-sunglasses**: please do not wear these to the beach 🕶️ 30-day money-back guarantee, link in bio #unboxing #redlighttherapy #gadgets
