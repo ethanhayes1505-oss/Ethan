@@ -1,3 +1,11 @@
+# Newest videos: post these first (posts/new)
+
+- **1-cucumbers-vs-red-light**: cucumbers or red light? 🥒🚨 Comment RED if you want a pair #redlighttherapy #selfcare #couplehumor
+- **2-you-look-ridiculous**: tag the one who'd laugh, then steal them 😂 #couplehumor #redlighttherapy #selfcare
+- **3-ten-minutes-delivered**: who are you giving the second pair to? 📦 Link in bio #unboxing #giftideas #redlighttherapy
+
+Prices change, so the newest videos don't show any.
+
 # Lumira posting plan: 20 videos, 3 a day
 
 Post the same video on TikTok, Instagram Reels and Facebook Reels. Always upload the original file, never one saved from TikTok with a watermark.
@@ -25,7 +33,7 @@ Post the same video on TikTok, Instagram Reels and Facebook Reels. Always upload
 - **07-weirdest-unboxing**: would you keep these on your bedside table? 📦 30-day money-back guarantee, link in bio #unboxing #gadgets #redlighttherapy
 - **08-before-you-buy**: save this for later 📌 Any questions, ask below #redlighttherapy #skincaretips #beforeyoubuy
 - **09-one-more-episode**: what show did this to you? 📺 Comment RED for the link #onemoreepisode #nightowl #tiredeyes
-- **10-exhibit-a**: send it to them, no explanation 😴 2 pairs for £59.99, link in bio #bestie #giftideas #tiredeyes
+- **10-exhibit-a**: send it to them, no explanation 😴 one each, link in bio #bestie #giftideas #tiredeyes
 - **11-no-no-no**: keeping it simple. Link in bio 🚨 #redlighttherapy #selfcare #skincareroutine
 - **12-pick-one**: be honest, 1, 2 or 3? #selfcare #worklife #redlighttherapy
 

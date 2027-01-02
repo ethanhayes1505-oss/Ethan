@@ -30,7 +30,7 @@
 
 **hd4-laptop**: this is your sign to close the laptop 💻 Free shipping, link in bio #wfh #worklife #tiredeyes
 
-**hd5-tired-friend**: tag the friend who needs this 🎁 2 pairs for £59.99 at lumiras.store #giftideas #bestie #selfcare
+**hd5-tired-friend**: tag the friend who needs this 🎁 get one each at lumiras.store #giftideas #bestie #selfcare
 
 **hd6-night-routine**: minimum effort, maximum cosy 😴 link in bio #nightroutine #lazygirl #redlighttherapy
 
@@ -42,7 +42,7 @@
 
 **day1-post3-phone-all-day**: screen time: don't ask 📱 10 minutes, lie back, done. 30-day money-back guarantee, link in bio #screentime #tiredeyes #nightroutine
 
-**day2-post1-bestie-split**: tag who you're splitting with 👯 2 pairs for £59.99 at lumiras.store #bestie #selfcarenight #redlighttherapy
+**day2-post1-bestie-split**: tag who you're splitting with 👯 get one each at lumiras.store #bestie #selfcarenight #redlighttherapy
 
 **day2-post2-eye-cream**: the bathroom shelf is full, we get it 🫠 Comment RED for the link 🚨 #eyecream #redlighttherapy #skincareroutine
 
@@ -56,7 +56,7 @@
 
 **day4-post1-not-sunglasses**: please do not wear these to the beach 🕶️ 30-day money-back guarantee, link in bio #unboxing #redlighttherapy #gadgets
 
-**day4-post2-tag-someone**: you already know who you're tagging 😭 2 pairs for £59.99 at lumiras.store. Results vary, use daily #tagafriend #tiredeyes #redlighttherapy
+**day4-post2-tag-someone**: you already know who you're tagging 😭 get one each at lumiras.store. Results vary, use daily #tagafriend #tiredeyes #redlighttherapy
 
 **day4-post3-laziest-step**: finally, skincare for people who can't be bothered 😴 Comment RED for the link #lazygirl #nightroutine #redlighttherapy
 
@@ -96,7 +96,7 @@ Eye cream (51173), alarm clock (4758) and office (39854) shots are from Mixkit, 
 **Buying**
 21. No creams. No needles. No refills
 22. A gift for the friend who's always tired
-23. £29.99 each when you split a 2 pack
+23. Split a 2 pack with your best mate
 24. Try them for 30 days or get your money back
 
 ## Endings to rotate
