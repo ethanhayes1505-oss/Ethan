@@ -1,6 +1,24 @@
 # Lumira: hooks and captions
 
-## HD batch: post these first (posts/hd)
+## Your clips, sharp versions: post these first (posts/yours)
+
+**1-not-sunglasses**: please do not wear these to the beach 🕶️ 30-day money-back guarantee, link in bio #unboxing #redlighttherapy #gadgets
+
+**2-superhero**: would you wear these in front of your partner? 😂 yes or no #redlighttherapy #skincarehumor #selfcare
+
+**3-laziest-step**: skincare for people who can't be bothered 😴 Comment RED for the link #lazygirl #nightroutine #redlighttherapy
+
+**4-snooze**: be honest, how many snoozes this morning? ⏰ Comment RED for the link #morningroutine #notamorningperson #tiredeyes
+
+**5-eye-cream**: the bathroom shelf is full, we get it 🫠 Comment RED for the link 🚨 #eyecream #skincareroutine #redlighttherapy
+
+**6-not-old-original**: say it louder for the tired ones 📣 Comment RED for the link. Results vary, use daily #tiredeyes #over30 #redlighttherapy
+
+**7-need-this-original**: tag someone who needs these 👀 Link in bio. Results vary, use daily #tiredeyes #mensskincare #redlighttherapy
+
+**8-need-this-2-original**: send this to your most tired mate 😂 Link in bio. Results vary, use daily #tiredeyes #mensskincare #selfcare
+
+## Product photo batch (posts/hd)
 
 **hd1-do-not-disturb**: do not disturb mode, but for your face 🤫 Comment RED for the link #selfcare #redlighttherapy #metime
 
