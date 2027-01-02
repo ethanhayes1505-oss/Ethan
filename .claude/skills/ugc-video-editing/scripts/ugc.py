@@ -10,6 +10,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+import phone
+
 W, H, FPS = 1080, 1920, 30
 # iPhone HDR (HLG) to normal colour. Without this, clips look washed out.
 # npl sets brightness: higher is darker. 300 was too bright for a client.
@@ -21,7 +23,6 @@ HDR = ("zscale=tin=arib-std-b67:min=bt2020nc:pin=bt2020:t=linear:npl=500,format=
 # npl was matched by eye to phone clips from the same pitch: higher is brighter.
 TO_HDR = ("zscale=tin=bt709:min=bt709:pin=bt709:rin=tv:t=arib-std-b67:m=bt2020nc:p=bt2020:r=tv:npl=550,"
           "format=yuv444p10le")
-X265 = "log-level=error:colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited"
 
 
 def probe(path):
@@ -166,12 +167,10 @@ def main():
     for name in wanted:
         dst = out / f"{name}.mp4"
         pix = "yuv444p10le" if original else "bgr24"
-        video = (["-c:v", "libx265", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p10le",
-                  "-tag:v", "hvc1", "-x265-params", X265, "-color_primaries", "bt2020",
-                  "-color_trc", "arib-std-b67", "-colorspace", "bt2020nc", "-color_range", "tv"] if original else
-                 ["-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264", "-preset", "veryfast",
-                  "-crf", "18", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
-                  "-colorspace", "bt709"])
+        # "original" shots stay HDR until here, then get the phone's own conversion. Never deliver HDR: see SKILL.md.
+        video = ["-vf", phone.vf() if original else "scale=out_color_matrix=bt709:out_range=tv",
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "15" if original else "18", "-pix_fmt", "yuv420p",
+                 "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv"]
         enc = subprocess.Popen(
             ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", pix, "-s", f"{W}x{H}",
              "-r", str(FPS), "-i", "-", "-i", str(voice), "-map", "0:v", "-map", "1:a",

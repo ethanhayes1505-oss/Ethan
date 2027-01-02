@@ -25,8 +25,8 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
    - `speed`: 1.0-1.08. Any faster may sound rushed.
    - `cuts`: when each shot starts, in raw voiceover seconds. The first equals the start of `keep`.
    - `videos`: one shot per cut, as `[clip, start, centre x, centre y, zoom, push in]`. Centres run 0-1.
-   - `colour`: set to `"original"` at the top level to keep the phone's own HDR colour with no changes.
-     This is the default: a client approved it and asked for it on every video. `whiten` and `gamma` are ignored. It renders slower.
+   - `colour`: set to `"original"` at the top level. This is the default. Clips are turned into normal colour the same way
+     an iPhone does it (`scripts/phone.py`), so they look like the original footage. `whiten` and `gamma` are ignored.
    - `whiten`: 0-1, takes the purple tint off white products. Start at 0.5; too much turns grass and walls green.
    - `gamma`: optional, per clip. Below 1 darkens a clip that is brighter than the rest.
 4. Run `python3 scripts/ugc.py project.json`. iPhone HDR colour is converted automatically.
@@ -49,13 +49,19 @@ This repo is public. Never commit client footage, voiceovers, names, messages or
 
 ## Check before sending
 - Run `python3 scripts/check.py project.json <folder of client clips>`. It fails if any colour moved or a clip was missed.
-  Don't say "no filters" until it passes.
+- Run `python3 scripts/gate.py <every file>` on the exact files being sent, including ones made by other scripts.
+  Don't send anything or say "no filters" until both pass.
+- Put a frame of the finished video beside the phone's own version of that clip and look at both: skin, whites, reds.
 - Nothing blurry while the camera focuses. No empty shots, or the person leaving too early.
 - No awkward framing. No near-identical shots back to back.
 - White looks white and skin looks natural.
 - A person must watch it with the sound on. Claude can't hear it, so say so.
 
 ## Mistakes to avoid
+- Never deliver HDR. iPhone clips carry hidden Dolby Vision data that tells a screen how bright to go, and editing drops it.
+  The video can then look pale and too bright, though the stored colours match. A client saw this as a "bright tint".
+- Matching numbers don't prove it looks right on a phone. Ask for a look on an iPhone beside the original.
+- Put white text and photos on after the colour change. Converting a finished HDR video turns white text grey.
 - Never "correct" a clip's colour by guesswork; it looks like a filter. A clip not marked as HDR may only have lost its label:
   Google Vids exports keep the same values. Compare one against its original, then set `"source": "untagged-hdr"`.
 - When sending a fixed version, say which old files to delete. Same-named versions get mixed up.
