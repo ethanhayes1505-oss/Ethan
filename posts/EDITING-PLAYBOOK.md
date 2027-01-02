@@ -51,3 +51,22 @@
 - No zooms. Let each clip play for 1.5 to 3.5 seconds.
 - No added sound effects or made-up beats. Use the sound from the clips.
 - Send one finished video at a time.
+- Aim for 12 to 15 seconds. The 9-second one was good but a little short.
+- Clean sound: one continuous track, cuts on its beat, steady volume, a proper fade at the end, no song restarting halfway.
+- Best example so far: posts/new/POST-THIS-1996-vs-2027.mp4. Start from that style.
+
+## Making one on request
+
+1. Open library/INDEX.md and pick one person with at least 3 shots.
+2. Write the story first: start hook, turn, joke, end hook.
+3. Pick one sound from library/audio, and trim before it loops.
+4. Cut on the beat, check every frame, check prices on lumiras.store.
+5. Send one video with its caption.
+
+## Stories ready to make
+
+- Bun woman: tired, puts them on, takes them off and smiles
+- Mum and daughter: "Mum stole my red light glasses"
+- Grey-hair man: wife staring in the mirror, then his shocked face
+- White t-shirt man: tired, puts them on, taps them, balcony
+- Blonde woman: bed and close-ups, "Concealer could never"
