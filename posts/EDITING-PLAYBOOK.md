@@ -66,7 +66,7 @@
 ## Stories ready to make
 
 - Bun woman: tired, puts them on, takes them off and smiles
-- Mum and daughter: "Mum stole my red light glasses"
+- (made) Mum and daughter: POST-THIS-2-mum-stole-them. The blonde woman is the daughter, so their shots can be cut together
 - Grey-hair man: wife staring in the mirror, then his shocked face
 - White t-shirt man: tired, puts them on, taps them, balcony
 - Blonde woman: bed and close-ups, "Concealer could never"
