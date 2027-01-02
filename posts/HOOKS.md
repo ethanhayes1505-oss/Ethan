@@ -1,6 +1,20 @@
 # Lumira: hooks and captions
 
-## Ready to post
+## HD batch: post these first (posts/hd)
+
+**hd1-do-not-disturb**: do not disturb mode, but for your face 🤫 Comment RED for the link #selfcare #redlighttherapy #metime
+
+**hd2-eye-cream**: the bathroom shelf is full, we get it 🫠 30-day money-back guarantee, link in bio #eyecream #skincareroutine #redlighttherapy
+
+**hd3-snooze**: be honest, how many snoozes this morning? ⏰ Comment RED for the link #morningroutine #notamorningperson #tiredeyes
+
+**hd4-laptop**: this is your sign to close the laptop 💻 Free shipping, link in bio #wfh #worklife #tiredeyes
+
+**hd5-tired-friend**: tag the friend who needs this 🎁 2 pairs for £59.99 at lumiras.store #giftideas #bestie #selfcare
+
+**hd6-night-routine**: minimum effort, maximum cosy 😴 link in bio #nightroutine #lazygirl #redlighttherapy
+
+## Older batch (softer picture)
 
 **day1-post1-tired-pov**: slept 8 hours, look like 2 😭 10 minutes of red light is the new wind-down. Comment RED for the link 🚨 #redlighttherapy #tiredeyes #selfcare
 
