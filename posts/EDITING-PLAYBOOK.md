@@ -44,3 +44,10 @@
 - https://zeely.ai/blog/master-instagram-safe-zones/
 - https://creators.instagram.com/original-content-guidelines/
 - https://www.soundstripe.com/blogs/tiktok-music-licensing-rules
+
+## Newer rules from feedback (these win over anything above)
+
+- One story, same people all the way through. No random montage.
+- No zooms. Let each clip play for 1.5 to 3.5 seconds.
+- No added sound effects or made-up beats. Use the sound from the clips.
+- Send one finished video at a time.
